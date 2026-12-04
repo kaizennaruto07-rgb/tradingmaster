@@ -56,6 +56,7 @@ import asymmetrySchema from './article-schema-asymmetry.json';
 import recoveryVerdictSchema from './article-schema-recovery-verdict.json';
 import blowupCycleSchema from './article-schema-blowup-cycle.json';
 import fiveWaysBlowupSchema from './article-schema-five-ways-blow-up.json';
+import recoveryProtocolSchema from './article-schema-recovery-protocol.json';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles');
@@ -126,6 +127,7 @@ const schemaBySlug = {
   // crypto-futures-funding-rates previously fell through to the default cryptoSchema; now mapped explicitly
   'crypto-futures-funding-rates': cryptoSchema,
   'the-5-ways-traders-blow-up-ranked-by-math': fiveWaysBlowupSchema,
+  'after-the-blow-up-a-recovery-protocol': recoveryProtocolSchema,
 };
 const schemaData = schemaBySlug[slug];
 if (!schemaData) {
@@ -240,6 +242,8 @@ const toolCta = slug === 'options-trading-charges-india'
   : slug === 'why-do-i-keep-blowing-up-my-trading-account'
   ? { href: '/tools/position-size/', label: 'Calculate your position size' }
   : slug === 'the-5-ways-traders-blow-up-ranked-by-math'
+  ? { href: '/tools/position-size/', label: 'Calculate your position size' }
+  : slug === 'after-the-blow-up-a-recovery-protocol'
   ? { href: '/tools/position-size/', label: 'Calculate your position size' }
   : { href: '/tools/crypto-futures/', label: 'Calculate your futures costs' };
 ---
