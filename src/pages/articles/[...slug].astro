@@ -58,6 +58,7 @@ import blowupCycleSchema from './article-schema-blowup-cycle.json';
 import fiveWaysBlowupSchema from './article-schema-five-ways-blow-up.json';
 import recoveryProtocolSchema from './article-schema-recovery-protocol.json';
 import backtestingEnoughSchema from './article-schema-backtesting-enough.json';
+import walkforwardSchema from './article-schema-walkforward.json';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles');
@@ -130,6 +131,7 @@ const schemaBySlug = {
   'the-5-ways-traders-blow-up-ranked-by-math': fiveWaysBlowupSchema,
   'after-the-blow-up-a-recovery-protocol': recoveryProtocolSchema,
   'how-much-backtesting-is-enough': backtestingEnoughSchema,
+  'walk-forward-testing-explained': walkforwardSchema,
 };
 const schemaData = schemaBySlug[slug];
 if (!schemaData) {
@@ -249,6 +251,8 @@ const toolCta = slug === 'options-trading-charges-india'
   ? { href: '/tools/position-size/', label: 'Calculate your position size' }
   : slug === 'how-much-backtesting-is-enough'
   ? { href: '/tools/what-if-simulator/', label: 'Stress-test your backtest in the simulator' }
+  : slug === 'walk-forward-testing-explained'
+  ? { href: '/tools/what-if-simulator/', label: 'Stress-test your walk-forward in the simulator' }
   : { href: '/tools/crypto-futures/', label: 'Calculate your futures costs' };
 ---
 

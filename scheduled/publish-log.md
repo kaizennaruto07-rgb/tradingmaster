@@ -7,3 +7,4 @@ Appended by `.github/workflows/auto-publish.yml` on each run.
 | 2026-11-30 | 12 | the-5-ways-traders-blow-up-ranked-by-math | The 5 Ways Traders Blow Up, Ranked by Math |
 | 2026-12-04 | 13 | after-the-blow-up-a-recovery-protocol | After the Blow-Up: A Recovery Protocol |
 | 2026-12-07 | 14 | how-much-backtesting-is-enough | How Much Backtesting Is Enough? The Six-Box Checklist Before You Risk Real Money |
+| 2026-12-10 | 15 | walk-forward-testing-explained | Walk-Forward Testing Explained: How to Tell Whether Your Strategy Survives Unseen Data |
