@@ -8,3 +8,4 @@ Appended by `.github/workflows/auto-publish.yml` on each run.
 | 2026-12-04 | 13 | after-the-blow-up-a-recovery-protocol | After the Blow-Up: A Recovery Protocol |
 | 2026-12-07 | 14 | how-much-backtesting-is-enough | How Much Backtesting Is Enough? The Six-Box Checklist Before You Risk Real Money |
 | 2026-12-10 | 15 | walk-forward-testing-explained | Walk-Forward Testing Explained: How to Tell Whether Your Strategy Survives Unseen Data |
+| 2026-12-14 | 16 | in-sample-vs-out-of-sample-the-honest-split | In-Sample vs Out-of-Sample: The Honest Split |
