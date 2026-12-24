@@ -111,7 +111,7 @@
     "article_repo_path": "src/content/articles/the-3-5-7-rule-in-trading.md",
     "schema_repo_path": "src/pages/articles/article-schema-3-5-7.json",
     "schema_file": "article-schema-3-5-7.json",
-    "schema_import": "threeFiveSevenSchema",
+    "schema_import": "threeFiveSevenRuleSchema",
     "cta_href": "/tools/position-size/",
     "cta_label": "Calculate your 3-5-7 position size",
     "amazon_placeholder": false,
