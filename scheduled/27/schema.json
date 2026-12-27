@@ -7,12 +7,12 @@
       "description": "How many losing trades in a row is normal? It depends on win rate and sample size. Look up your expected streak and apply the keep, reduce, or pause verdict.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen"
       },
       "datePublished": "2026-11-07",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

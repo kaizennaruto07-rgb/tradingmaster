@@ -7,13 +7,14 @@
       "description": "A 50% loss needs a 100% gain because the loss is measured on the peak and the gain on the trough. Learn the recovery formula, table, and depth-budget rule.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen",
+        "name": "Kaizen",
         "url": "https://monksofmarket.com/about/"
       },
       "datePublished": "2026-10-29",
+      "dateModified": "2026-12-27",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

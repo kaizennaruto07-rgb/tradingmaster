@@ -1,5 +1,5 @@
 ---
-title: "Protective Put Strategy: How to Insure Shares You Own, What It Costs, and When It Fails"
+title: "Protective Put Strategy: Cost, Cover and When It Fails"
 description: "A protective put caps loss at ₹130 per share in our ₹2,000/₹1,900/₹30 example. Learn the at-expiry floor, breakeven, payoff and when the premium is worth it."
 meta_description: "A protective put caps loss at ₹130 per share in our ₹2,000/₹1,900/₹30 example. Learn the at-expiry floor, breakeven, payoff and when the premium is worth it."
 date: 2026-11-12
@@ -10,11 +10,11 @@ keywords: ["protective put strategy", "protective put payoff", "protective put b
 
 *By Kaizen · 12 November 2026 · Monks Of Market*
 
-You already own the shares. You do not want to sell them, but you do not want an ugly fall to wipe out months of patience either. A protective put strategy is the tool built for exactly that tension: you keep the shares, you pay a premium upfront, and in return your loss at expiry stops growing once the stock falls below a level you chose in advance.
+You already own the shares. You do not want to sell them, but you do not want an ugly fall to [wipe out](/articles/why-do-i-keep-blowing-up-my-trading-account/) months of patience either. A protective put strategy is the tool built for exactly that tension: you keep the shares, you pay a premium upfront, and in return your loss at expiry stops growing once the stock falls below a level you chose in advance.
 
 That deal sounds simple, and the mechanics are. The judgement is harder, because the premium is gone whether the fall comes or not. This article works through one consistent example from start to finish, so you can see the floor, the breakeven, the cost in a flat market, and the ways the protection can still disappoint — before you pay anything.
 
-All numbers in this article are per share, before brokerage, taxes and other charges; excluding charges is a stated assumption, not a separate calculation here. The ₹30 premium in the worked example is an illustrative assumption, not a live market quote, and no specific stock or expiry date is being recommended.
+All numbers in this article are per share, before [brokerage](/tools/options-cost/), taxes and [other charges](/articles/options-trading-charges-india/); excluding charges is a stated assumption, not a separate calculation here. The ₹30 premium in the worked example is an illustrative assumption, not a live market quote, and no specific stock or expiry date is being recommended.
 
 ## What Is a Protective Put? Insurance for Shares You Already Own
 
@@ -165,14 +165,14 @@ That is the protective put's real edge over a stop loss, and also its limit. The
 
 The protective put and the covered call are mirror images of each other, and the contrast is worth exactly one clear statement. A protective put **costs premium and keeps upside uncapped**: you pay ₹30 per share in the example to put a floor under losses while keeping every rupee of a rally above breakeven. A covered call does the opposite: it **earns income and caps upside**, taking in premium in exchange for giving away gains above a chosen level.
 
-That is the whole comparison this article needs: a trader who wants income and accepts a ceiling on gains is describing a different problem from one who wants downside insurance and is willing to pay for it. The covered call is mentioned here only as a pointer to the staged sibling spoke on the topic — it gets no construction, worked example or payoff diagram here. If your actual goal is income from shares you hold, the protective put is the wrong tool.
+That is the whole comparison this article needs: a trader who wants income and accepts a ceiling on gains is describing a different problem from one who wants downside insurance and is willing to pay for it. The [covered call](/articles/option-trading-strategies/covered-call/) is covered in its sibling spoke on the topic — it gets no construction, worked example or payoff diagram here. If your actual goal is income from shares you hold, the protective put is the wrong tool.
 
 ## When to Use a Protective Put
 
 A protective put fits when the reason for hedging is specific, temporary, and honestly stated. The genuine use cases are:
 
 - **Staying invested through a named risk window without selling.** Earnings, a results season, or a policy announcement is coming, you want to keep the shares, and you want the downside of that window bounded at expiry. The expiry should cover the window and no longer — protection bought for a calm year is premium burned month after month.
-- **Sitting on a gain you do not want to give back, but do not want to bank by selling.** The put sets a floor under the position at expiry while leaving the shares in place, so a further rally is still yours, minus the premium.
+- **Sitting on a gain you do not want to [give back](/articles/why-traders-give-back-profits/), but do not want to bank by selling.** The put sets a floor under the position at expiry while leaving the shares in place, so a further rally is still yours, minus the premium.
 - **Conviction intact, near-term downside tolerance limited.** You still believe in the holding over your real horizon, but you cannot comfortably absorb a sharp near-term fall. The put bridges that mismatch between long-term conviction and short-term tolerance.
 
 A protective put is not for hedging every position permanently. A standing, always-on hedge turns the repeated-premium drag from the earlier section — ₹120 per share over four quarters on the illustrative assumption — into a permanent cost of holding shares. Insurance is bought for a risk window. If there is no window, there is no hedge to justify.

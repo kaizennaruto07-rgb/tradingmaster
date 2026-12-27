@@ -1,5 +1,5 @@
 ---
-title: "Understanding Options (Michael Sincere) — Summary: The First-Trades Ladder for Complete Beginners"
+title: "Understanding Options — Summary (Michael Sincere)"
 description: "Understanding Options by Michael Sincere for complete beginners: the four basic trades as a practice ladder, assignment, pricing drivers and discipline."
 meta_description: "Understanding Options by Michael Sincere for complete beginners: the four basic trades as a practice ladder, assignment, pricing drivers and discipline."
 date: 2026-11-22

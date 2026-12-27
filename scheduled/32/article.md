@@ -1,5 +1,5 @@
 ---
-title: "Long Straddle Strategy: What It Costs, Where It Breaks Even, and When It Fails"
+title: "Long Straddle Strategy: Cost, Breakevens and When It Fails"
 description: "A long straddle buys an ATM call and put at the same strike. Learn its cost, breakevens, payoff, and the four ways it fails — with one fully worked ₹ example."
 meta_description: "A long straddle buys an ATM call and put at the same strike. Learn its cost, breakevens, payoff, and the four ways it fails — with one fully worked ₹ example."
 date: 2026-11-10
@@ -41,7 +41,7 @@ Suppose an index is trading at **25,000**. You build a long straddle at the 25,0
 | Put | Buy | 25,000 | ₹110 |
 | **Total** | | | **₹230 per unit** |
 
-Your maximum loss at expiry, before charges, is the total premium paid: **₹230 per unit**. That loss is suffered in full only if the index closes exactly at 25,000 at expiry and both legs expire worthless. Brokerage and statutory charges are additional and small relative to the premium here; the full charge breakdown belongs to a dedicated charges guide and is not re-taught in this article. Your capital at risk is the total premium multiplied by your lot size, plus those charges — so before entering, check that this amount fits the risk-per-trade limit you actually use, not the one you wish you used.
+Your maximum loss at expiry, before charges, is the total premium paid: **₹230 per unit**. That loss is suffered in full only if the index closes exactly at 25,000 at expiry and both legs expire worthless. [Brokerage](/tools/options-cost/) and statutory charges are additional and small relative to the premium here; the full charge breakdown belongs to a [dedicated charges guide](/articles/options-trading-charges-india/) and is not re-taught in this article. Your [capital at risk](/articles/risk-of-ruin-trading/) is the total premium multiplied by your lot size, plus those charges — so before entering, check that this amount fits the [risk-per-trade limit](/articles/position-sizing/) you actually use, not the one you wish you used.
 
 ### Breakevens and expiry outcomes
 
@@ -182,7 +182,7 @@ Neither is "better" in general. Choose the straddle when you expect a sharp move
 
 ## The Short Straddle, Briefly — and Why Beginners Should Not Sell It Naked
 
-The short straddle is the mirror image: sell the ATM call and the ATM put, collect both premiums, and profit if the underlying stays near the strike. It looks like easy income and it is the most dangerous trade in this article. A sharp move either way produces losses that grow rupee-for-rupee with the underlying — and on the upside, there is no ceiling at all. **Beginners should not sell straddles naked.** Selling options without a hedge or a defined-risk structure exposes you to losses far larger than the premium collected, and margin requirements can rise sharply exactly when the trade is going against you. This article does not recommend the short straddle; it names it only so you recognise it and understand why the long straddle's capped loss is worth paying for.
+The short straddle is the mirror image: sell the ATM call and the ATM put, collect both premiums, and profit if the underlying stays near the strike. It looks like easy income and it is the most dangerous trade in this article. A sharp move either way produces losses that grow rupee-for-rupee with the underlying — and on the upside, there is no ceiling at all. **Beginners should not sell straddles naked.** Selling options without a hedge or a [defined-risk structure](/articles/option-trading-strategies/) exposes you to losses far larger than the premium collected, and margin requirements can rise sharply exactly when the trade is going against you. This article does not recommend the short straddle; it names it only so you recognise it and understand why the long straddle's capped loss is worth paying for.
 
 ## Before You Pay Two Premiums: The Checklist
 

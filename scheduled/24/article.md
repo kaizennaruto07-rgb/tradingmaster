@@ -16,11 +16,11 @@ Fixed fractional risks a fixed percentage of your current equity on every trade.
 
 Neither model is "safer" in the abstract. Fixed fractional is safer in a drawdown, because it shrinks your risk automatically as your account falls. Fixed ratio is safer against your own greed on the way up, because it makes you pay an ever-rising price in profit for each additional unit. This article does not re-teach general position sizing, expectancy, or the basics covered in sibling articles. It does one thing: it runs a single illustrative 20-trade sequence through both models, trade by trade, and names the exact trade where the two logics first split — and why. In other words, it answers the position sizing risk of ruin question in concrete form: which sizing rule shrinks risk when you are losing, and which one keeps you from over-scaling when you are winning.
 
-If you need the foundations first, start with [risk of ruin explained](https://monksofmarket.com/articles/risk-of-ruin-trading/) and [position sizing basics](https://monksofmarket.com/articles/position-sizing/). What follows assumes you already know what a stop and a position size are, and spends its words on the head-to-head.
+If you need the foundations first, start with [risk of ruin explained](/articles/risk-of-ruin-trading/) and [position sizing basics](/articles/position-sizing/). What follows assumes you already know what a stop and a position size are, and spends its words on the head-to-head.
 
 ## Fixed Fractional, Fully Worked: A Fixed Percentage of Current Equity
 
-Fixed fractional is the survival-first default most traders meet first. You decide a percentage, you apply it to whatever your account is worth right now, and you size the trade so that a loss at your stop costs roughly that amount. Nothing about your past profits matters directly. Only today's equity matters.
+Fixed fractional is the survival-first default most traders meet first. You decide a percentage, you apply it to whatever your account is worth right now, and you [size the trade](/tools/position-size/) so that a loss at your stop costs roughly that amount. Nothing about your past profits matters directly. Only today's equity matters.
 
 ### The Formula: (Equity × Risk%) ÷ Per-Trade Risk
 
@@ -30,7 +30,7 @@ The formula is:
 
 Here, per-trade risk means the loss per unit if the trade hits its stop — the entry-to-stop distance, expressed in rupees per unit. The result is the number of units to trade. Because equity is current equity, the rupee risk budget moves every time the account moves. A smaller account means a smaller budget. A recovered account means a larger one.
 
-The 1–2% range is a common convention, not a rule handed down from a primary source, and this article uses 1% throughout its worked examples. The percentage-risk idea is commonly presented in the Van Tharp framework; this article does not claim that any one author invented it. For the companion concepts behind the numbers here — what an edge means in the first place, and how a losing run eats into an account — see [what trading expectancy is](https://monksofmarket.com/articles/what-is-trading-expectancy/) and [how losing streaks affect trading accounts](https://monksofmarket.com/articles/how-losing-streaks-affect-trading-accounts/).
+The 1–2% range is a common convention, not a rule handed down from a primary source, and this article uses 1% throughout its worked examples. The percentage-risk idea is commonly presented in the Van Tharp framework; this article does not claim that any one author invented it. For the companion concepts behind the numbers here — what an edge means in the first place, and how a losing run eats into an account — see [what trading expectancy is](/articles/what-is-trading-expectancy/) and [how losing streaks affect trading accounts](/articles/how-losing-streaks-affect-trading-accounts/).
 
 ### The ₹ Anchor: ₹5,00,000 at 1% Is ₹5,000 of Risk — ₹4,50,000 at 1% Is ₹4,500
 
@@ -57,7 +57,7 @@ A losing streak under fixed fractional does not take a fixed rupee bite each tim
 
 The unrounded figures are 90.44% remaining (−9.56%, needing +10.57%) at 1%, and 59.87% remaining (−40.13%, needing +67.02%) at 5%. These assume each loss is exactly the stated percentage of then-current equity, with no costs, no slippage, and no gap beyond the stop. They are arithmetic, not a prediction about any real system: no real streak lands exactly on its stop ten times in a row, and real costs and gaps make real outcomes worse than the idealised maths.
 
-The lesson is the shape, not the decimals. At 1%, ten losses cost you roughly a tenth of the account and a tenth-plus to win back. At 5%, the same ten losses cost you roughly four-tenths of the account and two-thirds on the remainder to win back. That is the compounding cost of a larger percentage, and it is the reason this article's fractional lane uses 1% rather than a larger number. For the full recovery maths, see [drawdown recovery mathematics](https://monksofmarket.com/articles/trading-drawdown-mathematics-of-recovery/).
+The lesson is the shape, not the decimals. At 1%, ten losses cost you roughly a tenth of the account and a tenth-plus to win back. At 5%, the same ten losses cost you roughly four-tenths of the account and two-thirds on the remainder to win back. That is the compounding cost of a larger percentage, and it is the reason this article's fractional lane uses 1% rather than a larger number. For the full recovery maths, see [drawdown recovery mathematics](/articles/trading-drawdown-mathematics-of-recovery/).
 
 ### Rounding Down: You Cannot Trade 0.57 of a Contract
 
@@ -248,7 +248,7 @@ Drawdown tolerance is the amount of fall you can absorb — in rupees, stated be
 
 A trader who must shrink on every loss needs fractional's automatic re-basing. Each loss cuts the next trade's budget, whether the trader feels like cutting or not. A trader whose priority is not over-scaling on the way up, and who can tolerate a losing run hitting a stepped-up size — as trades 14–16 hit the ratio lane at 2 units in the stream — can consider ratio, provided the delta cross-check in the next section passes. If you cannot tolerate that specific picture, a losing run at a size you stepped up into just before it started, ratio is not your model, however elegant its ladder looks on the way up.
 
-For the language of drawdown limits themselves, see [maximum drawdown](https://monksofmarket.com/articles/maximum-drawdown/).
+For the language of drawdown limits themselves, see [maximum drawdown](/articles/maximum-drawdown/).
 
 ### Worked Example: One Reader, Three Answers, Tolerance Breaks the Tie
 
@@ -268,7 +268,7 @@ Switching mid-drawdown breaks the new model in one of two ways. Switch to fracti
 
 Either way, the switch, not the market, has set your size. If you must switch mid-drawdown, say so explicitly, restate every parameter, and accept that the first sizes under the new model are a consequence of the switch date, not of the model alone.
 
-Companion articles on R-multiples and on net expectancy (how expectancy looks after every cost and friction) are staged and not yet live, so they are mentioned here as plain-text pointers only, not as links. They cover how to measure whether the system behind either sizing model is worth sizing at all — a question this comparison deliberately does not re-teach. For the expectancy calculation itself, see [how to calculate real expectancy](https://monksofmarket.com/articles/how-to-calculate-real-expectancy/).
+Companion articles on [R-multiples](/articles/r-multiples-how-professionals-measure-expectancy/) and on [net expectancy](/articles/net-expectancy-your-edge-after-everything/) (how expectancy looks after every cost and friction) cover the measurement side. They cover how to measure whether the system behind either sizing model is worth sizing at all — a question this comparison deliberately does not re-teach. For the expectancy calculation itself, see [how to calculate real expectancy](/articles/how-to-calculate-real-expectancy/).
 
 ### Combining the Two: An Original Construction, Not Standard Practice
 
@@ -295,7 +295,7 @@ Worked choice: suppose a system's average win is ₹10,000 per unit. Then W = 3 
 A delta chosen from average wins alone is unfinished. Cross-check it against the drawdown tolerance you wrote down in the decision procedure, before trading it:
 
 1. **The profit-proof check.** The profit that must be banked before the next step, going from N to N + 1 units, is N × Δ. At Δ = ₹50,000, going 2 → 3 requires ₹1,00,000 of cumulative profit before scaling, and 3 → 4 requires ₹1,50,000. This is a proof-and-patience test, not a loss-tolerance test: profit to be earned and loss that can be absorbed are different kinds of money, so this check asks only whether the profit required counts as enough proof before adding a unit. If it feels too small to count as proof — if you would scale on thin evidence — raise delta, so scaling waits for more proof. The genuine loss-tolerance test is check 2 below.
-2. **The losing-run check.** Price a typical losing run at the new, larger size and check it against the same tolerance. In the shared stream's terms, where per-unit risk is ₹2,600, a four-loss run at 3 units costs 4 × 3 × ₹2,600 = ₹31,200, while the same run at 2 units costs ₹20,800. If your tolerance is ₹25,000, the run at 3 units breaches it and the run at 2 does not — so a delta that steps you up to 3 units on that tolerance fails the check. Raise delta until the step-up you are about to take survives a typical losing run within tolerance.
+2. **The losing-run check.** Price a typical [losing run](/articles/how-to-size-positions-after-a-losing-streak/) at the new, larger size and check it against the same tolerance. In the shared stream's terms, where per-unit risk is ₹2,600, a four-loss run at 3 units costs 4 × 3 × ₹2,600 = ₹31,200, while the same run at 2 units costs ₹20,800. If your tolerance is ₹25,000, the run at 3 units breaches it and the run at 2 does not — so a delta that steps you up to 3 units on that tolerance fails the check. Raise delta until the step-up you are about to take survives a typical losing run within tolerance.
 
 If either check fails, raise delta. Do not lower it to "get scaling sooner" — that is the direction that collapses the method into aggressive scaling. Re-run both checks after any change, and after any material change in the system's average win, because a delta built on an old average win is a delta built on a system that no longer exists.
 
@@ -333,7 +333,7 @@ Lot granularity is ratio's version of the rounding trap. Formula outputs between
 
 ### The Granularity Trap Both Models Share
 
-As Step 2 shows, both models promise a smooth size and deliver a stepped one whenever units are indivisible. The practical response is the same for both: track the remainder explicitly, in your journal, alongside size — unused budget for a fractional trader, P's distance to the next rung for a ratio trader — so the next threshold never comes as a surprise, and you are far less likely to force a size the model has not yet earned.
+As Step 2 shows, both models promise a smooth size and deliver a stepped one whenever units are indivisible. The practical response is the same for both: track the remainder explicitly, in [your journal](/articles/trading-journal-what-to-track-beyond-pnl/), alongside size — unused budget for a fractional trader, P's distance to the next rung for a ratio trader — so the next threshold never comes as a surprise, and you are far less likely to force a size the model has not yet earned.
 
 ## Risks and Limitations You Must Accept Before Using Either Model
 

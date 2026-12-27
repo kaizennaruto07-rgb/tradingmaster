@@ -1,5 +1,5 @@
 ---
-title: "Option Trading for Beginners: The Decision Order, the Risk Rules, and the Map Before Your First Trade"
+title: "Option Trading for Beginners: Rules Before Your First Trade"
 description: "Option trading for beginners in decision order: the five contract fields, risk-first rules, honest odds, and a six-month learning map before your first trade."
 meta_description: "Option trading for beginners in decision order: the five contract fields, risk-first rules, honest odds, and a six-month learning map before your first trade."
 date: 2026-11-23

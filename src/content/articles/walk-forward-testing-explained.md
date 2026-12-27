@@ -2,15 +2,14 @@
 title: "Walk-Forward Testing Explained: How to Tell Whether Your Strategy Survives Unseen Data"
 description: "Walk-forward testing explained: run rolling windows, read the walk-forward efficiency ratio, and reach a go, fix, or reject verdict before risking capital."
 meta_description: "Walk-forward testing explained: run rolling windows, read the walk-forward efficiency ratio, and reach a go, fix, or reject verdict before risking capital."
-date: 2026-11-01
+date: 2026-12-10
 author: Kaizen
 tag: "Trading mathematics · Strategy validation"
 keywords: ["what is walk-forward testing", "walk-forward analysis", "walk-forward optimization", "walk-forward backtesting", "rolling window backtest", "anchored walk-forward", "in-sample out-of-sample testing", "walk-forward efficiency ratio", "WFE", "overfitting test", "strategy validation method"]
 ---
 
-*By Kaizen · 1 November 2026 · Monks Of Market*
 
-A single backtest cannot tell a genuinely robust strategy from a curve-fitted one, because it reports on data the strategy was tuned on. Walk-forward testing can: it tunes on one window, locks the parameters, tests untouched on the next unseen window, then repeats and stitches the unseen results into one record. If that stitched record holds up, the strategy earns the next rung of validation. If it does not, it is rejected or rebuilt — not re-optimised on the same history and re-run.
+[A single backtest](/articles/how-much-backtesting-is-enough/) cannot tell a genuinely robust strategy from a [curve-fitted](/articles/how-to-detect-overfitting-in-trading-strategy/) one, because it reports on data the strategy was tuned on. Walk-forward testing can: it tunes on one window, locks the parameters, tests untouched on the next unseen window, then repeats and stitches the unseen results into one record. If that stitched record holds up, the strategy earns the next rung of validation. If it does not, it is rejected or rebuilt — not re-optimised on the same history and re-run.
 
 That is the question this article answers about what walk-forward testing is: does your strategy keep working on data it has never seen, and how do you test that properly before risking real money?
 
@@ -62,7 +61,7 @@ That stitched record — not any single window, and never the best fold — is t
 
 A single backtest optimises and reports on the same data, so it is circular. A single in-sample/out-of-sample split is better: it tests once on unseen data. But it gives only one out-of-sample result, with low power and no view of whether parameters would need to keep shifting as conditions change. Walk-forward testing repeats the split many times, so it shows both unseen-data performance and stability over time.
 
-Here, in-sample and out-of-sample are simply the loop's window terms, not a separate split method. Split methodology in depth is covered in plain text by the companion piece on the in-sample versus out-of-sample split; this article stays with the loop itself.
+Here, in-sample and out-of-sample are simply the loop's window terms, not a separate split method. Split methodology in depth is covered by the [companion piece on the in-sample versus out-of-sample split](/articles/in-sample-vs-out-of-sample-the-honest-split/); this article stays with the loop itself.
 
 ### A note on where the method comes from
 
@@ -119,7 +118,7 @@ Window choice is not a calendar habit. It is a procedure tied to your own trade 
 
 A common starting point is an in-sample to out-of-sample ratio of roughly 3:1 or 4:1. Examples in common use include 12 months IS with 3 months OOS; 2–4 years IS with 3–6 months OOS for daily strategies; and 2–3 years IS with 6–12 months OOS on another source. Treat these as a starting point, not a law — and not as any one author's rule. The 2–4 years / 3–6 months and 2–3 years / 6–12 months ranges are source ranges in common use, and they span combinations outside the 3:1/4:1 starting point, so that ratio is the starting point, not a bound on every example.
 
-The ratio balances a tension. The out-of-sample window must be long enough to contain enough trades to judge, but short enough that tuned parameters stay relevant. Intraday and short-horizon strategies may use shorter windows. The binding constraint is trades per out-of-sample window, not calendar time.
+The ratio balances a tension. The out-of-sample window must be long enough to contain [enough trades to judge](/articles/how-many-trades-to-validate-a-strategy/), but short enough that tuned parameters stay relevant. Intraday and short-horizon strategies may use shorter windows. The binding constraint is trades per out-of-sample window, not calendar time.
 
 ### Step 2: Convert window length into trades (the frequency conversion)
 
@@ -215,7 +214,7 @@ Two guardrails apply every time. Never mix metrics — out-of-sample return divi
 
 The bands below are widely used rules of thumb, labelled as such throughout. They are not precise scientific cutoffs, and they are not measured facts about traders or strategies. Thresholds genuinely vary across sources — the reject line appears at 30%, 35%, and 50% in different places, and the go line at 50%, 60%, and 70% elsewhere. This article's bands sit inside that spread and are defensible as a stated rule of thumb, provided the grey zone gets full branches rather than a shrug. Before testing, freeze a single go threshold from within the ~50–60% range, so a given WFE — for example 55% — is unambiguously go or grey under your frozen line, not reinterpreted afterwards.
 
-- **Above ~50–60%, with consistent folds = GO** to the next ladder rung: final holdout, then paper trading.
+- **Above ~50–60%, with consistent folds = GO** to the next ladder rung: final holdout, then [paper trading](/articles/paper-trading-vs-real-trading/).
 - **Below ~30% = REJECT or rebuild.** The edge did not survive unseen data. Do not re-optimise on the same history and re-run — that is the same trap with extra steps.
 - **30–50% = GREY ZONE — fix branch.** See the next section. It is not an automatic pass and not an automatic rejection.
 

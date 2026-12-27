@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["why do I keep blowing up my trading account", "blowing up a trading account", "why traders blow up accounts", "overleveraging", "risk per trade", "revenge trading", "overtrading", "trading psychology", "position sizing", "stop loss discipline"]
 ---
 
-*By Kaizen · 30 October 2026 · Monks Of Market*
 
 If you have blown up a trading account more than once, you have probably already asked yourself whether your strategy is broken, whether you lack discipline, or whether trading is simply not for you. This article offers a different, checkable answer: in the repeat pattern described here, the strategy is not the part that repeats. The risk behaviour is.
 
@@ -211,7 +210,7 @@ Three moves feel like fixes but repeat the cycle:
 
 Do not fund the next account until you can do two things: state your risk rule in one sentence, and show your last 20 trades obeying it. If you cannot do both, you are not ready to size up — you are ready to practise the rules at small size, or on paper, until the record proves the behaviour has changed.
 
-This article stops here deliberately: its subject is fixing the rules before the next deposit. What comes after — the rebuild itself — belongs to a separate article, After the Blow-Up: A Recovery Protocol, mentioned here in plain text only. No rebuild timeline or re-entry protocol is set out here, because the point of this article is the step before it: break the cycle first, then talk about rebuilding.
+This article stops here deliberately: its subject is fixing the rules before the next deposit. What comes after — the rebuild itself — belongs to a separate article, [After the Blow-Up: A Recovery Protocol](/articles/after-the-blow-up-a-recovery-protocol/). No rebuild timeline or re-entry protocol is set out here, because the point of this article is the step before it: break the cycle first, then talk about rebuilding.
 
 ## Risk and limitations of this diagnosis
 

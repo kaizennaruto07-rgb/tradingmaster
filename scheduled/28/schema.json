@@ -3,7 +3,7 @@
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Losing Streak Probability Calculator: How to Calculate the Probability of Consecutive Losses",
+      "headline": "Losing Streak Probability Calculator: Consecutive Losses",
       "description": "Losing streak probability calculator guide: q^N for the next N losses, exact DP for at least one streak in T trades, and log for the expected longest streak.",
       "author": {
         "@type": "Person",

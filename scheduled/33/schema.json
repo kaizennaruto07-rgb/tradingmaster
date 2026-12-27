@@ -3,7 +3,7 @@
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Long Strangle Strategy: The Cheaper Big-Move Bet — and Exactly How Far the Market Must Move Before It Pays",
+      "headline": "Long Strangle Strategy: How Far Must the Market Move?",
       "description": "Long strangle strategy guide: OTM call + OTM put at different strikes, breakevens 25,665/24,335, max loss Rs 165/unit, flat payoff and when to use a strangle.",
       "author": {
         "@type": "Person",

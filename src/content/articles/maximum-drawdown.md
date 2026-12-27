@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["maximum drawdown in trading", "how to calculate maximum drawdown", "maximum drawdown formula", "what is a good maximum drawdown", "drawdown vs maximum drawdown", "maximum drawdown recovery", "how to reduce drawdown in trading", "maximum drawdown example"]
 ---
 
-*By Kaizen · 19 October 2026 · Monks Of Market*
 
 Every strategy evaluation secretly dodges one question: how bad can it get, really? This article answers it with a single number: the price a strategy charges you to trade it.
 
@@ -322,11 +321,16 @@ And borrow the prop-firm discipline — without copying their rules. Prop firms 
 
 Maximum drawdown is not trivia and it is not a trophy stat. It is a **sizing input**. [The position-sizing framework already taught the risk budget; MDD is how you reality-check it](/articles/position-sizing/): if the strategy's historical MDD is 25%, are you sized so that a repeat — plus the sample-luck margin — does not end you? If the honest answer is no, the fix is the size, not the strategy.
 
-The companion ratio comes tomorrow: the **Recovery Factor — net profit divided by maximum drawdown** — which asks whether the pain was worth it. That is [tomorrow's article](/articles/recovery-factor/). The recovery-math deep dive lives at [Trading Drawdown: The Mathematics of Recovery](/articles/trading-drawdown-mathematics-of-recovery/), and the risk-adjusted-return lens — the [Sharpe ratio for retail traders](/articles/sharpe-ratio-for-retail-traders/) — completes the tripod.
+The companion ratio comes tomorrow: the **[Recovery Factor — net profit divided by maximum drawdown](/articles/recovery-factor-will-you-make-it-back/)** — which asks whether the pain was worth it. That is [tomorrow's article](/articles/recovery-factor/). The recovery-math deep dive lives at [Trading Drawdown: The Mathematics of Recovery](/articles/trading-drawdown-mathematics-of-recovery/), and the risk-adjusted-return lens — the [Sharpe ratio for retail traders](/articles/sharpe-ratio-for-retail-traders/) — completes the tripod.
 
 So the close is simple. Maximum drawdown is the price of admission your strategy charges you. The question was never whether the price exists — it always does. The question is whether you can afford to keep paying it, in rupees, in months underwater, and in discipline. Measure it honestly, add what it hides, test whether you can sit through it, and size accordingly.
 
 **Tomorrow: recovery factor.**
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Maximum Drawdown FAQs
 

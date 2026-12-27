@@ -7,12 +7,12 @@
    "description": "Best option trading books matched to your stage \u2014 mechanics, strategies, Greeks, or volatility \u2014 plus a reading order and a system to turn books into skill.",
    "author": {
     "@type": "Person",
-    "@name": "Kaizen"
+    "name": "Kaizen"
    },
    "datePublished": "2026-11-20",
    "publisher": {
     "@type": "Organization",
-    "@name": "Monks Of Market"
+    "name": "Monks Of Market"
    }
   },
   {

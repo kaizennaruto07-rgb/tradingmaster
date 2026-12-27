@@ -7,12 +7,12 @@
    "description": "Futures vs options compared honestly: obligation, margin vs premium, max loss for buyers and sellers, time decay, and which fits your risk, capital, and time.",
    "author": {
     "@type": "Person",
-    "@name": "Kaizen"
+    "name": "Kaizen"
    },
    "datePublished": "2026-11-13",
    "publisher": {
     "@type": "Organization",
-    "@name": "Monks Of Market"
+    "name": "Monks Of Market"
    }
   },
   {

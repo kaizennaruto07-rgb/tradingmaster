@@ -11,8 +11,11 @@ in the loop, no tokens spent elsewhere. Cloudflare auto-deploys on push to
   row number, slug, publish date, title, live URL, exact repo paths for the
   article + schema, the schema import name, and the tool-CTA for the route
   file. Rows 12–65 cover Mon 30 Nov 2026 → Thu 3 Jun 2027.
-- `scheduled/<row>/article.md` — the article exactly as gated (never edited
-  by the workflow; pushed byte-identical).
+- `scheduled/<row>/article.md` — the article exactly as gated. The workflow
+  stamps the real publish date (IST) into the copy it publishes — frontmatter
+  `date:`, the visible byline, and schema `datePublished`/`dateModified` —
+  everything else is byte-identical to the gated file. If the date patterns
+  don't match, the run fails loudly rather than publishing backdated.
 - `scheduled/<row>/schema.json` — the Article + FAQPage schema for the row.
 - `scheduled/<row>/route.astro` — the route-file snapshot the bundle was
   built against (audit trail only; the workflow merges the queue's recorded

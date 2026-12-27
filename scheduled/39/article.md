@@ -1,5 +1,5 @@
 ---
-title: "What Is Futures Trading? A Plain-English Guide for Indian Retail Traders"
+title: "What Is Futures Trading? A Guide for Indian Traders"
 description: "What is futures trading? A plain-English guide for Indian traders: futures contracts, margin, leverage, daily settlement and expiry, with a worked example."
 meta_description: "What is futures trading? A plain-English guide for Indian traders: futures contracts, margin, leverage, daily settlement and expiry, with a worked example."
 date: 2026-11-13
@@ -271,7 +271,7 @@ A forward is a private, customised, over-the-counter agreement between two parti
 
 ## Futures vs options: the one-paragraph boundary
 
-The boundary is short: a futures contract obligates both parties to transact at expiry unless they close beforehand, while an option gives its buyer a choice — a right, not an obligation — for a premium. That is the whole distinction this guide needs; the full comparison, including which instrument suits which situation, belongs to the companion piece, Options vs Futures Trading. The companion beginners piece, Options vs Futures for Beginners, is not yet built.
+The boundary is short: a futures contract obligates both parties to transact at expiry unless they close beforehand, while an option gives its buyer a choice — a right, not an obligation — for a premium. That is the whole distinction this guide needs; the full comparison, including which instrument suits which situation, belongs to the companion piece, [Options vs Futures Trading](/articles/options-vs-futures-trading/). The companion beginners piece, Options vs Futures for Beginners, is not yet built.
 
 ## Perpetuals are not dated futures
 
@@ -303,7 +303,7 @@ Before entry, ask yourself these three questions, in rupees, not in general term
 2. At what price, or after what ₹ move, do I exit, no matter what I still believe about the longer term?
 3. What cash do I hold ready, right now, to meet a margin call that same day?
 
-If you cannot answer all three, the plain verdict is: **not yet**. Paper-trade and backtest first — the live paper-trading and backtesting articles on this site explain that practice path, without re-teaching it. The live position-sizing article and the live Position Size Calculator and Risk of Ruin Calculator tools are the next places to look once you do have a plan; sizing and ruin are not re-taught in this guide. Futures reward preparation and punish improvisation, and the cheapest tuition is practice that costs nothing.
+If you cannot answer all three, the plain verdict is: **not yet**. Paper-trade and backtest first — the [paper-trading](/articles/paper-trading-vs-real-trading/) and [backtesting](/articles/how-much-backtesting-is-enough/) articles on this site explain that practice path, without re-teaching it. The [position-sizing article](/articles/position-sizing/) and the [Position Size Calculator](/tools/position-size/) and [Risk of Ruin Calculator](/tools/risk-of-ruin/) tools are the next places to look once you do have a plan; sizing and ruin are not re-taught in this guide. Futures reward preparation and punish improvisation, and the cheapest tuition is practice that costs nothing.
 
 Practical next step: before trading any real contract, check the exchange's current contract specification/master file for that specific underlying — for its lot size, margin and settlement type.
 

@@ -8,8 +8,6 @@ tag: "Trading basics · Risk"
 keywords: ["can you make money from trading", "can beginners make money from trading", "can you make a living from trading", "how much do traders earn per month", "why do most traders lose money", "trading vs regular job", "trading expectancy"]
 ---
 
-*Educational content only — not financial advice. Trading involves risk of loss.*
-
 ## The Short Answer: Yes, Some Traders Make Money — Most Don't, and Income Is Nothing Like a Salary
 
 Yes, you can make money from trading. Some traders do it consistently, year after year, and treat it as a business.
@@ -63,7 +61,7 @@ Anyone who tells you trading income is easy is asking you to ignore the largest 
 
 ## Why "Can You Make Money From Trading" Is the Wrong Question
 
-Most beginners ask whether trading can pay. The better question is whether you can survive long enough to find out.
+Most beginners ask [whether trading can pay](/articles/how-to-earn-1000-rupees-per-day-from-trading/). The better question is whether you can survive long enough to find out.
 
 Consider a hypothetical trader, Rohan, who starts with ₹1,00,000 and risks 10% of his account on every trade. Five straight losses — an ordinary event for any strategy — leave him with about ₹59,000. That is a 41% drawdown from five trades.
 
@@ -275,6 +273,14 @@ If at any point the process stops being enjoyable or starts threatening money yo
 </svg>
 <figcaption>Income is the last step, not the first.</figcaption>
 </figure>
+
+*Educational content only — not financial advice. Trading involves risk of loss.*
+
+## Sources
+
+- [SEBI — *Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26)*, August 2026](https://www.sebi.gov.in/reports-and-statistics/research/aug-2026/study-profitability-of-individual-traders-in-the-equity-derivatives-segment-fy25-fy26-_103835.html) — SEBI's study of individual trader profitability and losses in equity derivatives, the source for the trader-loss figures cited in this article.
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently Asked Questions
 

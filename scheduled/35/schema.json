@@ -3,7 +3,7 @@
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Butterfly Spread Strategy: How the Four Legs Work, Where the Peak Really Is, and Why the Profit Zone Is So Narrow",
+      "headline": "Butterfly Spread Strategy: Why the Profit Zone Is Narrow",
       "description": "Butterfly spread strategy explained: 1-2-1 construction, breakevens, max profit and loss, and why the peak is a single point — one worked example.",
       "author": {
         "@type": "Person",

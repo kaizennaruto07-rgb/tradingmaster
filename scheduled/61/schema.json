@@ -3,7 +3,7 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "Call vs Put Options: The Difference, the Four Positions, and How to Choose",
+   "headline": "Call vs Put Options: The Difference and How to Choose",
    "description": "Call vs put options explained for beginners: what each contract does, the four positions they create, a mirrored worked example, and a plain rule for choosing.",
    "author": {
     "@type": "Person",

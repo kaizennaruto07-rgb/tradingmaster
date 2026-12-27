@@ -1,5 +1,5 @@
 ---
-title: "The Options Playbook (Brian Overby) — Summary: Which Play to Run, and When"
+title: "The Options Playbook — Summary (Brian Overby)"
 description: "The Options Playbook by Brian Overby, summarised as a decision ladder: outlook first, then the play. The five foundational plays, spreads, and the veto check."
 meta_description: "The Options Playbook by Brian Overby, summarised as a decision ladder: outlook first, then the play. The five foundational plays, spreads, and the veto check."
 date: 2026-11-22

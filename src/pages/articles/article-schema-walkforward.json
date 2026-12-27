@@ -7,12 +7,14 @@
       "description": "Walk-forward testing explained: run rolling windows, read the walk-forward efficiency ratio, and reach a go, fix, or reject verdict before risking capital.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen",
+        "url": "https://monksofmarket.com/about/"
       },
-      "datePublished": "2026-11-01",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-27",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

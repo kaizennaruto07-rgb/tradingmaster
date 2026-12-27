@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["why full kelly bankrupts traders", "full kelly dangerous", "kelly criterion overbetting", "estimation error kelly", "half kelly survival ladder", "kelly criterion retail traders", "kelly drawdown quit", "correlated positions kelly"]
 ---
 
-*By Kaizen · 26 October 2026 · Monks Of Market*
 
 Risk 1% per trade, risk 2% per trade — percentages chosen because they sound prudent, not because your strategy justifies them. Every retail trader who discovers Kelly has the same first reaction: finally, a formula that replaces those borrowed rules with the mathematically correct amount to risk — just your win rate and payoff ratio, turned into an exact percentage.
 
@@ -280,6 +279,11 @@ Kelly tells you the most you could ever justify betting — never the amount you
 Full Kelly bankrupts retail traders not because the formula is broken, but because it is used exactly backwards: as a target to hit, computed from guessed numbers, on correlated positions, before costs, with no cap. Reverse each of those errors and Kelly becomes what it was always best at being — a ceiling. Bet a fraction underneath it. Let the hard cap override it. Budget correlation against it. Re-estimate the inputs behind it every 50–100 trades, or quarterly, or after a clear regime change, whichever comes first. And when it returns zero or negative, do not trade.
 
 Size underneath the ceiling, and let the fraction, the cap and the re-estimation rule keep you in the game. The traders who last are rarely the ones who bet the most on their best idea. They are the ones whose sizing let them stay in the game long enough for their edge — if it was real — to show up. For a final check on whether your chosen size can ruin you before your edge can pay, the [Risk of Ruin Calculator](/tools/risk-of-ruin/) is the natural next step, and the [Position Size Calculator](/tools/position-size/) converts any rupee risk you settle on into an actual position.
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently Asked Questions
 

@@ -89,7 +89,7 @@ Now hold the damage fixed instead of the streak, and watch the streak disappear 
 1. **Eleven consecutive losses at 1% risk per trade: approximately 10.47%.** A long, grinding streak at small size.
 2. **Two consecutive losses at 5% risk per trade: approximately 9.75%.** A short streak at large size, reaching roughly the same damage in two trades.
 3. **A single gap or oversized loss larger than the planned risk.** One trade that loses far more than r — for example, a gap beyond the stop — can produce a large drawdown with no streak at all.
-4. **A slow bleed of alternating wins and losses with negative expectancy and no streak at all.** Wins interspersed with larger losses drag equity down gradually, without ever producing a run of consecutive losses long enough to trigger a streak alarm.
+4. **A slow bleed of alternating wins and losses with negative [expectancy](/articles/what-is-trading-expectancy/) and no streak at all.** Wins interspersed with larger losses drag equity down gradually, without ever producing a run of consecutive losses long enough to trigger a streak alarm.
 
 A streak-only alarm would miss three of the four paths: the single large loss, the slow bleed, and arguably the two-loss path if the alarm threshold is set high. That is why a streak count cannot be your survival alarm. It watches only one road to a drawdown, while drawdown watches the destination itself, however it was reached. A slow bleed is caught by checking peak-to-trough drawdown at every review, not by waiting for a streak alarm.
 
@@ -141,11 +141,11 @@ The practical point is simple. When you assess a drawdown, ask both questions: h
 
 This is the article's deliverable. Two alarms, two different responses, decided in advance — not in the heat of a losing run.
 
-**Streak alarm → review the process.** When a streak reaches your pre-decided review trigger, stop and review the process: were the trades consistent with your win rate, were losses clustering for an identifiable reason, were your rules followed? This article adopts the normal-vs-red-flag verdict procedure of the staged companion article How Many Losing Trades in a Row Is Normal identically, and points to that article in plain text only for the procedure itself. The procedure is not re-taught here, and no competing verdict rule is offered.
+**Streak alarm → review the process.** When a streak reaches your pre-decided review trigger, stop and review the process: were the trades consistent with your win rate, were losses clustering for an identifiable reason, were your rules followed? This article adopts the normal-vs-red-flag verdict procedure of the companion article [How Many Losing Trades in a Row Is Normal](/articles/how-many-losing-trades-in-a-row-is-normal/) identically, and points to that article for the procedure itself. The procedure is not re-taught here, and no competing verdict rule is offered.
 
-For the question of the longest streak you might face over a career, the staged companion article The Longest Losing Streak You Will Ever Face is pointed to in plain text only, and its table is not rebuilt here.
+For the question of the longest streak you might face over a career, see the companion article [The Longest Losing Streak You Will Ever Face](/articles/the-longest-losing-streak-youll-ever-face/); its table is not rebuilt here.
 
-**Drawdown alarm → act on risk.** When drawdown reaches a pre-committed level, act on size and activity — not on opinions about the next trade. For the session itself, this article adopts the session-stop rule of the staged companion article Revenge Trading Circuit-Breaker identically, and points to that article in plain text only; the session rule is not restated here as a competing ladder.
+**Drawdown alarm → act on risk.** When drawdown reaches a pre-committed level, act on size and activity — not on opinions about the next trade. For the session itself, this article adopts the session-stop rule of the companion article [Revenge Trading Circuit-Breaker](/articles/the-revenge-trading-circuit-breaker/) identically, and points to that article for it; the session rule is not restated here as a competing ladder.
 
 Alongside it, this article states its own pre-committed drawdown sizing-down tier once, as its risk-action rule. Default starting tier: halve risk per trade at a 10% drawdown, and stop opening new trades at a 20% drawdown until the process review is complete. Set the levels lower before trading if your risk per trade is higher or your tolerance for capital loss is lower. This tier is a pre-committed starting default to adopt or adapt before trading, not personal advice, and no rule here guarantees profit or prevents loss. The discipline is in pre-committing the levels before you trade.
 
@@ -155,7 +155,7 @@ That is the whole rule. A streak alarm never, by itself, changes your size. A dr
 
 ## Recovery Asymmetry: Why Depth, Not Count, Decides How Hard Climbing Back Is
 
-Recovery from drawdown is asymmetric: the gain needed to return to the peak is always larger than the drawdown itself, because the gain is earned on reduced equity, not on the original peak. The required gain is drawdown ÷ (1 − drawdown). This is presented here as one compact consequence table only; the full recovery lesson belongs to the companion article Trading Drawdown: Mathematics of Recovery, pointed to in plain text only, and is not re-taught here.
+Recovery from drawdown is asymmetric: the gain needed to return to the peak is always larger than the drawdown itself, because the gain is earned on reduced equity, not on the original peak. The required gain is drawdown ÷ (1 − drawdown). This is presented here as one compact consequence table only; the full recovery lesson belongs to the companion article [Trading Drawdown: Mathematics of Recovery](/articles/trading-drawdown-mathematics-of-recovery/), and is not re-taught here.
 
 | Drawdown | Gain required to recover |
 |---|---|
@@ -190,7 +190,7 @@ The bridge formula assumes each loss equals exactly r of then-current equity, wi
 
 Trading can lose capital, including through leverage, gaps beyond stops, and expiry effects where applicable. No streak rule, drawdown rule, or sizing rule discussed here guarantees profit or prevents loss. Past or hypothetical streak and drawdown arithmetic is not a promise about future results. The ₹1,00,000 worked example is illustrative fixed-risk arithmetic, not a recommendation or a typical outcome.
 
-For background on how losing streaks affect accounts and on drawdown in general, the companion articles How Losing Streaks Affect Trading Accounts and Maximum Drawdown are pointed to in plain text only. How much drawdown is normal has no single answer in this article: it depends on risk per trade, strategy and the trader's own pre-committed limits, which is why the two-alarm rule above asks you to set those limits before you trade rather than borrowing someone else's number.
+For background on how losing streaks affect accounts and on drawdown in general, see the companion articles [How Losing Streaks Affect Trading Accounts](/articles/how-losing-streaks-affect-trading-accounts/) and [Maximum Drawdown](/articles/maximum-drawdown/). How much drawdown is normal has no single answer in this article: it depends on risk per trade, strategy and the trader's own pre-committed limits, which is why the two-alarm rule above asks you to set those limits before you trade rather than borrowing someone else's number.
 
 When to stop trading after losses, then, is not a feeling to interpret mid-session. It is a decision made in advance: a streak trigger sends you to a process review, and a drawdown level sends you to smaller size or to a stop — each alarm doing its own job, and neither doing the other's.
 

@@ -8,7 +8,6 @@ tag: "Strategy validation · Trading psychology"
 keywords: ["what is a trading edge", "how to know if you have a trading edge", "is trading luck or skill", "trading edge examples", "trading edge vs luck", "types of trading edge", "how many trades to prove an edge", "do i have an edge in trading"]
 ---
 
-*By Kaizen · 18 October 2026 · Monks Of Market*
 
 Here is a published experiment. Take 10,000 traders. Give each one a coin: heads the account gains 2%, tails it loses 2%. Fifty flips a year, a small round-trip cost on every flip. Nobody has any edge. Nobody knows anything. Five years.
 
@@ -281,6 +280,10 @@ And the honest limits of the protocol itself:
 - **Edges erode as conditions change.** Verification is dated. A verdict from last year is a rumour about this year.
 - **Costs and rules change.** Fee figures in this article were verified on 2026-10-18 and must be re-verified on publish day; never treat a cost number as permanent.
 - **A verified backtest can still fail in live execution.** Slippage, missed fills, hesitation, and the gap between clicking a button in a calm backtest and clicking it in a live drawdown — the protocol checks the rule, not the trader executing it.
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
 
 ## Frequently asked questions
 

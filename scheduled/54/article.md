@@ -199,7 +199,7 @@ And the risk disclosure, because it is not optional: every one of these strategi
 
 **Who should read it:** the intermediate trader who already knows basic calls and puts, has placed real or paper trades, and has started noticing that volatility — not direction — is deciding whether those trades make money. If implied volatility, skew, and the shape of the volatility surface have started shaping your trade selection, this is your book. Motivated beginners who already understand the mechanics can read it too, but they should expect to work through it slowly and re-read chapters.
 
-**Who should not read it yet:** anyone who has not yet learned basic options mechanics — what a call and a put are, how expiry works, how to read an option chain. That reader will drown in this book, and drowning is not learning. Read the mechanics first, place some trades — real or paper — and come back when volatility is already a question you are asking, not before. The hub guide to the best option trading books (plain-text pointer: *Best Option Trading Books* on this site) matches the right first book to your stage.
+**Who should not read it yet:** anyone who has not yet learned basic options mechanics — what a call and a put are, how expiry works, how to read an option chain. That reader will drown in this book, and drowning is not learning. Read the mechanics first, place some trades — real or [paper](/articles/paper-trading-vs-real-trading/) — and come back when volatility is already a question you are asking, not before. The hub guide to the [best option trading books](/articles/option-trading-books/) matches the right first book to your stage.
 
 **The readiness ladder — three steps, in order:**
 

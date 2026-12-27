@@ -7,12 +7,12 @@
    "description": "A stop loss is a pre-set order to exit when price hits your level. Learn trigger vs fill price, slippage, gaps and the guarantee trade-off, with one example.",
    "author": {
     "@type": "Person",
-    "@name": "Kaizen"
+    "name": "Kaizen"
    },
    "datePublished": "2026-11-14",
    "publisher": {
     "@type": "Organization",
-    "@name": "Monks Of Market"
+    "name": "Monks Of Market"
    }
   },
   {

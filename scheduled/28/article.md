@@ -1,5 +1,5 @@
 ---
-title: "Losing Streak Probability Calculator: How to Calculate the Probability of Consecutive Losses"
+title: "Losing Streak Probability Calculator: Consecutive Losses"
 description: "Losing streak probability calculator guide: q^N for the next N losses, exact DP for at least one streak in T trades, and log for the expected longest streak."
 meta_description: "Losing streak probability calculator guide: q^N for the next N losses, exact DP for at least one streak in T trades, and log for the expected longest streak."
 date: 2026-11-07
@@ -10,7 +10,7 @@ keywords: ["losing streak probability calculator", "probability of losing streak
 
 *By Kaizen · 7 November 2026 · Monks Of Market*
 
-A losing streak feels personal when you are in it. The calculation behind it is not. This article teaches you how to calculate the probability of consecutive losses yourself, using formulas, recomputed tables, and spreadsheet steps — no interactive tool is needed, and Monks Of Market does not claim to offer a losing-streak calculator tool here.
+A [losing streak](/articles/how-losing-streaks-affect-trading-accounts/) feels personal when you are in it. The calculation behind it is not. This article teaches you how to calculate the probability of consecutive losses yourself, using formulas, recomputed tables, and spreadsheet steps — no interactive tool is needed, and Monks Of Market does not claim to offer a losing-streak calculator tool here.
 
 There is one trap to avoid before you calculate anything: there is no single "losing streak probability." The answer depends entirely on which question you are asking. Keep the three questions below apart, and label every number by its question and method.
 
@@ -22,7 +22,7 @@ There is one trap to avoid before you calculate anything: there is no single "lo
 
 **Question 3 — The expected longest streak in T trades.** The formula is approximately log(T) / log(1/q). This is an average longest run for a sample of that size, not a maximum and not a prediction for your next sample.
 
-One win rate, carried through all three questions, shows why the distinction matters. At a **55% win rate** (loss rate q = 0.45):
+One [win rate](/articles/win-rate-vs-risk-reward/), carried through all three questions, shows why the distinction matters. At a **55% win rate** (loss rate q = 0.45):
 
 - Next 5 losses in a row (Question 1, q^N): **1.8%**
 - At least one 5-loss streak in 100 trades (Question 2, exact DP): **64.7%**
@@ -63,7 +63,7 @@ Your win rate, p, is the share of your trades that win. Your loss rate, q, is si
 
 So at a 55% win rate, p = 0.55 and q = 0.45. At a 60% win rate, q = 0.40. Every formula in this article takes p — and therefore q — as a single fixed input.
 
-Where should that win rate come from? From your own backtest or your own live trade log. Use the win rate you actually recorded, not a win rate you hope for. Win rate is an input here and nothing more; this article does not re-teach other strategy measures.
+Where should that win rate come from? From your own [backtest](/articles/how-much-backtesting-is-enough/) or your own live trade log. Use the win rate you actually recorded, not a win rate you hope for. Win rate is an input here and nothing more; this article does not re-teach other strategy measures.
 
 For this article, a "win" is a trade closed at a profit. A breakeven or scratch trade — one closed at about zero — is not a win: count it in your total trades as a non-win, and apply that same rule consistently across your whole log, so the win rate you feed into every formula means the same thing throughout.
 
@@ -119,7 +119,7 @@ The exact-DP method, in plain language, works like this:
 3. A loss from run N−1 leaves the no-streak total entirely — that is the moment an N-streak has occurred.
 4. After T trades, the probability of at least one N-streak is **1 minus the surviving no-streak total**.
 
-The recomputed exact-DP tables below were cross-checked by Monte Carlo simulation (200,000 simulated trade sequences per checked cell), and the published figures are the DP values, not the simulation values.
+The recomputed exact-DP tables below were cross-checked by [Monte Carlo simulation](/articles/monte-carlo-simulation-for-traders/) (200,000 simulated trade sequences per checked cell), and the published figures are the DP values, not the simulation values.
 
 Carried through at the same 55% win rate: the probability of at least one 5-loss streak in 100 trades is **64.7% by exact DP**, versus **1.8%** for the next 5 losses in a row by q^N. Same streak length, same win rate, completely different questions — and completely different answers.
 
@@ -218,7 +218,7 @@ Worked checks at 55%: =LN(100) / LN(1/0.45) = about 5.8, and =LN(1000) / LN(1/0.
 
 A streak length becomes a money number in two steps, assuming equal risk per trade and ignoring compounding within the streak (real position sizes vary, so treat this as an approximation):
 
-**Drawdown = streak length × risk per trade**
+**[Drawdown](/articles/maximum-drawdown/) = streak length × risk per trade**
 **Recovery gain needed = drawdown / (1 − drawdown)**
 
 One worked example: with ₹1,00,000 of capital and 1% risk per trade (₹1,000 per trade), a 5-loss streak loses ₹5,000, which is a **5% drawdown**. The recovery needed is 5% / 95% = **5.26%**, or ₹5,000 on the remaining ₹95,000, just to get back to ₹1,00,000.
@@ -239,7 +239,7 @@ Real trading can cluster. Regime changes, correlated positions, and strategy dec
 
 This is the gambler's fallacy, and it follows directly from independence. After a run of losses, the next trade's win probability is still p under this model. A high at-least-one probability for a sample — say, 64.7% for a 5-streak in 100 trades at 55% — describes the sample as a whole. It never means a win is "due" after 5 losses, and it never means the next trade is more likely to win because losses have piled up.
 
-By the same logic, a streak alone does not prove a strategy is broken. Probability and evidence are different things: the formulas tell you how often a streak of a given length is expected to appear, while judging whether a particular streak signals a real problem is a separate question, covered in the separate article titled "How Many Losing Trades in a Row Is Normal" (plain-text pointer; that article is staged, not live, and is not linked here).
+By the same logic, a streak alone does not prove a strategy is broken. Probability and evidence are different things: the formulas tell you how often a streak of a given length is expected to appear, while judging whether a particular streak signals a real problem is a separate question, covered in the separate article titled "[How Many Losing Trades in a Row Is Normal](/articles/how-many-losing-trades-in-a-row-is-normal/)".
 
 ## Frequently Asked Questions
 

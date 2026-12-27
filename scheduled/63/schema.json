@@ -7,12 +7,12 @@
    "description": "Learn how to read an option chain step by step \u2014 layout, bid-ask, volume, open interest, PCR and max pain \u2014 worked on one illustrative chain for beginners.",
    "author": {
     "@type": "Person",
-    "@name": "Kaizen"
+    "name": "Kaizen"
    },
    "datePublished": "2026-11-25",
    "publisher": {
     "@type": "Organization",
-    "@name": "Monks Of Market"
+    "name": "Monks Of Market"
    }
   },
   {

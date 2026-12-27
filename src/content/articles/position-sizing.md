@@ -8,8 +8,6 @@ tag: "Trading mathematics · Position sizing"
 keywords: ["position sizing", "how much should i risk per trade", "position sizing formula", "how to calculate position size in trading", "position size calculator", "what is the 1% rule in trading"]
 ---
 
-*Educational content only — not financial advice. Trading involves risk of loss.*
-
 ## Position Sizing in Trading: How Much Should You Risk Per Trade? (Indian Trader's Guide)
 
 You found a setup. You know your entry, your stop, your target. One question remains, and it decides whether this trade is a controlled cost or a gamble: **how many do I buy?**
@@ -431,3 +429,10 @@ No. Sizing controls variance and drawdown, not expectancy — multiplying a nega
 *Kaizen writes about the mathematics of trading at Monks Of Market — expectancy, risk, and the unglamorous arithmetic behind surviving markets.*
 
 **Educational disclaimer:** This article is for educational purposes only and is not financial advice, investment advice, or a recommendation to trade any instrument. Trading — especially leveraged F&O — carries substantial risk of loss, including losses exceeding your margin. SEBI's FY26 study found ~87.7% of individual Indian F&O traders were net loss-makers. Past or hypothetical performance never guarantees future results. Consult a SEBI-registered investment adviser before making trading decisions.
+
+*Educational content only — not financial advice. Trading involves risk of loss.*
+
+## Sources
+
+- [SEBI — *Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26)*, August 2026](https://www.sebi.gov.in/reports-and-statistics/research/aug-2026/study-profitability-of-individual-traders-in-the-equity-derivatives-segment-fy25-fy26-_103835.html) — SEBI's study of individual trader profitability and losses in equity derivatives, the source for the trader-loss figures cited in this article.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).

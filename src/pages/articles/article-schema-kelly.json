@@ -7,13 +7,14 @@
       "description": "A 60% win rate at R=1.5 gives 33.33% full Kelly — ₹66,667 on ₹2,00,000. The formula, half and quarter Kelly, and how to turn Kelly % into shares, worked in ₹.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen",
+        "name": "Kaizen",
         "url": "https://monksofmarket.com/about/"
       },
       "datePublished": "2026-10-25",
+      "dateModified": "2026-12-27",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

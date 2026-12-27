@@ -1,5 +1,5 @@
 ---
-title: "Options as a Strategic Investment — Summary (Lawrence G. McMillan)"
+title: "Options as a Strategic Investment — Summary (McMillan)"
 description: "A plain-language summary of McMillan's Options as a Strategic Investment: the strategy-selection map, the volatility fork, and how to use the book well."
 meta_description: "A plain-language summary of McMillan's Options as a Strategic Investment: the strategy-selection map, the volatility fork, and how to use the book well."
 date: 2026-11-21

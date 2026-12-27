@@ -2,13 +2,12 @@
 title: "In-Sample vs Out-of-Sample: The Honest Split"
 description: "In-sample vs out-of-sample testing: the honest chronological split, the no-touch rule, and how to read the comparison with go, fix, and reject verdict bands."
 meta_description: "In-sample vs out-of-sample testing: the honest chronological split, the no-touch rule, and how to read the comparison with go, fix, and reject verdict bands."
-date: 2026-11-01
+date: 2026-12-14
 author: Kaizen
 tag: "Trading mathematics · Strategy validation"
 keywords: ["in-sample vs out-of-sample testing", "out-of-sample backtesting", "in-sample data", "out-of-sample data", "backtest split", "train test split trading", "70/30 split backtest", "overfitting test", "curve fitting", "walk-forward analysis", "strategy validation", "out-of-sample degradation"]
 ---
 
-*By Kaizen · 1 November 2026 · Monks Of Market*
 
 A backtest judged on the data it was tuned on is a rehearsal, not a test. That sentence is the whole article. Everything below is the procedure that follows from it: how to cut your history into two pieces, how to keep the second piece honest, and how to read the comparison without fooling yourself.
 

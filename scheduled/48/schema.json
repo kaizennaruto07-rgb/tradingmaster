@@ -7,12 +7,12 @@
    "description": "The Disciplined Trader summary: how beliefs filter every setup, the three stages to consistent trading, and one restructuring protocol to run this week.",
    "author": {
     "@type": "Person",
-    "@name": "Kaizen"
+    "name": "Kaizen"
    },
    "datePublished": "2026-11-18",
    "publisher": {
     "@type": "Organization",
-    "@name": "Monks Of Market"
+    "name": "Monks Of Market"
    }
   },
   {

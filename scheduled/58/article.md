@@ -1,5 +1,5 @@
 ---
-title: "The Bible of Options Strategies — Summary: How to Pick the Right Strategy for Your Market View"
+title: "The Bible of Options Strategies — Summary (Guy Cohen)"
 description: "Summary of Guy Cohen's The Bible of Options Strategies: use its purpose-first system and strategy table to pick the right strategy for your market view."
 meta_description: "Summary of Guy Cohen's The Bible of Options Strategies: use its purpose-first system and strategy table to pick the right strategy for your market view."
 date: 2026-11-23

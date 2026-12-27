@@ -7,12 +7,12 @@
       "description": "In-sample vs out-of-sample testing: the honest chronological split, the no-touch rule, and how to read the comparison with go, fix, and reject verdict bands.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen"
       },
       "datePublished": "2026-11-01",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

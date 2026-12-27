@@ -8,8 +8,6 @@ tag: "Trading mathematics · Win rate"
 keywords: ["win rate vs risk reward trading", "what win rate to be profitable", "risk reward ratio trading explained", "how to calculate risk reward ratio", "low win rate trading strategy"]
 ---
 
-*Educational content only — not financial advice. Trading involves risk of loss.*
-
 Ask ten traders which matters more — winning often or winning big — and you'll get a fight, not an answer. The "win rate is king" camp will show you their 75% green screenshots. The "risk-reward is everything" camp will show you one monster 1:5 trade. Both are showing you half an equation and calling it the whole thing.
 
 So here's the short answer: **neither win rate nor risk-reward wins on its own. What makes you money is how the two combine.** A 90% win rate can bleed an account dry. A 30% win rate can build one. The difference is the other half of the pair.
@@ -340,6 +338,12 @@ Step 3: minimum R:R = (1 ÷ 0.425) − 1 = **1:1.35**. The realized 1:1.5 clears
 The question you started with — "which one actually makes me money?" — now has a working answer: **the pair, measured on your own realized numbers, with expectancy positive after costs, in a combination you can execute through its worst streak.** Everything else is commentary.
 
 ---
+
+*Educational content only — not financial advice. Trading involves risk of loss.*
+
+## Sources
+
+- [SEBI — *Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26)*, August 2026](https://www.sebi.gov.in/reports-and-statistics/research/aug-2026/study-profitability-of-individual-traders-in-the-equity-derivatives-segment-fy25-fy26-_103835.html) — SEBI's study of individual trader profitability and losses in equity derivatives, the source for the trader-loss figures cited in this article.
 
 ### Frequently asked questions
 

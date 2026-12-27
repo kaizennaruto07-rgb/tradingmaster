@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["kelly criterion calculator", "kelly criterion trading", "how to calculate kelly criterion", "kelly formula win rate payoff ratio", "fractional kelly", "half kelly quarter kelly", "kelly criterion position sizing", "kelly percentage to shares"]
 ---
 
-*By Kaizen · 25 October 2026 · Monks Of Market*
 
 ## How Much of Your Account Should One Trade Risk? Kelly's Answer: the Percentage Your Own Edge Justifies — Used as a Ceiling, Never as a Target
 

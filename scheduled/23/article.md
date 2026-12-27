@@ -10,13 +10,9 @@ keywords: ["net expectancy", "net expectancy after costs", "trading costs audit"
 
 *By Kaizen · 5 November 2026 · Monks Of Market*
 
-# Net Expectancy: Your Edge After Everything
+This article is not another explanation of expectancy. It is a workbook for your net expectancy — your edge after every cost. Open your broker statement and your [trade journal](/articles/trading-journal-what-to-track-beyond-pnl/), work through them line by line, and finish with two things: the cost line that does the most damage to your edge, and a decision about what to change — the cost line, the frequency, or the system itself.
 
-*By Kaizen, Monks Of Market*
-
-This article is not another explanation of expectancy. It is a workbook for your net expectancy — your edge after every cost. Open your broker statement and your trade journal, work through them line by line, and finish with two things: the cost line that does the most damage to your edge, and a decision about what to change — the cost line, the frequency, or the system itself.
-
-If you need the underlying method first, go to these articles first and come back: [What Is Trading Expectancy?](https://monksofmarket.com/articles/what-is-trading-expectancy/) for the concept, [How to Calculate Real Expectancy](https://monksofmarket.com/articles/how-to-calculate-real-expectancy/) for working it out from real trades, [Break-Even Win Rate](https://monksofmarket.com/articles/break-even-win-rate/) for the break-even method, and [Profit Factor](https://monksofmarket.com/articles/profit-factor/) for the related summary measure. In R terms, in one compact line: with ₹7,500 initial risk per trade, a ₹600 round-turn cost is ₹600 ÷ ₹7,500 = 0.08R, so +0.20R − 0.08R = +0.12R net. The companion piece R-Multiples: How Professionals Measure Expectancy covers R measurement in full. It is mentioned here as a plain-text pointer only, because that article is staged and not yet live, so no link is given here.
+If you need the underlying method first, go to these articles first and come back: [What Is Trading Expectancy?](/articles/what-is-trading-expectancy/) for the concept, [How to Calculate Real Expectancy](/articles/how-to-calculate-real-expectancy/) for working it out from real trades, [Break-Even Win Rate](/articles/break-even-win-rate/) for the break-even method, and [Profit Factor](/articles/profit-factor/) for the related summary measure. In R terms, in one compact line: with ₹7,500 initial risk per trade, a ₹600 round-turn cost is ₹600 ÷ ₹7,500 = 0.08R, so +0.20R − 0.08R = +0.12R net. The companion piece [R-Multiples: How Professionals Measure Expectancy](/articles/r-multiples-how-professionals-measure-expectancy/) covers R measurement in full.
 
 Everything that follows assumes one setup, one set of rules, and one period. If your rules changed halfway through, you have two samples, not one — split them before you start, and audit each separately.
 
@@ -45,7 +41,7 @@ This article quotes no brokerage, exchange, tax or statutory rate, because rates
 
 ## Step 2: The One Convention This Workbook Uses
 
-This workbook subtracts costs as their own term: **net expectancy = gross expectancy − average round-turn cost per trade.** The cost line stays visible, which is the whole point of a ranking workbook — fold the cost into the averages and you can no longer see what it cost you. For the method of working expectancy out from real trades, see [How to Calculate Real Expectancy](https://monksofmarket.com/articles/how-to-calculate-real-expectancy/).
+This workbook subtracts costs as their own term: **net expectancy = gross expectancy − average round-turn cost per trade.** The cost line stays visible, which is the whole point of a ranking workbook — fold the cost into the averages and you can no longer see what it cost you. For the method of working expectancy out from real trades, see [How to Calculate Real Expectancy](/articles/how-to-calculate-real-expectancy/).
 
 ## Step 3: Worked Diagnosis — One Setup, One Verdict
 
@@ -74,7 +70,7 @@ Read this as a ranking demonstration. The ₹1,200 round-turn cost line is the l
 </svg>
 </figure>
 
-For the break-even method, see [Break-Even Win Rate](https://monksofmarket.com/articles/break-even-win-rate/).
+For the break-even method, see [Break-Even Win Rate](/articles/break-even-win-rate/).
 
 ## Step 4: Price the Month, Not Just the Trade
 
@@ -85,7 +81,7 @@ A per-trade cost looks small. The number of trades taken is the multiplier that 
 | ₹600 per trade | 40 | ₹600 × 40 = ₹24,000 per month |
 | ₹600 per trade | 400 | ₹600 × 400 = ₹2,40,000 per month |
 
-Same cost, ten times the frequency, ten times the drag. This framing prices only per-trade costs charged on every trade; some charges are value- or outcome-dependent, so this is the per-trade-cost drag, not every conceivable charge. The conclusion follows directly: a high-turnover system needs a much larger gross edge to survive, and trading more of a system with a negative net expectancy does not dilute the loss — it multiplies it.
+Same cost, ten times the frequency, ten times the drag. This framing prices only per-trade costs charged on every trade; some charges are value- or outcome-dependent, so this is the per-trade-cost drag, not every conceivable charge. The conclusion follows directly: a [high-turnover system](/articles/overtrading/) needs a much larger gross edge to survive, and trading more of a system with a negative net expectancy does not dilute the loss — it multiplies it.
 
 **Missed fills belong in this step, not in a footnote.** A setup that never fills costs nothing in commission but pays nothing either, and it must not silently disappear from the audit. Log it alongside the audit: over the same period, for the same setup, record setups spotted versus fills taken, and report the fill rate next to your net expectancy. For example, 50 setups spotted and 40 fills taken is a fill rate of 40 ÷ 50 = 80%. The audit's frequency is fills taken — the trades that actually paid costs and actually earned or lost money — with the missed setups reported alongside, not dropped. A low fill rate changes the diagnosis: the problem may be execution and fill discipline rather than the setup's gross edge, and you cannot tell which until you log both numbers.
 
@@ -100,7 +96,7 @@ Ranking is only useful if it ends in a decision. Find your biggest line from Ste
 | Frequency drag (the monthly total from Step 4) | No single trade is expensive; the sheer number of trades is | The frequency — fewer trades of a thin system, or a gross edge large enough to carry the monthly total |
 | No single line is large, yet net expectancy is still at or below zero | The gross edge itself is too thin for any realistic cost load | The system — a larger gross edge, or a different setup altogether |
 
-Whichever row you land on, the decision rule is the same: above zero after everything, you have an edge on that sample; at or below zero, you have no edge. A small positive net expectancy can still be fragile — a thin edge on a small sample deserves more caution, not a celebration. For how large a sample you need, see [How to Calculate Real Expectancy](https://monksofmarket.com/articles/how-to-calculate-real-expectancy/). For why position sizing does not change the sign of expectancy, and why a positive past expectancy does not guarantee future results, see [What Is Trading Expectancy?](https://monksofmarket.com/articles/what-is-trading-expectancy/).
+Whichever row you land on, the decision rule is the same: above zero after everything, you have an edge on that sample; at or below zero, you have no edge. A small positive net expectancy can still be fragile — a thin edge on a small sample deserves more caution, not a celebration. For how large a sample you need, see [How to Calculate Real Expectancy](/articles/how-to-calculate-real-expectancy/). For why [position sizing](/articles/position-sizing/) does not change the sign of expectancy, and why a positive past expectancy does not guarantee future results, see [What Is Trading Expectancy?](/articles/what-is-trading-expectancy/).
 
 ## Frequently Asked Questions
 
@@ -129,6 +125,6 @@ You do not need a new tool for this. You need your journal or broker statement, 
 3. **Split it into lines and rank them.** Separate the gross result from each deduction — visible statement charges, spread estimated from fill prices, slippage estimated from fill prices, taxes and financing where applicable — using the average-cost-per-trade bridge from Step 1 when charges vary. Rank the lines largest first; the biggest line is where any change pays most. If you started from total net P&L, gross per trade = net per trade + average cost per trade.
 4. **Decide by the zero line.** Above zero after everything, you have an edge on that sample — trade it with sizing that respects its fragility, and keep auditing. At or below zero, you have no edge. Then, following Step 5's table, the cost line, the frequency, or the system must change.
 
-For the outlier check — recomputing net expectancy without your single best trade — see [How to Calculate Real Expectancy](https://monksofmarket.com/articles/how-to-calculate-real-expectancy/).
+For the outlier check — recomputing net expectancy without your single best trade — see [How to Calculate Real Expectancy](/articles/how-to-calculate-real-expectancy/).
 
 That is the whole audit. Quote the net number, state its cost basis, name its sample size and its fill rate — and never again let a gross figure do the deciding.

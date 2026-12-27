@@ -10,7 +10,7 @@ keywords: ["stop loss for options trading", "stop loss in options trading", "opt
 
 *By Kaizen · 15 November 2026 · Monks Of Market*
 
-A stop loss on an options trade is a preset exit level that closes the position when a chosen price is reached, so that one wrong trade cannot turn into an account-damaging loss. That much is the same as for any trade — the companion piece Stop Loss Meaning covers the definition, and Stop Loss in Trading covers placement in general. What is different about options is *which* price the stop watches, and what can move that price without the trade idea changing at all.
+A stop loss on an options trade is a preset exit level that closes the position when a chosen price is reached, so that one wrong trade cannot turn into an account-damaging loss. That much is the same as for any trade — the companion piece [Stop Loss Meaning](/articles/stop-loss-meaning/) covers the definition, and [Stop Loss in Trading](/articles/stop-loss-in-trading/) covers placement in general. What is different about options is *which* price the stop watches, and what can move that price without the trade idea changing at all.
 
 That difference is why so many options traders feel cheated by their stops. They copy a stock stop onto an option, the option gets stopped out, and then the underlying moves exactly the way they predicted — too late. The stop did its job on the price it was watching. It was watching the wrong price, or the right price with the wrong distance, or the right price with no time limit attached. This article fixes that, with one decision procedure and one worked example carried through every method, so the methods can be compared fairly instead of each getting its own flattering numbers.
 
@@ -20,7 +20,7 @@ This is educational content only, not investment advice. No stop loss method gua
 
 An options stop is a preset exit, decided before entry, that closes the position when either the underlying reaches the level that invalidates the trade idea, or the option premium falls (for a buyer) or rises (for a seller) to a level that caps the loss. The choice between those two triggers — underlying or premium — is the single most important stop decision an options trader makes, and it has to be made before entry, not improvised while the position is losing money.
 
-One example runs through this whole article, so every method is judged on the same numbers. All figures are per-unit premium arithmetic — the price of one unit of the option — and are never converted to any contract size. Capital is Rs 1,00,000. Account risk is 1% per trade, which is Rs 1,000. The buyer trade is a call bought at Rs 120 premium per unit. Keep those numbers in mind; every calculation below uses them.
+One example runs through this whole article, so every method is judged on the same numbers. All figures are per-unit premium arithmetic — the price of one unit of the option — and are never converted to any contract size. Capital is Rs 1,00,000. Account risk is [1% per trade](/articles/trading-rules-of-thumb-ranked-by-evidence/), which is Rs 1,000. The buyer trade is a call bought at Rs 120 premium per unit. Keep those numbers in mind; every calculation below uses them.
 
 ## Why stock stops fail on options
 

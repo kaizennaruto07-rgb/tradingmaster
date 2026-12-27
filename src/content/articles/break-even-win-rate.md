@@ -8,8 +8,6 @@ tag: "Trading mathematics · Breakeven"
 keywords: ["break even win rate formula", "breakeven win rate calculator", "what win rate to be profitable", "break even win rate with costs", "minimum win rate trading"]
 ---
 
-*Educational content only — not financial advice. Trading involves risk of loss.*
-
 Every strategy has a number it must beat. Fall below it and you lose money — however confident you felt about the entries. That number is the **break-even win rate**: the minimum win rate, given your average win and average loss, that stops the bleeding.
 
 Most traders have seen the textbook formula. Far fewer have computed the version that includes their actual trading costs — and that is the only version that matters. This article gives you both, plus the worksheet that turns the number into something you can act on: comparing your *planned* breakeven against your *realized* breakeven from your own trade history.
@@ -367,6 +365,14 @@ No formula in this article removes risk from trading, and several limits deserve
 - **30 trades is a starting snapshot**, not statistical proof of edge.
 
 ---
+
+*Educational content only — not financial advice. Trading involves risk of loss.*
+
+## Sources
+
+- [SEBI — *Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26)*, August 2026](https://www.sebi.gov.in/reports-and-statistics/research/aug-2026/study-profitability-of-individual-traders-in-the-equity-derivatives-segment-fy25-fy26-_103835.html) — SEBI's study of individual trader profitability and losses in equity derivatives, the source for the trader-loss figures cited in this article.
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently Asked Questions
 

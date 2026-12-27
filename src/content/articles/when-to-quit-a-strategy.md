@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["when to quit a trading strategy", "how to know if a trading strategy is broken", "when to stop trading a strategy", "drawdown vs broken strategy", "trading strategy decay", "how many losing trades before quitting a strategy", "rolling expectancy trading", "when to retire a trading strategy"]
 ---
 
-*By Kaizen · 20 October 2026 · Monks Of Market*
 
 Every trader has asked the question in the red months: is this just a drawdown, or is my strategy actually broken? Most answer it with their stomach. They quit a perfectly good system because the pain got loud — or nurse a dead one for another year because they refuse to believe the evidence.
 
@@ -317,6 +316,11 @@ Tear this out. Tape it to your monitor.
 <text x="340" y="494" text-anchor="middle" fill="#f2f7f4" font-size="13" font-weight="700">6 &#183; Archive protocol</text>
 </svg>
 </figure>
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## FAQ
 

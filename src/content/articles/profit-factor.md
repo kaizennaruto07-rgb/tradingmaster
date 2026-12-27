@@ -8,9 +8,6 @@ tag: "Trading mathematics · Profit factor"
 keywords: ["profit factor", "profit factor formula", "what is a good profit factor", "how to calculate profit factor", "profit factor vs expectancy", "profit factor trading explained"]
 ---
 
-*Educational content only — not financial advice. Trading involves risk of loss.*
-
-
 You already know every ingredient profit factor is made of: win rate, average win, average loss, costs. Profit factor folds them into one number: how efficiently your trading converts risk into return.
 
 It's one of the most quoted numbers in strategy marketing — "our system has a profit factor of 3.5!" — and one of the least understood. Fixed here: the exact definition, a formula error to watch for, the benchmark bands that separate good from fragile, and the after-cost version that actually decides whether your strategy survives in India.
@@ -286,6 +283,13 @@ One apparent tension, resolved: the break-even article tells you to check your r
 ### Risk disclosure: a profit factor describes past trades, not future ones
 
 A profit factor is computed on historical trades. It does not predict, guarantee, or assure future results — a strategy's past PF says nothing about whether its edge survives the next regime change. All trading carries risk of loss of capital; F&O trading adds expiry risk (time decay accelerates into expiry) and leverage risk (small moves in the underlying create large moves in premium). Nothing in this article is financial advice. This is educational content meant to help you measure your own trading honestly.
+
+*Educational content only — not financial advice. Trading involves risk of loss.*
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Profit Factor: Frequently Asked Questions
 

@@ -8,8 +8,6 @@ tag: "Strategy validation · Validation"
 keywords: ["how to know if trading strategy works", "how to validate a trading strategy", "strategy validation trading", "backtest overfitting check", "trading strategy losing streak probability", "when to go live trading"]
 ---
 
-*Educational content only — not financial advice. Trading involves risk of loss.*
-
 You've traded a strategy for 2 months. Some weeks it prints money. This week it's taken 5 losses in a row, and a thought you don't say out loud keeps circling: *what if the strategy never worked, and I just got lucky at the start?*
 
 That question — how do I know if my trading strategy actually works — is the most important question in retail trading, and almost nobody answers it honestly. What most traders have instead of an answer is a mood. Green weeks mean "it works." A drawdown means "it's broken." Neither is a verdict. Both are weather reports.
@@ -309,6 +307,12 @@ This protocol tests whether a strategy has shown an edge *in the sample you meas
 Trading F&O carries real, specific risks you must carry into any verdict: leverage magnifies losses beyond the premium or margin you put up; options can expire worthless, and exercised ITM options attract 0.15% STT on intrinsic value since April 2026 — a charge that can dwarf the premium-based STT on deep in-the-money expiry positions; no strategy, however well validated, can be presented as guaranteed profit.
 
 Validate honestly, size for the worst streak you computed rather than the average trade you hope for, and never risk capital whose loss would change your life.
+
+*Educational content only — not financial advice. Trading involves risk of loss.*
+
+## Sources
+
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently Asked Questions
 

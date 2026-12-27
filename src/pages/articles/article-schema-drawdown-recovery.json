@@ -7,13 +7,14 @@
       "description": "Drawdown recovery calculator walkthrough: the gain to recover a loss, trades at your expectancy, and weeks at your pace — worked on one ₹5,00,000 account.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen",
+        "name": "Kaizen",
         "url": "https://monksofmarket.com/about/"
       },
       "datePublished": "2026-10-28",
+      "dateModified": "2026-12-27",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

@@ -2,13 +2,12 @@
 title: "How Much Backtesting Is Enough? The Six-Box Checklist Before You Risk Real Money"
 description: "How much backtesting is enough? Run the six-box checklist — trades, regimes, variants, costs, holdout, forward gate — and stop guessing."
 meta_description: "How much backtesting is enough? Run the six-box checklist — trades, regimes, variants, costs, holdout, forward gate — and stop guessing."
-date: 2026-10-31
+date: 2026-12-07
 author: Kaizen
 tag: "Trading mathematics · Risk management"
 keywords: ["how much backtesting is enough", "how many trades to backtest", "backtest sample size", "how many backtest trades", "minimum trades for backtesting", "backtesting statistical significance", "out-of-sample testing", "backtest across market conditions", "when to stop backtesting", "backtest vs forward test"]
 ---
 
-*By Kaizen · 31 October 2026 · Monks Of Market*
 
 "Enough" is not a number of trades. It is a checklist with six boxes, and the backtest is only done when all six are ticked.
 

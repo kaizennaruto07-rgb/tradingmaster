@@ -8,8 +8,6 @@ tag: "Strategy validation · Trading psychology"
 keywords: ["paper trading vs real trading", "does paper trading work", "when to stop paper trading", "how long should you paper trade before going live", "why am I profitable paper trading but losing live", "paper trading vs live trading psychology"]
 ---
 
-> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. Nothing here guarantees a strategy will work live — it teaches you a go-live protocol that proves, in writing, whether you can execute your plan before real money tests you.
-
 ## Yes — paper trading tells you whether you can execute this one written plan consistently in real time, and readiness is documented, not felt
 
 Paper trading is not a rehearsal of profit. It is a rehearsal of execution.
@@ -415,6 +413,12 @@ Two pitfalls deserve naming. First, overtrading with no risk on paper: when noth
 Six chapters, one protocol: **#16** the verdict, **#17** the evidence, **#20** the backtest's fiction, **#23** the honest calculation, **#19** the overfit warning, **#22** the thousand paths — and this article, the last gate. You built the machine. You tested the logic. You rehearsed the execution. The validation ladder ends here.
 
 What begins now is the part no protocol can rehearse for you: real money, real drawdowns, and the trader you become inside them. The first live drawdown is where giving back profits begins — where the plan survives but the trader starts negotiating with it, where wins get handed back trade by trade. That is where the psychology chapters start, and **Article #31**, on giveback profits, opens Psychology week. The ladder ends where the psychology begins.
+
+> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. Nothing here guarantees a strategy will work live — it teaches you a go-live protocol that proves, in writing, whether you can execute your plan before real money tests you.
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
 
 ## FAQ: the questions paper traders actually ask
 

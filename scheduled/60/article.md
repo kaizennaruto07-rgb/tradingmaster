@@ -1,5 +1,5 @@
 ---
-title: "What Is an Option? The Contract, the Four Building Blocks, and What Happens at Expiry"
+title: "What Is an Option? Contract, Building Blocks and Expiry"
 description: "What is an option? A plain-language guide for beginners: the four building blocks of every contract, call vs put, buyer vs seller, and what happens at expiry."
 meta_description: "What is an option? A plain-language guide for beginners: the four building blocks of every contract, call vs put, buyer vs seller, and what happens at expiry."
 date: 2026-11-24

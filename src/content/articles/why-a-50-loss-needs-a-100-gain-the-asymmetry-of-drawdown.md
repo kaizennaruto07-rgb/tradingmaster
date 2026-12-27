@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["why a 50% loss needs a 100% gain", "drawdown asymmetry", "gain needed to recover a loss", "drawdown recovery percentage", "how much gain to recover from drawdown", "drawdown recovery table", "why losses and gains are not symmetric", "maximum drawdown meaning", "how risk per trade sets drawdown depth", "how long does drawdown recovery take"]
 ---
 
-*By Kaizen · 29 October 2026 · Monks Of Market*
 
 Most traders learn this lesson the expensive way: a loss and a gain of the same percentage do not cancel each other out. A 50% loss is not undone by a 50% gain. It needs a 100% gain — the remaining capital has to double.
 

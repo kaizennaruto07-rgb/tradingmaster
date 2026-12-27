@@ -8,7 +8,6 @@ tag: "Muhurat trading · Indian markets"
 keywords: ["muhurat trading beginners", "should i buy stocks muhurat trading", "muhurat trading for first time investors", "muhurat trading tips beginners", "muhurat trading what to buy", "how much to invest muhurat trading"]
 ---
 
-*By Kaizen · 24 October 2026 · Monks Of Market · Muhurat Trading Series (Part 3 of 4)*
 
 Every first-timer asks the same question before their first Diwali session: **"Should I actually buy?"** Fair question. It deserves an honest answer — not a festive sales pitch.
 

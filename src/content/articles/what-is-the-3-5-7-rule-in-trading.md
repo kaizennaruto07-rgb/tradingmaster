@@ -8,9 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["what is the 3-5-7 rule in trading", "3-5-7 rule", "3 trade rule", "1% rule in trading", "risk to reward ratio", "stop trading after three losses", "how many trades per day", "risk management for beginners"]
 ---
 
-*Educational content only — not financial advice. Trading involves risk of loss.*
-
-
 The 3-5-7 rule caps your loss on any single trade at 3% of your account, your total risk across all open trades at 5%, and demands winners roughly 2.3 times your risk. That three-number leash is the difference between a bad week and a blown account.
 
 Most beginners lose money not because their strategy is wrong, but because no number anywhere told them to stop. The 3-5-7 rule is that number, written before the trade, when you are still thinking clearly.
@@ -64,7 +61,7 @@ If another article gives you a different version, neither of you is necessarily 
 
 It is in having a cap at all — a point this article returns to at the end.
 
-## Why the 3-5-7 rule works: the survival math
+## Why the 3-5-7 rule works: the [survival math](/articles/the-3-5-7-rule-in-trading/)
 
 [Losing streaks](/articles/how-losing-streaks-affect-trading-accounts/) are not a possibility in trading. They are a certainty.
 
@@ -285,6 +282,8 @@ If the answers are honest, a capped losing day becomes the cheapest education tr
 The gap between the two days is ₹7,822.70. That is not a rounding error — it is the price of one undisciplined afternoon, and over a year of trading, that gap compounds into the difference between an account that survives and one that does not.
 
 For the mathematics of how losing streaks compound into ruin risk, see [risk of ruin](/articles/risk-of-ruin-trading/).
+
+*Educational content only — not financial advice. Trading involves risk of loss.*
 
 ## Frequently asked questions
 

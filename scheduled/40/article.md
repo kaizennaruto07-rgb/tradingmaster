@@ -1,5 +1,5 @@
 ---
-title: "Options vs Futures for Beginners: Which Should You Start With?"
+title: "Options vs Futures for Beginners: Which to Start With?"
 description: "Options vs futures for beginners: which to start with, what each choice really costs, and the gated practice ladder to follow before risking real money."
 meta_description: "Options vs futures for beginners: which to start with, what each choice really costs, and the gated practice ladder to follow before risking real money."
 date: 2026-11-14
@@ -40,7 +40,7 @@ A futures contract obligates both parties to transact at the agreed price at exp
 
 There is no choice at expiry for a position still held. That is why futures exposure is direct: your profit or loss moves almost directly with the underlying, settled in cash every day while you hold the position. It is also why a futures position cannot simply be left alone when the market moves against you — the obligation, plus daily settlement, forces a decision every day.
 
-This section covers the obligation only as far as the decision needs. The full futures guide — contract details, rollover, and related mechanics — is a separate topic, referred to here in plain text as the futures explainer, not taught in full.
+This section covers the obligation only as far as the decision needs. The full futures guide — contract details, rollover, and related mechanics — is a separate topic, referred to here as the [futures explainer](/articles/options-vs-futures-trading/what-is-futures-trading/), not taught in full.
 
 ### Options: the buyer chooses, the seller is obliged
 
@@ -227,7 +227,7 @@ Stage 0 is passed when you can explain, in your own words and without notes, the
 
 ### Stage 1: Paper-trade BOTH for at least a month, single contracts or positions only
 
-Paper-trade both instruments, not just one, for at least a month, with single contracts or single positions only. Paper-trading is named here as a practice prerequisite in plain text, and the discipline matters more than the platform: log every trade, including the ones you would rather forget.
+Paper-trade both instruments, not just one, for at least a month, with single contracts or single positions only. [Paper-trading](/articles/paper-trading-vs-real-trading/) is a practice prerequisite here, and the discipline matters more than the platform: log every trade, including the ones you would rather forget.
 
 Log three things every day. First, what the premium did on a flat day — this is the lesson no reading teaches, because time decay is abstract until you watch a premium shrink while the underlying stands still. Second, what a mark-to-market debit felt like on a futures paper position — how fast it arrived, how large it was relative to the margin, and what you would have had to top up. Third, what expiry week did to an option — how the premium behaved as time ran out, and how spreads behaved at the open.
 
@@ -280,7 +280,7 @@ Failing the drill means staying at Stage 2. That is not a punishment; it is the 
 </svg>
 </figure>
 
-The two traps are easiest to feel in the same numbers. The example below is clearly labelled hypothetical: it is not a real NSE or BSE contract, it uses no real-contract lot size and no real margin percentage, and all numbers are recomputed inside this article. Both traders face the same underlying and the same adverse move. All figures are stated before brokerage, taxes and charges.
+The two traps are easiest to feel in the same numbers. The example below is clearly labelled hypothetical: it is not a real NSE or BSE contract, it uses no real-contract lot size and no real margin percentage, and all numbers are recomputed inside this article. Both traders face the same underlying and the same adverse move. All figures are stated before brokerage, taxes and [charges](/articles/options-trading-charges-india/).
 
 Hypothetical setup: an underlying, call it Index A, starts at 10,000 points. Over four trading days it falls 200 points a day, ending at 9,200 points — a total adverse fall of 800 points, or 8%. Two beginners take opposite kinds of exposure to the same fall. Neither figure below is a market quote.
 

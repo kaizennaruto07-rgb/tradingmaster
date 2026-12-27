@@ -1,5 +1,5 @@
 ---
-title: "Covered Call Strategy: How Selling a Call Against Shares You Own Really Works — and Where It Fails"
+title: "Covered Call Strategy: How It Works and Where It Fails"
 description: "Covered call strategy: one worked example (buy ₹2,000, sell ₹2,100 call for ₹40) with payoff, breakeven, max profit, max loss, and the honest income test."
 meta_description: "Covered call strategy: one worked example (buy ₹2,000, sell ₹2,100 call for ₹40) with payoff, breakeven, max profit, max loss, and the honest income test."
 date: 2026-11-12
@@ -44,7 +44,7 @@ Every number in this article comes from one example, carried through every secti
 - You sell a call with a strike of **₹2,100**, expiring in about a month.
 - You receive a premium of **₹40 per share**.
 - The premium is **illustrative** — it is a teaching number, not a live market quote.
-- All figures are **per share** and **before brokerage, taxes, and exchange charges**. Charges narrow every profit and deepen every loss in practice; they are a stated assumption here, not a table.
+- All figures are **per share** and **before [brokerage](/tools/options-cost/), taxes, and [exchange charges](/articles/options-trading-charges-india/)**. Charges narrow every profit and deepen every loss in practice; they are a stated assumption here, not a table.
 
 ### Four Expiry Zones, One Set of Numbers
 
@@ -143,7 +143,7 @@ A covered call is not a set-and-forget trade. Three management habits separate c
 
 **A strong rally past the strike.** Your shares are called away and the upside is forfeited. Fix: choose the strike as a genuine target exit in advance, and set your roll-up rule before the rally, not during it. Never chase by buying the stock back higher just to keep writing calls on it.
 
-**A sharp fall.** The premium cushion is overwhelmed and you own a falling stock. Fix: accept that the call was never protection. The real fixes are the ones that belong to the stock position itself — a position-size cap on the stock, and the protective put as the pointer for genuine downside cover — not another call sold into the fall.
+**A sharp fall.** The premium cushion is overwhelmed and you own a falling stock. Fix: accept that the call was never protection. The real fixes are the ones that belong to the stock position itself — a [position-size cap](/tools/position-size/) on the stock, and the protective put as the pointer for genuine downside cover — not another call sold into the fall.
 
 **Selling below cost basis after a decline.** Assignment locks in a loss on the shares. Fix: strike never below cost basis without an explicit exit decision, made deliberately and recorded as such.
 
@@ -192,7 +192,7 @@ The protective put is the natural partner trade: it is what genuine downside pro
 - [ ] Is the premium worth the upside I am giving up — and is volatility fair, not depressed?
 - [ ] Is the chain liquid, with a tight enough spread that the premium survives transaction costs?
 - [ ] Have I checked the dividend calendar for ex-dates inside the call's life?
-- [ ] Is the stock position itself sized so that I can live with its full downside?
+- [ ] Is the stock position itself [sized](/articles/position-sizing/) so that I can live with its full downside?
 - [ ] Do I have a close-early rule (around 50–85% of maximum profit, or 7–10 days left) and a roll rule decided in advance?
 - [ ] If the stock falls below my cost basis, will I refuse to sell a below-cost strike without an explicit exit decision?
 

@@ -3,7 +3,7 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "Understanding Options (Michael Sincere) \u2014 Summary: The First-Trades Ladder for Complete Beginners",
+   "headline": "Understanding Options \u2014 Summary (Michael Sincere)",
    "description": "Understanding Options by Michael Sincere for complete beginners: the four basic trades as a practice ladder, assignment, pricing drivers and discipline.",
    "author": {
     "@type": "Person",

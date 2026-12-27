@@ -7,9 +7,6 @@ author: Kaizen
 tag: "Trading psychology · Risk"
 keywords: ["why do most traders lose money in India", "why do 90% of traders lose money", "SEBI F&O traders loss study", "why beginners lose money in trading", "intraday trading profitable India", "overtrading losses", "options trading risk India"]
 ---
-*By Kaizen · 29 October 2026 · Monks Of Market*
-
-> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss, including the possible loss of more than your initial margin in leveraged positions. Nothing here guarantees profits.
 
 Most Indian traders do not lose money because they cannot pick stocks. They lose it in small, repeated, entirely avoidable ways — a position slightly too large, three extra trades a day, an option quietly decaying to zero, charges on every round trip — and those small leaks add up faster than any single bad call ever could.
 
@@ -21,7 +18,7 @@ Before anything else, the most-quoted statistic in Indian trading needs correcti
 
 ### What SEBI actually measured
 
-The famous "90%" figure comes from SEBI's studies of **individual traders in the equity F&O (futures and options) segment**. It is not a statistic about all traders, all investors, or everyone who buys shares.
+The [famous "90%" figure](/articles/the-90-90-90-rule-in-trading/) comes from SEBI's studies of **individual traders in the equity F&O (futures and options) segment**. It is not a statistic about all traders, all investors, or everyone who buys shares.
 
 - In FY22, about 90% of individual F&O traders incurred net losses.
 - In each year from FY23 to FY25, roughly 91% did.
@@ -278,6 +275,14 @@ If the nine causes above feel like a lot, here is the entire article compressed 
 7. **Trade only with money you can afford to lose.** Judge your first 50 trades on rule-following, not on profit.
 
 Tape this list next to your screen. The traders who survive are not the ones with the cleverest indicators. They are the ones whose bad days are small, whose costs are counted, and whose accounts are still alive when their edge finally gets enough trades to show up.
+
+> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss, including the possible loss of more than your initial margin in leveraged positions. Nothing here guarantees profits.
+
+## Sources
+
+- [SEBI — *Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26)*, August 2026](https://www.sebi.gov.in/reports-and-statistics/research/aug-2026/study-profitability-of-individual-traders-in-the-equity-derivatives-segment-fy25-fy26-_103835.html) — SEBI's study of individual trader profitability and losses in equity derivatives, the source for the trader-loss figures cited in this article.
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently Asked Questions
 

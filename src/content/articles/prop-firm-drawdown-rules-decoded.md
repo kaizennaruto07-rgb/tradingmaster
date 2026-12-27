@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["prop firm drawdown rules", "prop firm daily drawdown", "prop firm maximum drawdown", "trailing vs static drawdown", "daily loss limit vs max drawdown", "end-of-day trailing drawdown", "intraday trailing drawdown", "balance-based vs equity-based drawdown", "what happens if you breach prop firm drawdown", "how to avoid breaching prop firm drawdown"]
 ---
 
-*By Kaizen · 27 October 2026 · Monks Of Market*
 
 Most accounts don't end on one bad idea. They end on a misunderstood rule — usually a drawdown rule — discovered at the exact moment it killed the account.
 

@@ -7,12 +7,14 @@
       "description": "Why do I keep blowing up my trading account? The repeat cycle — loss, revenge, oversize — explained, with five risk rules to fix before your next deposit.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen",
+        "url": "https://monksofmarket.com/about/"
       },
       "datePublished": "2026-10-30",
+      "dateModified": "2026-12-27",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["how to size positions after a losing streak", "position size after losing streak", "reduce position size after losing streak", "risk per trade after losing streak", "how much to risk after consecutive losses", "trading smaller after losses", "position sizing during drawdown", "when to increase position size again", "step down position sizing", "losing streak position sizing strategy"]
 ---
 
-*By Kaizen · 25 October 2026 · Monks Of Market*
 
 You're mid-streak, and the question in front of you isn't theoretical. It's practical, and it's about the very next trade: what size do I trade now?
 
@@ -253,6 +252,10 @@ A final limitation: a 50% loss needs a 100% gain to recover, so the damage a str
 Giving back wins is a different problem from losing streaks, and it is treated separately in [why traders give back their profits](/articles/why-traders-give-back-profits/); do not conflate the two.
 
 One last scope note: [Kelly sizing](/articles/kelly-criterion-calculator-for-traders/) answers a different question — how big to bet given your edge — and it gets its own treatment elsewhere. It is not the streak ladder, and the two should not be mixed.
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
 
 ## Frequently Asked Questions
 

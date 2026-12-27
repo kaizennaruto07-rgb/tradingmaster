@@ -24,7 +24,7 @@ That last sentence is the whole subject. A single bought call bets on direction.
 
 Two conventions run through every example below. First, all breakevens, maximum profits and maximum losses are at expiry, before charges, unless stated otherwise. Before expiry, time value and volatility change what a position is worth, so a position can be closed at a profit or loss well before its expiry payoff. Second, figures are per share (per unit of the underlying). An option contract covers a lot of units, so multiply every per-share figure by the contract's lot size to get the real rupee amount — and check that amount before you trade, because a small-looking premium becomes a large outlay once the lot is applied.
 
-On charges: NSE equity-options charges are 0.03553% per side all-in (Rs 3,553 per crore in total), with the revised split from 1 March 2026 of Rs 3,552.99 transaction charge plus Rs 0.01 IPFT. Charges are one reason the examples below are labelled "before charges": on small-premium strategies they are not negligible, and a full breakdown lives in the companion piece on options trading charges in India. Brokerage, taxes and other charges sit on top of the exchange figure.
+On charges: NSE equity-options charges are 0.03553% per side all-in (Rs 3,553 per crore in total), with the revised split from 1 March 2026 of Rs 3,552.99 transaction charge plus Rs 0.01 IPFT. Charges are one reason the examples below are labelled "before charges": on small-premium strategies they are not negligible, and a full breakdown lives in the companion piece on [options trading charges in India](/articles/options-trading-charges-india/). Brokerage, taxes and other charges sit on top of the exchange figure.
 
 ## Start With Your Market View: The Chooser
 
@@ -136,7 +136,7 @@ This pair bets on stillness rather than movement. Both collect value when the un
 
 **Max profit.** The net credit received, ₹120 per share, if the underlying expires anywhere between the two short strikes and all legs expire worthless.
 
-**Max loss.** Spread width − net credit = ₹500 − ₹120 = ₹380 per share, if the underlying blows through one side entirely. The loss is capped, but note the asymmetry: you risk ₹380 to make ₹120. A single full loss wipes out more than three full wins. That ratio is why position sizing, not the strategy's win rate, decides whether an iron condor trader survives.
+**Max loss.** Spread width − net credit = ₹500 − ₹120 = ₹380 per share, if the underlying blows through one side entirely. The loss is capped, but note the asymmetry: you risk ₹380 to make ₹120. A single full loss wipes out more than three full wins. That ratio is why position sizing, not the strategy's [win rate](/articles/win-rate-vs-risk-reward/), decides whether an iron condor trader survives.
 
 **When it fails.** On a breakout in either direction, the losing spread widens towards its maximum loss while time decay no longer helps. It also fails quietly: a trader who keeps re-entering condors after small wins, sizing up on the strength of the win rate, meets the one breakout that takes back several wins at once. Iron condors are not "very safe" and are not a monthly-income machine — the credit is rent for carrying breakout risk, and some months the rent is collected by the market instead.
 
@@ -213,7 +213,7 @@ Work in this order, and do not skip steps:
 1. **State your market view in one sentence.** Direction, range, big move, or "I own it and want income/protection". If you cannot, stop — you are not ready to pick a strategy.
 2. **Add your volatility view.** Are you expecting volatility to rise (favouring long straddle/strangle) or fall (favouring condor/butterfly)? Buying premium before an event means paying for volatility that may collapse afterwards.
 3. **Demand defined risk.** Prefer structures where the maximum loss is known before entry — all six strategies above qualify, provided the short legs in the condor are hedged as described. Undefined-risk positions have no place in a beginner's plan.
-4. **Check affordability in lots.** Multiply every per-share figure by the lot size. If the maximum loss of one lot exceeds the amount you planned to risk on the trade, the strategy does not fit at that size — reduce size or skip the trade. Sizing rules themselves are covered in the companion piece on position sizing; risk-of-ruin arithmetic, which shows why repeated full losses end accounts, is covered in its own companion piece. Neither is re-taught here, deliberately: this hub's job is choosing, and pointers keep it that job.
+4. **Check affordability in lots.** Multiply every per-share figure by the [lot size](/tools/position-size/). If the maximum loss of one lot exceeds the amount you planned to risk on the trade, the strategy does not fit at that size — reduce size or skip the trade. Sizing rules themselves are covered in the companion piece on [position sizing](/articles/position-sizing/); [risk-of-ruin](/articles/risk-of-ruin-trading/) arithmetic, which shows why repeated full losses end accounts, is covered in its own companion piece. Neither is re-taught here, deliberately: this hub's job is choosing, and pointers keep it that job.
 5. **Write down the exit before entry.** At what loss do you close? At what profit do you take it? For range strategies especially, "I will manage it if it breaks out" is not a plan — it is a hope with a margin call attached.
 
 Then ask the question most strategy guides skip: what happens if you are wrong in the specific way this strategy punishes? Flat market, volatility crush, breakout, capped rally, premium bleed — each strategy above has its own named failure. Choose the failure you can live with, not just the payoff you like.
@@ -226,7 +226,7 @@ Three rules, stated plainly:
 - **Never size from the maximum profit.** Size from the maximum loss. The iron condor example above risks ₹380 to make ₹120; a trader who sizes for the ₹120 and meets the ₹380 has sized three times too big.
 - **Never treat premium received as income already earned.** A credit is yours only if the position expires or is closed favourably. Until then it is a liability wearing an income costume, and breakouts collect it back.
 
-Risk disclosure, restated because it matters more than any payoff diagram: options can expire worthless, leverage through lots magnifies both gains and losses, and past payoffs say nothing about the next expiry. Trade only with capital you can afford to lose, and paper-trade a strategy through several expiries before committing real money to it.
+Risk disclosure, restated because it matters more than any payoff diagram: options can expire worthless, leverage through lots magnifies both gains and losses, and past payoffs say nothing about the next expiry. Trade only with capital you can afford to lose, and [paper-trade](/articles/paper-trading-vs-real-trading/) a strategy through several expiries before committing real money to it.
 
 ## Frequently Asked Questions
 

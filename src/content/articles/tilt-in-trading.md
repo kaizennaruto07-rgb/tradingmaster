@@ -8,7 +8,6 @@ tag: "Trading psychology"
 keywords: ["tilt in trading", "trading tilt", "what is tilt in trading", "how to stop tilt in trading", "tilt psychology", "winner's tilt", "emotional trading mistakes", "tilt in stock market"]
 ---
 
-*By Kaizen · 17 October 2026 · Monks Of Market*
 
 ## The Night the Machine Froze the Flippers
 
@@ -247,6 +246,11 @@ One line of homework: start tagging your tilt trades. In [the journal article](/
 And one line on the shelf, because practitioner wisdom deserves a source list: the standard trading-psychology bookshelf per futureshive's verified list — Mark Douglas's *Trading in the Zone*, Jared Tendler's *The Mental Game of Trading*, Brett Steenbarger's work, and Lefèvre's *Reminiscences of a Stock Operator*. One line, no more — this series is the system; the books are the library behind it.
 
 The family member that attacks *before* the trade, not after, is [FOMO, tilt's impatient cousin](/articles/fomo-trading/).
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Tilt in Trading: FAQ
 

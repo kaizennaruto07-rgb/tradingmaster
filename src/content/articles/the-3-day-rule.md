@@ -8,7 +8,6 @@ tag: "Trading psychology · Risk management"
 keywords: ["3 day rule trading", "trading circuit breaker rule", "stop trading after losing streak", "how long break after losing trades", "consecutive losing days trading", "trading break protocol", "return to trading after losses", "trading psychology rules"]
 ---
 
-*By Kaizen · 22 October 2026 · Monks Of Market*
 
 Three red days in a row. Not three bad trades — three full days where the account closed red.
 
@@ -303,6 +302,12 @@ The rule measures behavior, not edge. A broken strategy still bleeds with perfec
 And the background honesty, because this site runs on it: most retail derivatives traders lose money — SEBI's FY26 study found the overwhelming majority of individual equity-derivatives traders ended with net losses. Circuit breakers don't change that base rate. Validated edges with honest risk management do. This rule keeps you in the game long enough to build one.
 
 *Risk disclosure: trading in equity derivatives involves substantial risk of loss, including the possible loss of your entire capital, amplified by leverage and time decay on expiry days. No risk rule — including the 3-day rule — guarantees profits or prevents losses. Nothing here is investment advice.*
+
+## Sources
+
+- [SEBI — *Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26)*, August 2026](https://www.sebi.gov.in/reports-and-statistics/research/aug-2026/study-profitability-of-individual-traders-in-the-equity-derivatives-segment-fy25-fy26-_103835.html) — SEBI's study of individual trader profitability and losses in equity derivatives, the source for the trader-loss figures cited in this article.
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently asked questions
 

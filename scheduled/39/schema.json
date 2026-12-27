@@ -3,7 +3,7 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "What Is Futures Trading? A Plain-English Guide for Indian Retail Traders",
+   "headline": "What Is Futures Trading? A Guide for Indian Traders",
    "description": "What is futures trading? A plain-English guide for Indian traders: futures contracts, margin, leverage, daily settlement and expiry, with a worked example.",
    "author": {
     "@type": "Person",

@@ -1,5 +1,5 @@
 ---
-title: "Call vs Put Options: The Difference, the Four Positions, and How to Choose"
+title: "Call vs Put Options: The Difference and How to Choose"
 description: "Call vs put options explained for beginners: what each contract does, the four positions they create, a mirrored worked example, and a plain rule for choosing."
 meta_description: "Call vs put options explained for beginners: what each contract does, the four positions they create, a mirrored worked example, and a plain rule for choosing."
 date: 2026-11-24
@@ -16,7 +16,7 @@ keywords: ["call vs put options", "difference between call and put option", "cal
 
 A **call option** gives you the right to *buy* something at a fixed price before a fixed date. A **put option** gives you the right to *sell* something at a fixed price before a fixed date. That is the whole difference — and it is also the whole decision. You buy a call when you think the price will rise; you buy a put when you think the price will fall, or when you want to protect shares you already own. A call and a put are not two different products. They are the same contract pointed in opposite directions. The only question is: which way do you think the price is going, and are you buying the right — or taking on the obligation?
 
-If you need the full definition of an option first — what a contract, a strike price, an expiry, and a premium actually are — read *What Is an Option?* in this same beginners series before continuing. This article assumes you know that much and spends its length on the comparison.
+If you need the full definition of an option first — what a contract, a strike price, an expiry, and a premium actually are — read [*What Is an Option?*](/articles/option-trading-beginners/what-is-an-option/) in this same beginners series before continuing. This article assumes you know that much and spends its length on the comparison.
 
 <figure class="article-visual" data-reveal>
 <svg viewBox="0 0 720 270" role="img" aria-label="Call vs put summary cards: a call is the right to buy, bought when the price is expected to rise, profiting above strike plus premium; a put is the right to sell, bought when the price is expected to fall, profiting below strike minus premium" class="viz">
@@ -132,7 +132,7 @@ Because you can buy *or* sell each of the two types, there are exactly four basi
 
 The pattern is the one thing to memorise: **buyers always have limited loss and large potential profit; sellers always have limited profit and large potential loss.** That is why beginners are guided toward buying. Selling an option means taking on an obligation — if the buyer exercises, you must honour the contract — and it needs margin and can lose far more than the premium collected. Selling is not a beginner activity. It waits until margin, time decay, and assignment risk are properly understood.
 
-You will also see calls and puts combined in named strategies — covered calls, protective puts, spreads and straddles are examples of where the two types get used together — but those are combinations, not new contracts, and they belong to the strategies guide in this series.
+You will also see calls and puts combined in named strategies — [covered calls](/articles/option-trading-strategies/covered-call/), [protective puts](/articles/option-trading-strategies/protective-put/), spreads and straddles are examples of where the two types get used together — but those are combinations, not new contracts, and they belong to the strategies guide in this series.
 
 <figure class="article-visual" data-reveal>
 <svg viewBox="0 0 720 360" role="img" aria-label="Four-positions matrix: long call, short call, long put, short put — each with its view, maximum profit, and maximum loss; buyers risk the premium for large potential profit, sellers collect the premium and accept large potential loss" class="viz">

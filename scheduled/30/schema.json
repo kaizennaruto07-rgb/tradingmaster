@@ -7,12 +7,12 @@
       "description": "Consecutive losses count trades; drawdown measures money lost from a peak. See why drawdown decides survival, with the 8-loss bridge table and a two-alarm rule.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen"
       },
       "datePublished": "2026-11-08",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

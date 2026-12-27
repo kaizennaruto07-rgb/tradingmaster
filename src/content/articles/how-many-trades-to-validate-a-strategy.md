@@ -8,8 +8,6 @@ tag: "Strategy validation · Statistics"
 keywords: ["how many trades to validate a trading strategy", "how many trades to backtest a strategy", "sample size for trading strategy", "statistical power in trading", "how many trades before going live", "minimum trades to validate a strategy"]
 ---
 
-*Educational content only — not financial advice. Trading involves risk of loss.*
-
 Every trader asks for a number. "How many trades do I need before I can trust my strategy?" The internet answers with a ladder: 30… 50… 100. None of them tell you *why*.
 
 Here's the honest answer: **the trade count isn't a number, it's a contract with evidence.** You pick a number of trades *before* you test — 100 as an early hypothesis, 200–500 before a serious risk decision, 1,000+ to prove a small edge — and the contract has four clauses: what each tier proves, that every trade actually counts, that your edge is big enough to be seen, and that you've budgeted the calendar time to collect them.
@@ -413,6 +411,8 @@ You may have noticed our [What-If Trade Simulator](/tools/what-if-simulator/) is
 But hold the honest disclaimer firmly: **the simulator measures sequence risk on your existing sample — it cannot validate the edge.** It answers "what if this sample played out in a different order?" It cannot answer "is this sample big and independent enough to trust?" That second question is this article's contract, and no simulation creates evidence that was never collected.
 
 The companion chapter closes the loop from the other side: why even a properly-sized, pre-registered [backtest's numbers lie to you live](/articles/why-backtested-strategies-fail-in-live-trading/) — slippage, execution leak, costs — and how to account for it. The protocol continues.
+
+*Educational content only — not financial advice. Trading involves risk of loss.*
 
 ## Frequently Asked Questions
 

@@ -1,6 +1,14 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import EmailSignup from '../components/EmailSignup.astro';
+import { getCollection } from 'astro:content';
+
+// Latest articles, newest first — updates itself as new articles publish.
+const latestArticles = (await getCollection('articles'))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
+  .slice(0, 6);
+const formatArticleDate = (d: Date) =>
+  d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
 
 const homepageSchema = {
   "@context": "https://schema.org",
@@ -149,7 +157,7 @@ const schemaHtml = '<script type="application/ld+json">' + JSON.stringify(homepa
               <p>Our vision is to equip everyday traders with the same risk intelligence used by institutional quants — the position math, the cost accounting, the emotional discipline. We are building a generation of disciplined, cost-aware, mathematically sound traders: traders whose C-game keeps rising until it meets their A-game.</p>
             </div>
             <div class="goal-actions"><a class="btn btn-primary" href="/tools/">Open the toolbox <span>→</span></a><a class="btn btn-secondary" href="/about/">About Monks Of Market</a></div>
-            <p class="goal-note">Phase 1 is the foundation: precision tools first, then a growing library of tools and market knowledge — precision compounding.</p>
+            <p class="goal-note">The foundation is built: five precision tools and a growing library, with a new article every Monday and Thursday — precision compounding.</p>
           </article>
         </div>
       </div>
@@ -158,12 +166,14 @@ const schemaHtml = '<script type="application/ld+json">' + JSON.stringify(homepa
     <section class="shell home-section" id="toolkit">
       <div class="section-intro" data-reveal>
         <div><div class="eyebrow">The toolkit</div><h2>Tools that price <span class="accent-text">the friction.</span></h2></div>
-        <p>Three tools, one job: show you the true cost of a trade — and its possible futures — before you take it. Fee schedules are locked and maintained by the Monks Of Market team — the same arithmetic, every time, for every trader.</p>
+        <p>Five tools, one job: show you the true cost of a trade — and its possible futures — before you take it. Fee schedules are locked and maintained by the Monks Of Market team — the same arithmetic, every time, for every trader.</p>
       </div>
       <div class="tool-grid" data-reveal>
         <a class="tool-card" href="/tools/crypto-futures/"><div class="tool-index">01</div><div><h2>Crypto futures position cost</h2><p>USDT position sizing for Delta Exchange futures: risk budget and stop distance solved after locked maker/taker fees with GST, funding estimates and optional TDS.</p><div class="tool-meta">Delta Exchange · USDT base · Fees locked &amp; verified</div></div><span class="tool-arrow" aria-hidden="true">→</span></a>
         <a class="tool-card" href="/tools/options-cost/"><div class="tool-index">02</div><div><h2>Indian equity options costs</h2><p>Full premium-turnover charges on NSE/BSE equity options: brokerage, STT, exchange, SEBI, stamp duty and GST — separated from gross P&amp;L.</p><div class="tool-meta">NSE / BSE · INR · Fees locked &amp; verified</div></div><span class="tool-arrow" aria-hidden="true">→</span></a>
         <a class="tool-card" href="/tools/what-if-simulator/"><div class="tool-index">03</div><div><h2>Monte Carlo Trading Simulator</h2><p>Monte Carlo your strategy: 1,000 simulated futures from your win rate and payoff. Median outcome, P10–P90 bands, probability of profit and risk of ruin.</p><div class="tool-meta">Monte Carlo · INR · Runs in your browser</div></div><span class="tool-arrow" aria-hidden="true">→</span></a>
+        <a class="tool-card" href="/tools/risk-of-ruin/"><div class="tool-index">04</div><div><h2>Risk of Ruin Calculator</h2><p>Blow-up probability from your win rate, payoff and risk per trade — plus the maximum size that keeps ruin odds survivable.</p><div class="tool-meta">Probability · INR · Runs in your browser</div></div><span class="tool-arrow" aria-hidden="true">→</span></a>
+        <a class="tool-card" href="/tools/position-size/"><div class="tool-index">05</div><div><h2>Position Size Calculator</h2><p>Account size, risk per trade, entry and stop-loss turned into a share count and capital deployed — sized from risk, never conviction.</p><div class="tool-meta">Risk budget · INR · Runs in your browser</div></div><span class="tool-arrow" aria-hidden="true">→</span></a>
       </div>
     </section>
 
@@ -181,22 +191,18 @@ const schemaHtml = '<script type="application/ld+json">' + JSON.stringify(homepa
 
     <section class="shell home-section" id="journal">
       <div class="section-intro" data-reveal>
-        <div><div class="eyebrow">From the journal</div><h2>Go deeper on <span class="accent-text">the costs.</span></h2></div>
-        <p>Long-form guides that break trading charges down rupee by rupee — the reading behind the calculators.</p>
+        <div><div class="eyebrow">Latest articles</div><h2>New every <span class="accent-text">Monday &amp; Thursday.</span></h2></div>
+        <p>Long-form guides on trading mathematics, strategy validation and trader psychology — every formula, probability and breakeven worked out in the open, by Kaizen.</p>
       </div>
       <div class="article-grid" data-reveal>
-        <a class="article-card" href="/articles/options-trading-charges-india/">
-          <div class="article-card-tag">Indian options · Charges</div>
-          <h2>Options Trading Charges in India (2026): The Complete Cost Breakdown</h2>
-          <p>STT, brokerage, exchange fees, GST and stamp duty explained with a real worked NIFTY trade — what one lot actually costs, line by line.</p>
-          <div class="article-card-meta"><span>By Kaizen</span><span>Oct 2026</span></div>
-        </a>
-        <a class="article-card" href="/articles/crypto-futures-funding-rates/">
-          <div class="article-card-tag">Crypto futures · Funding</div>
-          <h2>Crypto Futures Funding Rates, Explained: What It Actually Costs You</h2>
-          <p>Funding a $10,000 perpetual at 10x costs ~3 USDT a day at a calm rate. How funding works, when it settles in IST, and how to plan the carry.</p>
-          <div class="article-card-meta"><span>By Kaizen</span><span>Oct 2026</span></div>
-        </a>
+        {latestArticles.map((a) => (
+          <a class="article-card" href={`/articles/${a.id.replace(/\.md$/, '')}/`}>
+            <div class="article-card-tag">{a.data.tag ?? 'Monks Of Market'}</div>
+            <h2>{a.data.title}</h2>
+            <p>{a.data.description ?? a.data.meta_description ?? ''}</p>
+            <div class="article-card-meta"><span>By {a.data.author}</span><span>{formatArticleDate(a.data.date)}</span></div>
+          </a>
+        ))}
       </div>
       <p class="journal-more" data-reveal><a href="/articles/">Browse all articles <span aria-hidden="true">→</span></a></p>
     </section>
@@ -207,7 +213,7 @@ const schemaHtml = '<script type="application/ld+json">' + JSON.stringify(homepa
         formId="9999729"
         uid="8b81f75b9e"
         heading="Get the next breakdown first"
-        subtext="One exceptional article per day. No spam, unsubscribe anytime."
+        subtext="New trading-maths articles every Monday and Thursday. No spam, unsubscribe anytime."
       />
     </div>
 

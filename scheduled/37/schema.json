@@ -3,7 +3,7 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "Protective Put Strategy: How to Insure Shares You Own, What It Costs, and When It Fails",
+   "headline": "Protective Put Strategy: Cost, Cover and When It Fails",
    "description": "A protective put caps loss at \u20b9130 per share in our \u20b92,000/\u20b91,900/\u20b930 example. Learn the at-expiry floor, breakeven, payoff and when the premium is worth it.",
    "author": {
     "@type": "Person",

@@ -3,7 +3,8 @@ import Layout from '../../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
 
 // Auto-lists every article in src/content/articles/ — no manual updates needed.
-// New articles appear here automatically on the next build, sorted newest first.
+// New articles appear here automatically on the next build, sorted newest first
+// within each section.
 const articles = (await getCollection('articles')).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
 );
@@ -12,16 +13,59 @@ function formatDate(d: Date) {
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }).toUpperCase();
 }
 
-function readTime(id: string) {
-  // Rough estimate from known word counts; defaults to 12 min
-  const map: Record<string, string> = {
-    'risk-of-ruin-trading': '18 min read',
-    'what-is-trading-expectancy': '15 min read',
-    'options-trading-charges-india': '12 min read',
-    'crypto-futures-funding-rates': '14 min read',
-  };
-  return map[id] ?? '12 min read';
+// Real read time from the article body: strip SVG/HTML markup, images, link
+// targets and markdown punctuation, then count words at ~200 wpm.
+function readTime(body?: string) {
+  const text = (body ?? '')
+    .replace(/<svg[\s\S]*?<\/svg>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/[#>*_`|~-]/g, ' ');
+  const words = text.split(/\s+/).filter((w) => /[A-Za-z0-9]/.test(w)).length;
+  if (words === 0) return 'Long-form guide';
+  return `${Math.max(1, Math.round(words / 200))} min read`;
 }
+
+// Group by pillar, derived from the first segment of each article's tag.
+// Anything that matches no pillar lands in the last section, so no article
+// can ever fall out of the index.
+const pillarDefs = [
+  {
+    id: 'trading-mathematics',
+    title: 'Trading mathematics & risk',
+    blurb: 'Expectancy, win rate, position sizing, drawdown and recovery — the numbers that decide whether an account survives.',
+    match: (tag: string) => tag.startsWith('Trading mathematics'),
+  },
+  {
+    id: 'strategy-validation',
+    title: 'Strategy validation',
+    blurb: 'Backtesting without fooling yourself: sample size, overfitting, walk-forward testing and the honest in-sample split.',
+    match: (tag: string) => tag.startsWith('Strategy validation'),
+  },
+  {
+    id: 'trader-psychology',
+    title: 'Trader psychology',
+    blurb: 'Tilt, FOMO, revenge trading and the blow-up cycle — the emotional leaks, priced like any other cost.',
+    match: (tag: string) => tag.startsWith('Trading psychology'),
+  },
+  {
+    id: 'markets-and-costs',
+    title: 'Indian markets, costs & basics',
+    blurb: 'Options charges, funding rates, market-specific explainers and the foundations new traders actually need.',
+    match: () => true,
+  },
+];
+
+const groups = pillarDefs
+  .map((def) => ({
+    ...def,
+    articles: articles.filter((a) => {
+      const firstMatch = pillarDefs.find((d) => d.match(a.data.tag ?? ''));
+      return firstMatch?.id === def.id;
+    }),
+  }))
+  .filter((g) => g.articles.length > 0);
 ---
 
 <Layout
@@ -34,22 +78,105 @@ function readTime(id: string) {
       <div class="tool-header">
         <div class="eyebrow">Monks Of Market · Articles</div>
         <h1>Articles</h1>
-        <p class="tool-lead">Long-form guides on trading mathematics, risk, edge, and costs — every formula, probability, and breakeven, worked out in the open.</p>
+        <p class="tool-lead">Long-form guides on trading mathematics, strategy validation, trader psychology and Indian market costs — every formula, probability and breakeven worked out in the open by Kaizen, with a new article every Monday and Thursday. Educational only: no tips, no signals, no promises of returns.</p>
+        <nav class="article-index-nav" aria-label="Article sections">
+          {groups.map((g) => (
+            <a href={`#${g.id}`}>{g.title} <span>{g.articles.length}</span></a>
+          ))}
+        </nav>
       </div>
-      <div class="article-grid">
-        {articles.map((a) => (
-          <a class="article-card" href={`/articles/${a.id}/`}>
-            <div class="article-card-tag">{a.data.tag ?? 'Monks Of Market'}</div>
-            <h2>{a.data.title}</h2>
-            <p>{a.data.description ?? a.data.meta_description ?? ''}</p>
-            <div class="article-card-meta">
-              <span>By {a.data.author}</span>
-              <span>{formatDate(a.data.date)}</span>
-              <span>{readTime(a.id)}</span>
-            </div>
-          </a>
-        ))}
-      </div>
+      {groups.map((g) => (
+        <section class="article-group" id={g.id} aria-label={g.title}>
+          <div class="article-group-head">
+            <h2>{g.title}</h2>
+            <p>{g.blurb}</p>
+          </div>
+          <div class="article-grid">
+            {g.articles.map((a) => (
+              <a class="article-card" href={`/articles/${a.id.replace(/\.md$/, '')}/`}>
+                <div class="article-card-tag">{a.data.tag ?? 'Monks Of Market'}</div>
+                <h3>{a.data.title}</h3>
+                <p>{a.data.description ?? a.data.meta_description ?? ''}</p>
+                <div class="article-card-meta">
+                  <span>By {a.data.author}</span>
+                  <span>{formatDate(a.data.date)}</span>
+                  <span>{readTime(a.body)}</span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))}
     </div>
   </section>
 </Layout>
+
+<style>
+  .article-index-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 26px;
+  }
+  .article-index-nav a {
+    padding: 9px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--muted);
+    font-size: 12.5px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .article-index-nav a:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .article-index-nav a span {
+    color: var(--accent);
+    font-family: var(--mono);
+    font-size: 11px;
+    margin-left: 4px;
+  }
+  .article-group {
+    margin-top: 56px;
+    scroll-margin-top: 90px;
+  }
+  .article-group:first-of-type {
+    margin-top: 40px;
+  }
+  .article-group-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 24px;
+    margin-bottom: 22px;
+  }
+  .article-group-head h2 {
+    margin: 0;
+    font-size: clamp(24px, 3vw, 34px);
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+  }
+  .article-group-head p {
+    margin: 0;
+    max-width: 440px;
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height: 1.6;
+  }
+  .article-group .article-card h3 {
+    margin: 14px 0 10px;
+    font-size: 21px;
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+  }
+  @media (max-width: 900px) {
+    .article-group-head {
+      flex-direction: column;
+      align-items: start;
+      gap: 8px;
+    }
+  }
+</style>

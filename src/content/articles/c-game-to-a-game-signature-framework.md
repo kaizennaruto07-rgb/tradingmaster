@@ -8,10 +8,6 @@ tag: "Trading psychology"
 keywords: ["a game c game trading", "what is c game in trading", "how to get out of c game trading", "how to stay in a game trading", "trading psychology a game b game c game", "trading inchworm concept", "how to stop making emotional trading mistakes", "trading performance bell curve"]
 ---
 
-*By Kaizen · 16 October 2026 · Monks Of Market*
-
-> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. The framework below is a behavioural safeguard — it is designed to keep you trading your plan instead of your emotions, not to produce profits.
-
 Your C-game has a signature: five personal early-warning signals — the specific mistakes that tell you the bad version of you has taken the terminal. The framework's verdict is counter-intuitive: stop chasing more A-game days; make your C-game days less bad.
 
 You know your peak self on the charts — the focused version of you: patient, planned, out at the stop without drama. But the version of you that takes five extra trades after a loser, the version that doubles size on a 'sure thing,' the version that re-enters a position you just exited out of sheer frustration — that version has a signature too. A pattern. A set of tells. And you've never written it down.
@@ -323,6 +319,8 @@ Professionals build a system where their worst days are survivable and their bes
 You don't rise to the level of your A-game. You survive to the level of your C-game.
 
 The week ends with a trader who has a map, an audit, and an interrupt protocol — not just five warnings. The week's last two faces have their own chapters: [tilt](/articles/tilt-in-trading/), the broad emotional-decision framework, and [FOMO](/articles/fomo-trading/), the chasing face. And further ahead, your state score finds its permanent home in a full [trading journal](/articles/trading-journal-what-to-track-beyond-pnl/) — the metrics chapter that turns all of this into a system you can measure.
+
+> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. The framework below is a behavioural safeguard — it is designed to keep you trading your plan instead of your emotions, not to produce profits.
 
 ## Frequently asked questions
 

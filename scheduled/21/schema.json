@@ -3,16 +3,16 @@
   "@graph": [
     {
       "@type": "Article",
-      "headline": "The Day Trader Failure Funnel: How 100 New Day Traders Thin to 1–2 — and Which Gate You Are Standing At",
+      "headline": "Day Trader Failure Funnel: Surviving From 100 to 1–2",
       "description": "100 new day traders enter the funnel: ~40 leave in month 1, ~20 remain at year 2, ~7 at year 5 — and only ~1–2 are predictably profitable. Find your gate.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen"
       },
       "datePublished": "2026-11-04",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

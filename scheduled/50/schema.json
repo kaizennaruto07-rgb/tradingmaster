@@ -7,12 +7,12 @@
    "description": "The Psychology of Money summary for traders: why profits never compound, what 'enough' means in numbers, and how staying wealthy differs from getting wealthy.",
    "author": {
     "@type": "Person",
-    "@name": "Kaizen"
+    "name": "Kaizen"
    },
    "datePublished": "2026-11-19",
    "publisher": {
     "@type": "Organization",
-    "@name": "Monks Of Market"
+    "name": "Monks Of Market"
    }
   },
   {

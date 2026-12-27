@@ -8,10 +8,6 @@ tag: "Trading mathematics · Validation"
 keywords: ["how to calculate real expectancy trading", "honest expectancy calculation", "gross vs net expectancy", "expectancy after costs", "expectancy vs profit factor", "trading cost stack expectancy"]
 ---
 
-*By Kaizen · 13 October 2026 · Monks Of Market*
-
-> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. Nothing here tells you whether your strategy will work — it teaches you how to measure what your strategy actually earns, after the costs you cannot trade around.
-
 Your backtest reported a number — say, a handsome expectancy per trade. But the [four gaps between the lab and the field](/articles/why-backtested-strategies-fail-in-live-trading/) quietly taxed it, and your account kept a different one. So how do you calculate the number that's actually real?
 
 One line sums it up: **every strategy has two expectancies — the gross one the backtest reports, and the net one the account keeps.** [Chapter 1 taught what expectancy measures and how to build it from your journal](/articles/what-is-trading-expectancy/) — this chapter is the honest-calculation mechanics: two ways to compute the number and force them to agree, the Indian cost stack that decides gross or net, the ledger that decides whether the sample deserves the math, and how to turn the result into monthly money. [Chapter 2's three-question verdict](/articles/how-to-know-if-trading-strategy-works/) is the framework this number feeds into.
@@ -333,6 +329,14 @@ This is mandatory, not decoration. **Trading can lose capital** — the per-mont
 ### The test to run
 
 Take your net expectancy and ask the survival question, not the average question: *what drawdown could the sequence inflict before the average arrives — and would my account still be alive?* Then read the [risk-of-ruin chapter](/articles/risk-of-ruin-trading/) before sizing anything. Expectancy tells you the edge is real. Ruin math tells you whether you'll live to collect it.
+
+> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. Nothing here tells you whether your strategy will work — it teaches you how to measure what your strategy actually earns, after the costs you cannot trade around.
+
+## Sources
+
+- [SEBI — *Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26)*, August 2026](https://www.sebi.gov.in/reports-and-statistics/research/aug-2026/study-profitability-of-individual-traders-in-the-equity-derivatives-segment-fy25-fy26-_103835.html) — SEBI's study of individual trader profitability and losses in equity derivatives, the source for the trader-loss figures cited in this article.
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently asked questions
 

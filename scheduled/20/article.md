@@ -1,5 +1,5 @@
 ---
-title: "Why Do Most Day Traders Fail? The Real Mechanism Behind the Losses"
+title: "Why Do Most Day Traders Fail? The Real Mechanism"
 description: "Why do most day traders lose money? Measured loss rates from SEBI, Brazil and Taiwan, and the compounding stack of costs, leverage and behaviour behind them."
 meta_description: "Why do most day traders lose money? Measured loss rates from SEBI, Brazil and Taiwan, and the compounding stack of costs, leverage and behaviour behind them."
 date: 2026-11-03

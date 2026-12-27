@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["are prop firms worth it", "prop firm worth it", "prop firm expected value", "prop firm challenge cost vs payout", "prop firm pass rate", "how much can you make with a prop firm", "prop firm payout", "prop firm profit split", "prop firm hidden fees", "prop firm vs personal account"]
 ---
 
-*By Kaizen · 28 October 2026 · Monks Of Market*
 
 A prop firm challenge gives you about a 20% chance of passing — and even then, only about a 45% chance of reaching a payout once funded. Multiply the two gates and a single attempt carries roughly a 9% chance of getting paid. The challenge fee is only the entry ticket; whether that ticket is worth buying depends on three things you can estimate before you pay: what the attempt really costs, how likely you are to pass, and how likely a pass is to turn into cash in your hands.
 

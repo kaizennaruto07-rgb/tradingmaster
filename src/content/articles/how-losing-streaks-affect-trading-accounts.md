@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["how losing streaks affect trading accounts", "losing streak in trading", "consecutive losses in trading", "expected longest losing streak", "stop trading during losing streak", "position size during losing streak", "gambler's fallacy in trading", "losing streak recovery trading"]
 ---
 
-*By Kaizen · 21 October 2026 · Monks Of Market*
 
 You are staring at your fifth red trade in a row. The strategy was fine last week. Now every entry feels like walking into a punch, and a small voice is asking: *is my strategy broken, or is this just what trading does?*
 
@@ -380,6 +379,12 @@ One line each, no overpromising — these are instruments, not oracles:
 - **[Position Size Calculator](/tools/position-size)** — size for the streak your win rate makes inevitable, not the winning stretch you hope for. The sizing instrument behind Brake 1.
 - **[What-If Simulator](/tools/what-if-simulator)** — run your own backtest's trades through the simulator and *see* the streaks the math guarantees, before they bill you in rupees.
 - **[Risk of Ruin Calculator](/tools/risk-of-ruin)** — the survival odds the streak tables can't show you; the endpoint this article deliberately stops one step before.
+
+## Sources
+
+- [SEBI press release PR No. 13/2024 (24 July 2024) — study of individual intraday traders in the equity cash segment](https://www.sebi.gov.in/sebi_data/attachdocs/jul-2024/1721818619980.pdf) — source for the intraday trader loss and transaction-cost figures cited in this article.
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Losing Streaks: Frequently Asked Questions
 

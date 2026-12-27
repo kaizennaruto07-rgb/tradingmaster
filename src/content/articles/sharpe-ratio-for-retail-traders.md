@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["sharpe ratio", "how to calculate sharpe ratio", "what is a good sharpe ratio", "sharpe ratio formula", "sharpe ratio vs sortino ratio", "sharpe ratio trading strategy", "sharpe ratio limitations", "rbi 91 day t-bill risk free rate"]
 ---
 
-*By Kaizen · 20 October 2026 · Monks Of Market*
 
 ## The Direct Answer: Compute It From Your Ledger, Judge It With Tiers, Never Trust It Alone
 
@@ -320,6 +319,10 @@ Around the tripod stands the backtest discipline: the [overfitting checklist](/a
 Next step: the system-building guide will make Sharpe **one acceptance gate** in the strategy checklist — never the whole gate.
 
 You're the auditor now — and an auditor who knows their own blind spots is the only kind worth trusting.
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
 
 ## Sharpe Ratio FAQ
 

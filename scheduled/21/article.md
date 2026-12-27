@@ -1,5 +1,5 @@
 ---
-title: "The Day Trader Failure Funnel: How 100 New Day Traders Thin to 1–2 — and Which Gate You Are Standing At"
+title: "Day Trader Failure Funnel: Surviving From 100 to 1–2"
 description: "100 new day traders enter the funnel: ~40 leave in month 1, ~20 remain at year 2, ~7 at year 5 — and only ~1–2 are predictably profitable. Find your gate."
 meta_description: "100 new day traders enter the funnel: ~40 leave in month 1, ~20 remain at year 2, ~7 at year 5 — and only ~1–2 are predictably profitable. Find your gate."
 date: 2026-11-04

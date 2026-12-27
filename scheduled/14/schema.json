@@ -7,12 +7,12 @@
       "description": "How much backtesting is enough? Run the six-box checklist — trades, regimes, variants, costs, holdout, forward gate — and stop guessing.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen"
       },
       "datePublished": "2026-10-31",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

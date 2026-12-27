@@ -8,7 +8,6 @@ tag: "Muhurat trading · Indian markets"
 keywords: ["muhurat trading history", "when did muhurat trading start", "history of muhurat trading in india", "muhurat trading started 1957", "chopda pujan muhurat trading origin"]
 ---
 
-*By Kaizen · 23 October 2026 · Monks Of Market · Muhurat Trading Series (Part 2 of 4)*
 
 Every Diwali, Indian markets open for one special session — held not for liquidity or volume, but for an auspicious beginning. That session is Muhurat trading, and its history is the story of an old account-book ritual that became a market event.
 

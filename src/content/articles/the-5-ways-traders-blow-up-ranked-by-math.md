@@ -2,17 +2,11 @@
 title: "The 5 Ways Traders Blow Up, Ranked by Math"
 description: "Ranked by math on Rs 2,50,000 account: no stop loss is the most dangerous way to blow up, followed by oversizing, martingale, revenge trading and overtrading."
 meta_description: "Ranked by math on Rs 2,50,000 account: no stop loss is the most dangerous way to blow up, followed by oversizing, martingale, revenge trading and overtrading."
-date: 2026-10-30
+date: 2026-11-30
 author: Kaizen
 tag: "Trading mathematics · Risk management"
 keywords: ["ways traders blow up trading account", "blow up trading account", "how traders lose their account", "overleveraging", "no stop loss", "revenge trading", "averaging down", "overtrading", "risk of ruin", "position sizing", "martingale trading"]
 ---
-
-*By Kaizen · 30 October 2026 · Monks Of Market*
-
-*By Kaizen · 27 October 2026 · Monks Of Market*
-
-> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss, including loss of capital. Nothing here is a guaranteed way to profit, or a guaranteed way to avoid loss.
 
 Most articles about the ways traders blow up a trading account give you a list. Revenge trading, overleveraging, no stop loss, averaging down, overtrading — all presented as if they were equally dangerous. They are not.
 
@@ -219,7 +213,7 @@ This is the ranked, one-line-per-way version. Each rule gets one line on how to 
 
 For the underlying concepts, the companion pieces on [Risk of Ruin](/articles/risk-of-ruin-trading/), [What Trading Expectancy Means](/articles/what-is-trading-expectancy/), [Position Sizing](/articles/position-sizing/), [How Losing Streaks Affect Trading Accounts](/articles/how-losing-streaks-affect-trading-accounts/), and [Trading Drawdown and the Mathematics of Recovery](/articles/trading-drawdown-mathematics-of-recovery/) explain the maths these rules rest on.
 
-The companion piece Why Do I Keep Blowing Up My Trading Account? owns the wider diagnosis of the repeat cycle, and the companion piece After the Blow-Up: A Recovery Protocol owns the post-blow-up rebuild. This article stops where those begin: fix the ranked way first.
+The companion piece [Why Do I Keep Blowing Up My Trading Account?](/articles/why-do-i-keep-blowing-up-my-trading-account/) owns the wider diagnosis of the repeat cycle, and the companion piece After the Blow-Up: A Recovery Protocol owns the post-blow-up rebuild. This article stops where those begin: fix the ranked way first.
 
 ## Risk and Limitations: What This Ranking Can and Cannot Tell You
 
@@ -228,6 +222,8 @@ Trading carries real downside, including loss of capital and leverage risk. No h
 The ranking itself has limits, stated plainly. It is illustrative arithmetic on one account under stated modelling choices — compounded percentages of shrinking equity, and illustrative scenario sizes such as the 40% position and the 50% gap move — not a measured failure rate for traders in general. The no-stop-loss way is ranked on unboundedness, not on a comparable 5-streak figure, because it has none by construction. The overtrading figure rests on an illustrative -0.2% expectancy assumption, not a measured expectancy. Nothing here is a stock pick, a trade call, or a claim that any setup works.
 
 Within those limits, the ranking does what it promises: it puts five familiar habits on one yardstick, with figures you can recompute, and tells you which one to fix first.
+
+> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss, including loss of capital. Nothing here is a guaranteed way to profit, or a guaranteed way to avoid loss.
 
 ## Frequently Asked Questions About How Traders Blow Up Their Accounts
 

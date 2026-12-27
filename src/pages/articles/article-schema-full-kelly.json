@@ -7,13 +7,14 @@
       "description": "A 10-point win-rate error doubles your Kelly bet to 2× true Kelly. The 4 mechanisms that bankrupt retail traders — and the 5-rung ladder that stops them.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen",
+        "name": "Kaizen",
         "url": "https://monksofmarket.com/about/"
       },
       "datePublished": "2026-10-26",
+      "dateModified": "2026-12-27",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

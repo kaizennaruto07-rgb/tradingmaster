@@ -3,7 +3,7 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "What Is Option Premium? Intrinsic Value, Time Value, and What You Actually Pay",
+   "headline": "What Is Option Premium? Intrinsic and Time Value Explained",
    "description": "What is option premium? A plain-language guide: intrinsic value plus time value, the five things that move a premium, time decay, and what you actually pay.",
    "author": {
     "@type": "Person",

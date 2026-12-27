@@ -8,7 +8,6 @@ tag: "Crypto futures · Funding"
 keywords: ["crypto futures funding rate", "funding rate explained", "Delta Exchange funding", "crypto futures costs"]
 ---
 
-*By Kaizen · 3 October 2026 · Monks Of Market*
 
 ## How much does funding actually cost you to hold a leveraged position?
 

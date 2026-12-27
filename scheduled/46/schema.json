@@ -7,12 +7,12 @@
    "description": "Best trading psychology books matched to your failure \u2014 revenge trading, tilt, bias, or churn \u2014 plus a reading order and a 30-day system to change behaviour.",
    "author": {
     "@type": "Person",
-    "@name": "Kaizen"
+    "name": "Kaizen"
    },
    "datePublished": "2026-11-17",
    "publisher": {
     "@type": "Organization",
-    "@name": "Monks Of Market"
+    "name": "Monks Of Market"
    }
   },
   {

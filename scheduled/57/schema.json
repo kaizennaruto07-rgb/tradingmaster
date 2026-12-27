@@ -3,7 +3,7 @@
  "@graph": [
   {
    "@type": "Article",
-   "headline": "The Options Playbook (Brian Overby) \u2014 Summary: Which Play to Run, and When",
+   "headline": "The Options Playbook \u2014 Summary (Brian Overby)",
    "description": "The Options Playbook by Brian Overby, summarised as a decision ladder: outlook first, then the play. The five foundational plays, spreads, and the veto check.",
    "author": {
     "@type": "Person",

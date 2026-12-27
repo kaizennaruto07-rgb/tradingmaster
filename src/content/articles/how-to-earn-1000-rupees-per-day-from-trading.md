@@ -303,6 +303,12 @@ A trader chasing ₹1,000 would have doubled size after the first loss. This tra
 
 Also notice what the day did not include: no third trade to "make it ₹2,000", no holding into the close hoping for more. The target was met, so trading stopped. Quitting while ahead is a skill, not a weakness.
 
+## Sources
+
+- [SEBI press release PR No. 13/2024 (24 July 2024) — study of individual intraday traders in the equity cash segment](https://www.sebi.gov.in/sebi_data/attachdocs/jul-2024/1721818619980.pdf) — source for the intraday trader loss and transaction-cost figures cited in this article.
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
+
 ## Frequently Asked Questions
 
 ### Can I earn ₹1,000 per day from trading?

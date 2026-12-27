@@ -7,12 +7,14 @@
       "description": "Will your account make it back from a drawdown? Judge the recovery factor, the gain required, the pace and the size — and decide: keep, resize, pause, or reset.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen",
+        "url": "https://monksofmarket.com/about/"
       },
       "datePublished": "2026-10-29",
+      "dateModified": "2026-12-27",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

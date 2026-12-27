@@ -8,8 +8,6 @@ tag: "Indian options · Charges"
 keywords: ["options trading charges india", "STT on options", "options brokerage charges", "NIFTY options cost"]
 ---
 
-> **Educational disclaimer:** This article is for education only and is not financial advice. Options trading carries a [high risk of loss](/articles/risk-of-ruin-trading/) — never trade with money you can't afford to lose.
-
 ## The short answer: what you'll actually pay on an options trade
 
 Here's the headline number: **buying and selling one NIFTY option lot (premium ₹100, one lot of 65 shares) costs roughly ₹63 in total charges — ₹26.53 on the buy leg and ₹36.08 on the sell leg.** That's about ₹0.96 per share just to get in and out. The option has to move in your favour by that much before you've made a single rupee of profit.
@@ -202,6 +200,14 @@ The framework itself sets limits too: SEBI's F&O framework sets minimum contract
 - All charges are computed on **premium turnover, never notional**. There are no DP charges in F&O.
 - True breakeven = entry premium ± per-share round-trip cost. A trade that can't clear it is a loss by design.
 - Around 9 in 10 individual F&O traders [lose money](/articles/why-do-most-traders-lose-money-in-india/) (SEBI study, ~3 years to FY24). Estimate your costs, [size for the worst case](/articles/position-sizing/), and treat every trade as risk first.
+
+> **Educational disclaimer:** This article is for education only and is not financial advice. Options trading carries a [high risk of loss](/articles/risk-of-ruin-trading/) — never trade with money you can't afford to lose.
+
+## Sources
+
+- [SEBI — *Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26)*, August 2026](https://www.sebi.gov.in/reports-and-statistics/research/aug-2026/study-profitability-of-individual-traders-in-the-equity-derivatives-segment-fy25-fy26-_103835.html) — SEBI's study of individual trader profitability and losses in equity derivatives, the source for the trader-loss figures cited in this article.
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently Asked Questions
 

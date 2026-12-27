@@ -7,12 +7,12 @@
       "description": "Learn R-multiples in trading: define 1R from your initial stop, score every trade in R, and turn your journal into expectancy, SQN and break-even win rate.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen"
       },
       "datePublished": "2026-11-04",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

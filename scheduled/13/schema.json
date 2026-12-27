@@ -7,12 +7,12 @@
       "description": "Recovery after blowing up a trading account: pause 7 days, autopsy the log, rebuild five rules, then prove 20 rule-compliant trades at 0.5% before sizing up.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen"
       },
       "datePublished": "2026-10-31",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

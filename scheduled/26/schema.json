@@ -7,12 +7,12 @@
       "description": "Control tilt in trading with a 7-check pre-trade gate: trade at normal size, reduced at half size, or take a no-trade day, plus the all-must-pass return test.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen"
       },
       "datePublished": "2026-11-06",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

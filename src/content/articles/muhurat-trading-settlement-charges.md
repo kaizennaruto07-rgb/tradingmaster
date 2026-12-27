@@ -8,7 +8,6 @@ tag: "Muhurat trading · Indian markets"
 keywords: ["muhurat trading settlement", "when will shares bought during muhurat trading settle", "muhurat trading charges", "are brokerage charges different in muhurat trading", "stock market closed after Diwali 2026", "can you sell shares bought in muhurat trading next day", "T+1 settlement muhurat trading", "intraday square-off muhurat trading", "what happens after muhurat trading"]
 ---
 
-*By Kaizen · 24 October 2026 · Monks Of Market · Muhurat Trading Series (Part 4 of 4)*
 
 The Muhurat session is one hour. Your ledger doesn't end when it does. Every order that fills between the opening bell on Sunday, November 8 and the trade-modification cutoff at 4:15 PM IST carries full settlement obligations, exactly like a regular trading day: shares move, money moves, and every charge in the normal-day stack applies. The *intent* of Muhurat trading is ceremonial and auspicious. The consequences are financial.
 
@@ -221,6 +220,11 @@ If the short ceremonial window is pulling you toward impulsive orders, read our 
 So: is Muhurat trading only symbolic? The *intent* is — a ceremonial, auspicious start to Samvat 2083. But the trades are fully real: standard settlement obligations, standard charges, standard risk. Shares hit demat, money leaves the bank, settlement runs the standard T+1 cycle, and every charge applies — identical to any normal trading day.
 
 If you're still weighing that first symbolic trade, our [Muhurat trading beginner's guide](/articles/muhurat-trading-beginners/) frames the decision. Once you trade, come back here — this timeline and charge stack are what the morning after looks like.
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently Asked Questions
 

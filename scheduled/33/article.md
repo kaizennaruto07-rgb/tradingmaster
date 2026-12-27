@@ -1,5 +1,5 @@
 ---
-title: "Long Strangle Strategy: The Cheaper Big-Move Bet — and Exactly How Far the Market Must Move Before It Pays"
+title: "Long Strangle Strategy: How Far Must the Market Move?"
 description: "Long strangle strategy guide: OTM call + OTM put at different strikes, breakevens 25,665/24,335, max loss Rs 165/unit, flat payoff and when to use a strangle."
 meta_description: "Long strangle strategy guide: OTM call + OTM put at different strikes, breakevens 25,665/24,335, max loss Rs 165/unit, flat payoff and when to use a strangle."
 date: 2026-11-10
@@ -14,7 +14,7 @@ A long strangle strategy fits a very specific situation: you expect a very big m
 
 That lower price comes with a catch to understand before paying anything. The market has to move further before a strangle pays than it would for a straddle. And if it stays anywhere between the two strikes at expiry, you lose the entire premium paid. This article works through one consistent example, end to end, so you can see exactly how far the move has to be.
 
-The example used throughout is illustrative only. The underlying is an index-style level of 25,000 points — a round illustrative level, not a live quote. You buy a 24,500 put at an assumed ₹80 per unit and a 25,500 call at an assumed ₹85 per unit. Both premiums are assumed illustrative figures, never live market quotes. The total premium is ₹165 per unit, plus charges. At expiry, this strangle profits only above 25,665 or below 24,335, before charges. Everything that follows uses these same numbers — and nothing else.
+The example used throughout is illustrative only. The underlying is an index-style level of 25,000 points — a round illustrative level, not a live quote. You buy a 24,500 put at an assumed ₹80 per unit and a 25,500 call at an assumed ₹85 per unit. Both premiums are assumed illustrative figures, never live market quotes. The total premium is ₹165 per unit, plus [charges](/tools/options-cost/). At expiry, this strangle profits only above 25,665 or below 24,335, before charges. Everything that follows uses these same numbers — and nothing else.
 
 The trade-off, in one line: **cheaper entry, wider dead zone.**
 
@@ -165,7 +165,7 @@ The long strangle vs long straddle choice is a trade of cost against distance. N
 | Move needed in the example | 665 points (2.66%) each way | Smaller (a straddle's tighter breakevens need less movement) |
 | Best fit | Budget tight, very large move expected | Move expected, smaller move must suffice, higher premium affordable |
 
-Choose the strangle when your budget is tight and you expect a very large move — large enough to clear 25,665 or 24,335 in example terms, not merely to reach a strike. Choose the straddle when you expect a move but want a smaller move to suffice, and you can afford the higher premium. The companion long-straddle discussion, referenced here in plain text only, covers that alternative in full; this article does not re-teach its construction.
+Choose the strangle when your budget is tight and you expect a very large move — large enough to clear 25,665 or 24,335 in example terms, not merely to reach a strike. Choose the straddle when you expect a move but want a smaller move to suffice, and you can afford the higher premium. The companion [long-straddle discussion](/articles/option-trading-strategies/long-straddle/) covers that alternative in full; this article does not re-teach its construction.
 
 The strangle-specific heartbreak deserves stating plainly. A move that would have profited a straddle can still be a total or partial loss on a strangle if it stops inside the strikes or short of a breakeven. Expiry at 25,000 or 25,500 loses the full ₹165 per unit in the example. Expiry at 25,600 loses ₹65 per unit despite the underlying passing the call strike. The strangle did not fail because the market stood still — it failed because the market did not move far enough. That distinction is the entire cost of the cheaper entry.
 
@@ -262,14 +262,14 @@ Execution discipline matters as much as the maths, because OTM legs punish carel
 
 - Check OTM liquidity before entry, and prefer liquid index options over illiquid stock options.
 - Use limit orders rather than market orders, so a wide spread does not silently raise your premium — and your breakevens — beyond the plan.
-- Treat the premium paid as capital at risk, capped as a small, defined risk per trade. The full method for sizing that risk lives in the live position-sizing article, referenced here in plain text only and not re-taught.
-- Charges appear in this article only as "plus charges" on the worked example. The full charge table lives in the live options-charges article, referenced here in plain text only and not re-taught. Similarly, why the premium paid must be capped as capital at risk is covered in the live risk-of-ruin article, referenced in plain text only.
+- Treat the premium paid as capital at risk, capped as a small, defined risk per trade. The full method for sizing that risk lives in the [position-sizing article](/articles/position-sizing/) and is not re-taught.
+- Charges appear in this article only as "plus charges" on the worked example. The full charge table lives in the [options-charges article](/articles/options-trading-charges-india/) and is not re-taught. Similarly, why the premium paid must be capped as capital at risk is covered in the [risk-of-ruin article](/articles/risk-of-ruin-trading/).
 
 ## Contrast Box: The Short Strangle Is the Mirror Image — Not for Beginners
 
 The short strangle is the mirror image of this article's subject. It is included here only as a contrast, not as a strategy to follow. Where the long strangle **buys** the OTM call and OTM put and **pays** premium, the short strangle **sells** the OTM call and OTM put and **collects** premium. It profits if the market stays relatively quiet between the strikes — the exact zone where the long strangle loses everything.
 
-The risk, however, is the reverse of defined. On a sharp move, a short strangle faces unlimited risk on the upside and very large risk on the downside. Beginners must not sell naked strangles. This article does not teach the short strangle, and it is never recommended for beginners. If your market view is "quiet between two strikes," that view belongs to a different discussion — the option-trading-strategies hub, referenced in plain text only, maps the alternatives, including the iron condor, butterfly, covered call, and protective put approaches, none of which are taught here.
+The risk, however, is the reverse of defined. On a sharp move, a short strangle faces unlimited risk on the upside and very large risk on the downside. Beginners must not sell naked strangles. This article does not teach the short strangle, and it is never recommended for beginners. If your market view is "quiet between two strikes," that view belongs to a different discussion — the [option-trading-strategies hub](/articles/option-trading-strategies/) maps the alternatives, including the iron condor, butterfly, covered call, and protective put approaches, none of which are taught here.
 
 ## Frequently Asked Questions
 

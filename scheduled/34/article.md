@@ -1,5 +1,5 @@
 ---
-title: "Iron Condor Strategy: How the Four Legs Work, Where Profit Ends, and What the Worst Case Really Costs"
+title: "Iron Condor Strategy: Four Legs, Profit Zone, Worst Case"
 description: "Learn the iron condor strategy: four legs, profit zone, breakevens, max profit and max loss, expectancy honesty, and adjustments — with one worked example."
 meta_description: "Learn the iron condor strategy: four legs, profit zone, breakevens, max profit and max loss, expectancy honesty, and adjustments — with one worked example."
 date: 2026-11-11
@@ -240,7 +240,7 @@ This is arithmetic on the example's ratio, not a claim about real win rates. No 
 
 That is why **iron condor risk** must always be shown beside the credit. A strategy can win most of the time and still lose money overall, if the occasional loss is four times the size of the typical win. Any description of the credit that does not mention the 240 per unit on the other side of the trade is incomplete.
 
-For readers who want the deeper framework, the plain-text pointer here is to the live articles on What Is Trading Expectancy and Risk of Ruin in Trading. Those concepts are not re-taught in this article; the table above is enough to see why expectancy, not win rate, decides whether a condor strategy makes money over time.
+For readers who want the deeper framework, the pointer here is to the articles on [What Is Trading Expectancy](/articles/what-is-trading-expectancy/) and [Risk of Ruin in Trading](/articles/risk-of-ruin-trading/). Those concepts are not re-taught in this article; the table above is enough to see why expectancy, not [win rate](/articles/win-rate-vs-risk-reward/), decides whether a condor strategy makes money over time.
 
 ## How Much Capital It Really Needs: Maximum Loss Per Unit, Not the Credit
 
@@ -248,7 +248,7 @@ Capital at risk is set by maximum loss, never by the credit. In the example, the
 
 This is the single most common sizing error with iron condors: sizing a trade as if the credit were the stake. If you size on the credit, a single breached wing loses several times what you thought you were risking. Cap your position size at maximum loss. Work out, before entering, how much a maximum-loss outcome would cost across the whole position, and make sure that amount is an acceptable loss for your account.
 
-As stated above, all maths here is per unit: multiply the per-unit maximum loss by the lot size in force at trade time, then add charges, to get the capital at risk for one lot. No lot-size total is published in this article, because the lot size was not verified from a primary source for this run. Position sizing itself is only a pointer in this article, not a re-teach; the live position-sizing material covers it in full.
+As stated above, all maths here is per unit: multiply the per-unit maximum loss by the lot size in force at trade time, then add [charges](/articles/options-trading-charges-india/), to get the capital at risk for one lot. No lot-size total is published in this article, because the lot size was not verified from a primary source for this run. Position sizing itself is only a pointer in this article, not a re-teach; the [position-sizing](/articles/position-sizing/) material covers it in full.
 
 ## Execution Caveats: Four Spreads, Four Sets of Charges, Net-of-Charges Credit Only
 
@@ -308,7 +308,7 @@ The **iron condor vs butterfly** comparison is about the shape of the range view
 | Maximum loss | Wing width minus credit (240 per unit in the example) | Premium paid only | Premium paid (debit) |
 | Worst-case shape | Flat loss beyond either long strike | Premium lost if no move | Premium lost if far from centre |
 
-For the wider map, the plain-text pointers are to the Option Trading Strategies hub, the Long Strangle spoke, and the Butterfly spread spoke. The Covered Call spoke and the Protective Put spoke cover different market views again — income on a holding, and protection on a holding — and are named here only as pointers for readers whose view points elsewhere.
+For the wider map, the pointers are to the [Option Trading Strategies hub](/articles/option-trading-strategies/), the [Long Strangle spoke](/articles/option-trading-strategies/long-strangle/), and the Butterfly spread spoke. The Covered Call spoke and the Protective Put spoke cover different market views again — income on a holding, and protection on a holding — and are named here only as pointers for readers whose view points elsewhere.
 
 ## Common Mistakes Checklist
 

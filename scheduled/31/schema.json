@@ -7,12 +7,12 @@
       "description": "Option strategies by market view: straddle, strangle, iron condor, butterfly, covered call, protective put — breakeven, max profit, max loss, when each fails.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen"
       },
       "datePublished": "2026-11-09",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

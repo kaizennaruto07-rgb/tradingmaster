@@ -8,9 +8,6 @@ tag: "Trading mathematics · Win rate"
 keywords: ["can you be profitable with a 30% win rate", "is 30% win rate good in trading", "what risk reward do i need with 30% win rate", "30% win rate 1:3", "30% win rate 1:2", "30 percent win rate profitable"]
 ---
 
-*Educational content only — not financial advice. Trading involves risk of loss.*
-
-
 ## Can You Be Profitable With a 30% Win Rate? Yes, at 3:1
 
 Three trades out of ten go your way. Seven go against you. Most traders hear that record and quit before asking the question that actually matters: **can you be profitable with a 30% win rate?**
@@ -335,6 +332,13 @@ The math is honest; the market is not required to cooperate. Every figure in thi
 - **Leverage:** futures margin multiplies both the +20R and the −30% drawdowns. Option buyers face **premium decay to zero** — time is a cost no formula can bargain with.
 - **Expiry risk:** ITM options held into expiry attract **0.15% STT on intrinsic value** (e.g. ₹15 on ₹10,000 of intrinsic, post-Budget-2026); OTM options **expire worthless**.
 - **No strategy is guaranteed profitable.** Expectancy is a statistical property, not a contract. Markets change; edges decay; your realized R:R drifts from your plan.
+
+*Educational content only — not financial advice. Trading involves risk of loss.*
+
+## Sources
+
+- [SEBI — *Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26)*, August 2026](https://www.sebi.gov.in/reports-and-statistics/research/aug-2026/study-profitability-of-individual-traders-in-the-equity-derivatives-segment-fy25-fy26-_103835.html) — SEBI's study of individual trader profitability and losses in equity derivatives, the source for the trader-loss figures cited in this article.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently Asked Questions
 

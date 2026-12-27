@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["recovery factor in trading", "what is a good recovery factor", "recovery factor formula", "how to calculate recovery factor", "recovery factor vs profit factor", "recovery factor vs calmar ratio"]
 ---
 
-*By Kaizen · 19 October 2026 · Monks Of Market*
 ## What Is Recovery Factor? (Net Profit ÷ Worst Drawdown)
 
 Maximum drawdown asks: *how much did it hurt?*
@@ -310,6 +309,11 @@ The framework you now have:
 Keep the receipt. Read the scar. And when the number is low, ask the question it is asking you.
 
 *Recovery factor doesn't tell you when to quit. It tells you whether quitting is a question worth asking — and it's the question that matters most when the number is low.*
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## FAQ
 

@@ -8,10 +8,6 @@ tag: "Trading mathematics · Risk"
 keywords: ["risk of ruin trading", "risk of ruin calculator", "how to calculate risk of ruin", "position sizing risk of ruin", "trading risk management"]
 ---
 
-*By Kaizen · 4 October 2026 · Monks Of Market*
-
-> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. Nothing here tells you how much to risk — it teaches you how to measure the risk you're already taking.
-
 ## Risk of Ruin: The Probability Your Account Dies Before Your Edge Pays
 
 Risk of ruin is the probability that your trading account hits zero — or a loss threshold you define as ruin — before a winning strategy has enough trades for its edge to pay off. At 10% risk per trade, even a winning strategy carries a ~54% chance of ruin.
@@ -377,6 +373,12 @@ You need about fifty to a hundred of your own trades — live or paper — with 
 50 trades gives a rough sketch, not a measurement — this is exactly why the pessimistic rerun is the real number you should trade on.
 
 A spreadsheet does all of this in minutes. Or skip the spreadsheet: our free [risk of ruin calculator](/tools/risk-of-ruin/) runs the same math instantly — plug in your win rate, payoff and risk per trade and get your number.
+
+> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. Nothing here tells you how much to risk — it teaches you how to measure the risk you're already taking.
+
+## Sources
+
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently Asked Questions
 

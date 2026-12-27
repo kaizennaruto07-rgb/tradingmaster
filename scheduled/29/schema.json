@@ -3,7 +3,7 @@
   "@graph": [
     {
       "@type": "Article",
-      "headline": "The Longest Losing Streak in Trading You'll Ever Face (And How to Prepare)",
+      "headline": "The Longest Losing Streak You'll Ever Face in Trading",
       "description": "The longest losing streak trading careers face grows with trade count. Use the exact-DP table to find your tail streak and prepare well before it arrives.",
       "author": {
         "@type": "Person",

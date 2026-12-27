@@ -3,16 +3,18 @@
   "@graph": [
     {
       "@type": "Article",
-      "headline": "The 3-5-7 Rule in Trading: The Honest Definition, the Survival Math, and Where It Breaks",
+      "headline": "The 3-5-7 Rule in Trading: Survival Math",
       "description": "What is the 3-5-7 rule in trading? No single definition exists — learn the working 3% / 5% / 7% risk budget, its survival math, and where it breaks in India.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen",
+        "url": "https://monksofmarket.com/about/"
       },
-      "datePublished": "2026-11-02",
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-27",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

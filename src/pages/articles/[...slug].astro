@@ -266,6 +266,42 @@ const toolCta = slug === 'options-trading-charges-india'
   : slug === 'the-3-5-7-rule-in-trading'
   ? { href: '/tools/position-size/', label: 'Calculate your 3-5-7 position size' }
   : { href: '/tools/crypto-futures/', label: 'Calculate your futures costs' };
+
+// Related articles: same tag first, then shared tag segments and keywords,
+// newest first as the tiebreak. Falls back to the latest articles when
+// nothing shares a tag or keyword, so the block is never empty.
+const allArticles = await getCollection('articles');
+const tagParts = (tag?: string) =>
+  (tag ?? '').split('·').map((part) => part.trim().toLowerCase()).filter(Boolean);
+const currentTagParts = tagParts(article.data.tag);
+const currentKeywords = new Set((article.data.keywords ?? []).map((k) => k.toLowerCase()));
+// Significant words inside the keyword phrases, so articles with a unique
+// tag (e.g. options charges) still find topical neighbours.
+const stopWords = new Set(['trading', 'trader', 'traders', 'india', 'indian', 'what', 'how', 'your', 'with', 'from', 'that', 'this', 'guide', 'explained', 'calculator']);
+const keywordTokens = (keywords?: string[]) =>
+  new Set(
+    (keywords ?? [])
+      .join(' ')
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((w) => w.length >= 4 && !stopWords.has(w))
+  );
+const currentTokens = keywordTokens(article.data.keywords);
+const relatedArticles = allArticles
+  .filter((a) => a.id !== article.id)
+  .map((a) => {
+    let score = 0;
+    if (a.data.tag && a.data.tag === article.data.tag) score += 4;
+    score += tagParts(a.data.tag).filter((part) => currentTagParts.includes(part)).length * 2;
+    score += (a.data.keywords ?? []).filter((k) => currentKeywords.has(k.toLowerCase())).length * 2;
+    score += Math.min(3, [...keywordTokens(a.data.keywords)].filter((w) => currentTokens.has(w)).length);
+    return { article: a, score };
+  })
+  .sort((x, y) => y.score - x.score || y.article.data.date.valueOf() - x.article.data.date.valueOf())
+  .slice(0, 3)
+  .map(({ article: a }) => a);
+const formatRelatedDate = (d: Date) =>
+  d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
 ---
 
 <Layout
@@ -282,19 +318,45 @@ const toolCta = slug === 'options-trading-charges-india'
         <h1>{article.data.title}</h1>
         <p class="tool-lead">{description}</p>
         <div class="article-card-meta">
-          <span>By {article.data.author}</span>
+          <span>By <a class="byline-link" href="/about/">{article.data.author}</a></span>
           <span>{dateStr}</span>
         </div>
       </div>
       <div class="article-body">
         <Content />
       </div>
+      <aside class="author-box" aria-label="About the author">
+        <div class="eyebrow">Written by</div>
+        <h2><a href="/about/">{article.data.author}</a></h2>
+        <p>Kaizen is a retail trader who writes Monks Of Market on trading mathematics and trader psychology — expectancy, position sizing, drawdown, costs and the emotional leaks that quietly end accounts. Claims here are checked against verifiable numbers, and anything that cannot be verified is said plainly.</p>
+        <p>Kaizen is not SEBI-registered and is not an investment adviser; nothing on this site is personal financial advice or a promise of returns. Corrections and questions: <a href="mailto:coolmonkfinance@gmail.com">coolmonkfinance@gmail.com</a>.</p>
+        <p class="author-box-more"><a href="/about/">More about Kaizen, the methodology and the corrections policy →</a></p>
+      </aside>
+      {relatedArticles.length > 0 && (
+        <section class="related-articles" aria-label="Related articles">
+          <div class="eyebrow">Keep reading</div>
+          <h2>Related articles</h2>
+          <div class="article-grid">
+            {relatedArticles.map((a) => (
+              <a class="article-card" href={`/articles/${a.id.replace(/\.md$/, '')}/`}>
+                <div class="article-card-tag">{a.data.tag ?? 'Monks Of Market'}</div>
+                <h3>{a.data.title}</h3>
+                <p>{a.data.description ?? a.data.meta_description ?? ''}</p>
+                <div class="article-card-meta">
+                  <span>By {a.data.author}</span>
+                  <span>{formatRelatedDate(a.data.date)}</span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
       <EmailSignup
         variant="article"
         formId="9999729"
         uid="8b81f75b9e"
         heading="Get the next breakdown first"
-        subtext="One exceptional article per day. No spam, unsubscribe anytime."
+        subtext="New trading-maths articles every Monday and Thursday. No spam, unsubscribe anytime."
       />
       <div class="article-cta">
         <a class="btn btn-primary" href={toolCta.href}>{toolCta.label} <span>→</span></a>
@@ -303,3 +365,71 @@ const toolCta = slug === 'options-trading-charges-india'
     </div>
   </article>
 </Layout>
+
+<style>
+  .byline-link {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .author-box {
+    margin: 44px 0 0;
+    padding: 26px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+  }
+  .author-box h2 {
+    margin: 12px 0 10px;
+    font-size: 24px;
+    letter-spacing: -0.025em;
+  }
+  .author-box h2 a {
+    text-decoration: none;
+  }
+  .author-box h2 a:hover {
+    color: var(--accent);
+  }
+  .author-box p {
+    margin: 0 0 12px;
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+  .author-box p:last-child {
+    margin-bottom: 0;
+  }
+  .author-box a {
+    color: var(--accent);
+  }
+  .author-box-more {
+    font-weight: 700;
+    font-size: 13.5px;
+  }
+  .author-box-more a {
+    text-decoration: none;
+  }
+  .author-box-more a:hover {
+    text-decoration: underline;
+  }
+  .related-articles {
+    margin: 48px 0 0;
+  }
+  .related-articles > h2 {
+    margin: 12px 0 22px;
+    font-size: clamp(24px, 3vw, 32px);
+    letter-spacing: -0.03em;
+  }
+  .related-articles .article-card h3 {
+    margin: 14px 0 10px;
+    font-size: 21px;
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+  }
+  @media (max-width: 640px) {
+    .author-box {
+      padding: 21px;
+    }
+  }
+</style>

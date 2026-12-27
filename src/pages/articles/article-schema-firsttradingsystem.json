@@ -7,13 +7,14 @@
    "description": "A trading system is a measurement machine, not an entry signal. Build yours: 7-module blueprint, five-line protocol, validation ladder with acceptance numbers.",
    "author": {
     "@type": "Person",
-    "@name": "Kaizen",
+    "name": "Kaizen",
     "url": "https://monksofmarket.com/about/"
    },
    "datePublished": "2026-10-22",
+   "dateModified": "2026-12-27",
    "publisher": {
     "@type": "Organization",
-    "@name": "Monks Of Market"
+    "name": "Monks Of Market"
    }
   },
   {

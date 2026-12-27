@@ -14,7 +14,7 @@ keywords: ["how to read an option chain", "how to read option chain", "option ch
 
 ## An Option Chain Is a Menu With a Map Built In
 
-An option is a contract that gives its buyer the right, but not the obligation, to buy or sell something at a fixed price — the strike — before a fixed date — the expiry — for a price called the premium. That is the whole definition, and this guide assumes you already know it; the full version is in *What Is an Option?* This guide is about the table where every such contract is listed — and the wall of numbers you see when you open it.
+An option is a contract that gives its buyer the right, but not the obligation, to buy or sell something at a fixed price — the strike — before a fixed date — the expiry — for a price called the premium. That is the whole definition, and this guide assumes you already know it; the full version is in [*What Is an Option?*](/articles/option-trading-beginners/what-is-an-option/) This guide is about the table where every such contract is listed — and the wall of numbers you see when you open it.
 
 Here is the one idea that reframes the whole table: **an option chain is not a wall of numbers to memorise. It is a menu with a map built in.** Every row is one strike, every column is one fact about that strike, and the two facts that matter most are where the money is parked — open interest — and whether new money is arriving or leaving — change in open interest. This guide follows a six-step order to read those facts, plus the price, on one chain:
 
@@ -33,7 +33,7 @@ An option chain is a table listing every available option contract for one under
 
 Calls sit on the left side of the table, puts on the right, and strike prices run down the centre column. Each row is one strike; each column is one piece of data about that strike. Across the top are expiry tabs — the nearest expiry, expiries a few weeks out, monthly expiries, and longer-dated ones. Pick an expiry tab and the whole table refills with that expiry's contracts.
 
-The strike prices are the spine of the table, at regular intervals — 100 points apart in the example you are about to read — with the current price sitting somewhere among them. The strike nearest the current price is the **at-the-money** strike, usually highlighted. Strikes above it are out-of-the-money calls and in-the-money puts; below it, the reverse. That split is all the moneyness you need to read a chain. What the premium is made of at each strike belongs to the guide named *What Is Option Premium?*
+The strike prices are the spine of the table, at regular intervals — 100 points apart in the example you are about to read — with the current price sitting somewhere among them. The strike nearest the current price is the **at-the-money** strike, usually highlighted. Strikes above it are out-of-the-money calls and in-the-money puts; below it, the reverse. That split is all the moneyness you need to read a chain. What the premium is made of at each strike belongs to the guide named [*What Is Option Premium?*](/articles/option-trading-beginners/what-is-option-premium/)
 
 The chain defaults to the nearest expiry, but beginners are usually told to start with expiries a few weeks out, because the nearest expiry decays fastest. Weekly expiries exist alongside monthly ones; the current expiry day for a contract is on the exchange's official contract-specification page.
 

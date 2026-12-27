@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["drawdown recovery calculator", "how much gain to recover a loss", "how long to recover from a drawdown", "drawdown recovery formula", "gain needed to recover 20% loss", "gain needed to recover 50% loss", "how many trades to recover from drawdown", "recovery time calculator trading", "loss recovery percentage table", "should you increase position size to recover losses"]
 ---
 
-*By Kaizen · 28 October 2026 · Monks Of Market*
 
 You are down from your peak, and you want one honest number: how long until you are back? A drawdown recovery calculator answers that question in three steps, and only in that order. First, how much must you gain, in rupees and in percent, to return to the peak? Second, how many trades will that take at your real expectancy? Third, how long is that at your real trading pace?
 

@@ -8,13 +8,9 @@ tag: "Trading mathematics · Strategy validation"
 keywords: ["how to detect overfitting in trading strategy", "curve fitting trading strategy", "overfit backtest tests", "parameter cliff test trading", "walk-forward testing overfitting", "backtest overfitting detection"]
 ---
 
-*By Kaizen · 13 October 2026 · Monks Of Market*
-
-> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. Nothing here guarantees a strategy will work live — it teaches you five tests that catch overfit backtests before they cost you real money.
-
 Your backtest shows a [2.8 Sharpe](/articles/sharpe-ratio-for-retail-traders/), a smooth equity curve, and returns that would make your salary look like a rounding error. Here's the uncomfortable question: **how do you know the strategy found a real edge — or just memorised the past?**
 
-You can find out before you put real money at risk. Five concrete tests catch overfitting in backtesting — the cliff test, the landscape test, the dice-count, the walk-forward test, and the rationale test. Pass all five and the strategy still isn't guaranteed to work live — nothing is — but it has survived the standard ways overfit backtests get caught.
+You can find out before you put real money at risk. Five concrete tests catch overfitting in backtesting — the cliff test, the landscape test, the dice-count, the [walk-forward](/articles/walk-forward-testing-explained/) test, and the rationale test. Pass all five and the strategy still isn't guaranteed to work live — nothing is — but it has survived the standard ways overfit backtests get caught.
 
 Think of a backtest like a practice exam. A student who actually understands the subject does well on any version of the test. A student who memorised the answer key to *one specific* practice paper scores perfectly on it — then fails the real exam, because the questions moved. **Overfitting is exactly that: rules tuned so tightly to one slice of history that they captured that dataset's noise, not a repeatable edge.**
 
@@ -833,3 +829,5 @@ Run the five tests in this article before trusting a backtest: the cliff test, t
 ---
 
 *Monks Of Market is an educational publication. Nothing here is financial advice. Backtesting detects lies in historical data; it cannot guarantee future results, and all trading involves risk of loss.*
+
+> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. Nothing here guarantees a strategy will work live — it teaches you five tests that catch overfit backtests before they cost you real money.

@@ -1,5 +1,5 @@
 ---
-title: "What Is Option Premium? Intrinsic Value, Time Value, and What You Actually Pay"
+title: "What Is Option Premium? Intrinsic and Time Value Explained"
 description: "What is option premium? A plain-language guide: intrinsic value plus time value, the five things that move a premium, time decay, and what you actually pay."
 meta_description: "What is option premium? A plain-language guide: intrinsic value plus time value, the five things that move a premium, time decay, and what you actually pay."
 date: 2026-11-25
@@ -14,7 +14,7 @@ The premium is the price of an option contract. It is what the buyer pays and th
 
 Here is the one idea that reframes it: **the premium is not a fee for a service, and it is not a deposit you get back. It is the price of a right, and that price is always two things added together — what the option is already worth right now, plus what the market will pay for the chance it becomes worth more before the clock runs out.** Everything in this guide follows from that single sentence.
 
-Before we go further, one short restatement, because the rest of the guide assumes it: an option is a contract that gives its buyer the right, but not the obligation, to buy or sell something at a fixed price — the strike — before a fixed date — the expiry — for a price called the premium. The guide on what an option is covers that definition in full; this guide is about the premium itself. A call is the right to buy; a put is the right to sell. The full comparison of the two lives in the guide on calls versus puts. Here, calls and puts appear only as the two contracts whose premiums we are about to pull apart.
+Before we go further, one short restatement, because the rest of the guide assumes it: an option is a contract that gives its buyer the right, but not the obligation, to buy or sell something at a fixed price — the strike — before a fixed date — the expiry — for a price called the premium. The [guide on what an option is](/articles/option-trading-beginners/what-is-an-option/) covers that definition in full; this guide is about the premium itself. A call is the right to buy; a put is the right to sell. The full comparison of the two lives in the [guide on calls versus puts](/articles/option-trading-beginners/call-vs-put-options/). Here, calls and puts appear only as the two contracts whose premiums we are about to pull apart.
 
 ## The Carried Example: One Index, Two Contracts
 

@@ -3,7 +3,7 @@
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Iron Condor Strategy: How the Four Legs Work, Where Profit Ends, and What the Worst Case Really Costs",
+      "headline": "Iron Condor Strategy: Four Legs, Profit Zone, Worst Case",
       "description": "Learn the iron condor strategy: four legs, profit zone, breakevens, max profit and max loss, expectancy honesty, and adjustments — with one worked example.",
       "author": {
         "@type": "Person",

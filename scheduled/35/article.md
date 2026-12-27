@@ -1,5 +1,5 @@
 ---
-title: "Butterfly Spread Strategy: How the Four Legs Work, Where the Peak Really Is, and Why the Profit Zone Is So Narrow"
+title: "Butterfly Spread Strategy: Why the Profit Zone Is Narrow"
 description: "Butterfly spread strategy explained: 1-2-1 construction, breakevens, max profit and loss, and why the peak is a single point — one worked example."
 meta_description: "Butterfly spread strategy explained: 1-2-1 construction, breakevens, max profit and loss, and why the peak is a single point — one worked example."
 date: 2026-11-11
@@ -16,7 +16,7 @@ The short answer is that a butterfly spread is a bet on a pin, not a bet on a ra
 
 ## What a Butterfly Spread Is
 
-The **butterfly spread strategy** is a neutral, defined-risk, limited-profit options position on one underlying with one expiry. It is built from four contracts across three strikes, with equal spacing between the strikes. In its standard long form, it is entered for a net debit — you pay to put it on — and that debit is the most you can lose, before charges.
+The **butterfly spread strategy** is a neutral, defined-risk, limited-profit options position on one underlying with one expiry. It is built from four contracts across three strikes, with equal spacing between the strikes. In its standard long form, it is entered for a net debit — you pay to put it on — and that debit is the most you can lose, before [charges](/articles/options-trading-charges-india/).
 
 The classic call version is built in a 1-2-1 ratio:
 
@@ -180,7 +180,7 @@ Second, the peak is a single point. Maximum profit requires the underlying to pi
 
 Third, most expiry outcomes lose some or all of the debit. Any close below 24,920 or above 25,080 loses money before charges, and any close outside the wings loses it all. A butterfly therefore loses money on most expiry outcomes unless the pin lands — and the pin landing is a precise forecast, not a vague one. "The market will stay roughly here" is an iron condor view, with a flat zone that forgives imprecision. "The market will finish at this level" is a butterfly view, and it should be sized accordingly.
 
-The sizing rule follows directly: risk the debit, never size as if the peak were the expected outcome. The ₹20 per unit in the example is the amount at risk on every trade, including the ones that end at the peak. A trader who sizes a butterfly as though 80 per unit were the normal result is sizing for the best case and funding the far more common partial-loss and full-loss cases with money the trade never promised. No return is promised here, and no win rate is claimed: the article makes no probability claim about how often any underlying pins a strike, because no such figure was verified for this run. The honest statement is structural, not statistical — the peak is one point, the profit zone is 160 points wide, and everything outside it loses.
+The sizing rule follows directly: risk the debit, never size as if the peak were the expected outcome. The ₹20 per unit in the example is the amount at risk on every trade, including the ones that end at the peak. A trader who sizes a butterfly as though 80 per unit were the normal result is sizing for the best case and funding the far more common partial-loss and full-loss cases with money the trade never promised. No return is promised here, and no [win rate](/articles/win-rate-vs-risk-reward/) is claimed: the article makes no probability claim about how often any underlying pins a strike, because no such figure was verified for this run. The honest statement is structural, not statistical — the peak is one point, the profit zone is 160 points wide, and everything outside it loses.
 
 One practical consequence is the profit target. As a widely repeated rule of thumb, not a guarantee, many butterfly traders take profit at roughly 75–80% of maximum profit — ₹60 to ₹64 per unit in the example — rather than holding to expiry for the last of the peak. The reasoning is straightforward: once most of the peak is banked, the remaining reward no longer justifies the risk that the underlying drifts off the pin before expiry. Holding for the final ₹16 to ₹20 means risking a banked ₹60-plus profit for a small increment, with the pin still to survive until expiry.
 
@@ -208,7 +208,7 @@ For cash-settled index options, expiry settlement is in cash: the difference is 
 
 ## Butterfly vs Iron Condor vs Straddle vs Strangle
 
-The four strategies are often confused because all of them involve more than one leg. The comparison below keeps each one to its intent, its cost, and its payoff shape. Full constructions, examples, and diagrams for the straddle, strangle, and iron condor belong to their own articles and are not repeated here; those articles are named in plain text only, as they are staged and not yet live.
+The four strategies are often confused because all of them involve more than one leg. The comparison below keeps each one to its intent, its cost, and its payoff shape. Full constructions, examples, and diagrams for the [straddle](/articles/option-trading-strategies/long-straddle/), [strangle](/articles/option-trading-strategies/long-strangle/), and [iron condor](/articles/option-trading-strategies/iron-condor/) belong to their own articles and are not repeated here.
 
 | Strategy | Intent | Entry | Maximum profit | Maximum loss | Payoff shape |
 | --- | --- | --- | --- | --- | --- |
@@ -241,7 +241,7 @@ The strangle is the straddle's cheaper, wider cousin: two out-of-the-money legs,
 | Pin and assignment friction near the middle strike | Uncertainty about expiry settlement on the short middle legs | Know your settlement type before expiry — cash settlement for index options, delivery mechanics for physically settled stock options — and prefer exiting early over discovering the mechanics at expiry |
 | Averaging down a moved position | Adding a second butterfly doubles the debit at risk and needs a second pin to succeed | Do not add a second butterfly to a moved position without stating plainly that it doubles the debit at risk; in most cases, exit the broken thesis instead |
 
-The common thread is discipline about the thesis. A butterfly thesis is broken when the underlying leaves the profit zone or the volatility view reverses. A broken thesis is exited, not defended with more debit. The defined worst case is a feature only if it is respected: the debit is small precisely because the position is entered with the knowledge that it can be lost in full, and sizing must reflect that.
+The common thread is discipline about the thesis. A butterfly thesis is broken when the underlying leaves the profit zone or the volatility view reverses. A broken thesis is exited, not defended with more debit. The defined worst case is a feature only if it is respected: the debit is small precisely because the position is entered with the knowledge that it can be lost in full, and [sizing](/articles/position-sizing/) must reflect that.
 
 ## Execution Checklist Before You Pay the Debit
 

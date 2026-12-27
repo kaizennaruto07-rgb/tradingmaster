@@ -7,12 +7,12 @@
       "description": "Ranked by math on Rs 2,50,000 account: no stop loss is the most dangerous way to blow up, followed by oversizing, martingale, revenge trading and overtrading.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen"
       },
       "datePublished": "2026-10-30",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

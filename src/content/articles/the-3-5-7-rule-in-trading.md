@@ -1,14 +1,13 @@
 ---
-title: "The 3-5-7 Rule in Trading: The Honest Definition, the Survival Math, and Where It Breaks"
+title: "The 3-5-7 Rule in Trading: Survival Math"
 description: "What is the 3-5-7 rule in trading? No single definition exists — learn the working 3% / 5% / 7% risk budget, its survival math, and where it breaks in India."
 meta_description: "What is the 3-5-7 rule in trading? No single definition exists — learn the working 3% / 5% / 7% risk budget, its survival math, and where it breaks in India."
-date: 2026-11-02
+date: 2026-12-24
 author: Kaizen
 tag: "Trading mathematics · Risk management"
 keywords: ["3-5-7 rule in trading", "what is the 3-5-7 rule", "3 percent risk per trade", "5 percent total risk cap", "position sizing rule", "risk budget trading", "streak survival math", "risk reward 2.3R"]
 ---
 
-*By Kaizen · 2 November 2026 · Monks Of Market*
 
 ## What Is the 3-5-7 Rule? Four Versions, One Name — and the Definition This Article Uses
 
@@ -78,7 +77,7 @@ The position-size formula at 3% is:
 
 **Shares or units = (account equity × 0.03) ÷ (entry price − stop-loss price)**
 
-Risk is set by the stop distance, never by position value. A ₹60 stop distance and a ₹6,000 risk budget give 100 shares; a ₹30 stop distance with the same budget gives 200 shares. The budget stays fixed; the share count moves. (For sizing help, see the Position Size Calculator tool — this article uses the formula only where the 3-5-7 budget needs it, and does not re-teach position sizing as a standalone topic.)
+Risk is set by the stop distance, never by position value. A ₹60 stop distance and a ₹6,000 risk budget give 100 shares; a ₹30 stop distance with the same budget gives 200 shares. The budget stays fixed; the share count moves. (For sizing help, see the [Position Size Calculator](/tools/position-size/) tool — this article uses the formula only where the 3-5-7 budget needs it, and does not re-teach position sizing as a standalone topic.)
 
 ### 5 — The total open-risk cap
 
@@ -160,7 +159,7 @@ Risk rules are easy to agree with in calm markets and easy to abandon after loss
 
 Read the 10-loss row slowly. Ten consecutive 3% losses leave about 73.7% of the account — a drawdown of about 26.3%. Ten consecutive 10% losses leave about 34.9%. The first account is hurt and still tradeable; the second has lost roughly two-thirds of its capital and faces a recovery climb that is, in practical terms, a different problem altogether.
 
-That is the asymmetry worth naming, even briefly: a 26.3% drawdown needs about a 35.7% gain just to break even. Losses demand larger percentage gains to recover than the percentages lost — which is why keeping the drawdown contained matters more than chasing a quick win back. (For the full treatment of that asymmetry, see the drawdown asymmetry article; this article uses only the one figure it needs.)
+That is the asymmetry worth naming, even briefly: a 26.3% drawdown needs about a 35.7% gain just to break even. Losses demand larger percentage gains to recover than the percentages lost — which is why keeping the drawdown contained matters more than chasing a quick win back. (For the full treatment of that asymmetry, see the [drawdown asymmetry article](/articles/why-a-50-loss-needs-a-100-gain-the-asymmetry-of-drawdown/); this article uses only the one figure it needs.)
 
 The point is not that 10 straight losses are likely. A rule should be judged by what it leaves you with when a bad run arrives, not by how it feels on a winning day. At 3%, a bad run costs roughly a quarter of the account. At 10%, the same run ends the account's practical life.
 
@@ -216,7 +215,7 @@ If the answer is yes, count their risk together against the cap, not separately.
 
 A reward target of about 2.3 times risk buys a forgiving breakeven. The breakeven win rate at 2.3R is about 30.3% before costs: a system with that payoff profile can lose roughly 7 trades in 10 and still break even, before costs. That is the mathematical appeal of the 7 — winners need not be frequent if they are large enough relative to losers.
 
-But "before costs" does heavy work in that sentence, and it must not be dropped. Brokerage, taxes, spreads, and slippage all widen every loss and shrink every win, so the real breakeven win rate is higher than 30.3%. (For the expectancy context behind this breakeven, see the article on trading expectancy; this article does not re-teach expectancy.)
+But "before costs" does heavy work in that sentence, and it must not be dropped. Brokerage, taxes, spreads, and slippage all widen every loss and shrink every win, so the real breakeven win rate is higher than 30.3%. (For the expectancy context behind this breakeven, see the article on [trading expectancy](/articles/what-is-trading-expectancy/); this article does not re-teach expectancy.)
 
 What the 7% target does not buy is equally important:
 
@@ -300,9 +299,14 @@ The 3-5-7 rule, in the working definition this article adopts, is worth using fo
 
 Its value is the cap decided before the trade, when judgement is calm, rather than during the trade, when it is not. Obeyed consistently, it keeps a bad run to roughly a quarter of the account instead of two-thirds of it. Ignored — or obeyed only on the 3 while the 5 is skipped — it is a slogan with numbers attached.
 
-For a gentler introduction to the same digits, there is a related beginner explainer on this site covering what the rule is at an introductory level. This article is the analytical companion: the ambiguity, the math, and the failure modes behind it.
+For a gentler introduction to the same digits, there is a related [beginner explainer on this site](/articles/what-is-the-3-5-7-rule-in-trading/) covering what the rule is at an introductory level. This article is the analytical companion: the ambiguity, the math, and the failure modes behind it.
 
 **Educational disclaimer:** This article is educational content only, not investment advice. No risk rule guarantees profits or prevents losses. The 3-5-7 rule is an informal, unregulated guideline, not a regulated standard. Trade only with capital you can afford to lose, and consider professional advice for decisions affecting your finances.
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently Asked Questions
 

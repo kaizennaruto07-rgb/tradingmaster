@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["position sizing for small accounts", "position size small account", "how to size positions small account", "1 percent risk rule", "round down position size", "skip trade rule", "position sizing formula rupees", "small account trading risk"]
 ---
 
-*By Kaizen · 26 October 2026 · Monks Of Market*
 
 A small account does not need a different formula. It needs the same formula applied more strictly, because a small account has less room to absorb a sizing mistake. Here is that formula in rupees — with the rounding rule and the skip rule that matter most when capital is limited.
 

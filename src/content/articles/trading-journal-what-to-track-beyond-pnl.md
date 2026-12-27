@@ -8,7 +8,6 @@ tag: "Strategy validation · Journaling"
 keywords: ["what to track in a trading journal", "trading journal beyond pnl", "trading journal fields", "what to track in trading journal beyond entry exit", "net r trading journal", "trading journal process score", "how often to review trading journal", "trading journal review ritual", "r multiple trading explained"]
 ---
 
-*By Kaizen · 18 October 2026 · Monks Of Market*
 
 Every Indian retail trader has a spreadsheet that records entry, exit, and profit. Almost none of them can answer the only question that matters: **is my trading repeatable, or did I just get lucky?**
 
@@ -240,6 +239,11 @@ A journal improves *process visibility*. It never guarantees profit — journali
 - **Fees and lot sizes change.** The fee stack above is locked to primary sources as of October 2026 (STT 0.15% from Budget 2026 eff 1 Apr 2026; NSE 0.03553%/side eff 1 Mar 2026; Nifty lot 65). Recheck the primary circulars before acting on old figures.
 
 Standard disclosure, because it matters: all options and leveraged-derivative trades carry loss-of-capital risk, leverage risk, and expiry risk. No journaling system makes trading risk-free. (And one thing this article will never cite: a widely-shared "25% improvement from journaling" statistic attributed to a financial-markets study — on investigation the attribution conflicts across sources and no such paper exists. Treat it as marketing copy, not evidence.)
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently asked questions
 

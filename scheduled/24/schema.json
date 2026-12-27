@@ -7,12 +7,12 @@
       "description": "Fixed fractional vs fixed ratio position sizing, compared across 20 trades: where they diverge, the Ryan Jones delta, and a labelled heuristic for delta.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen"
       },
       "datePublished": "2026-11-05",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

@@ -7,12 +7,12 @@
    "description": "Stop loss for intraday trading: risk budget, daily stop, structure and ATR placement, sizing from the stop, trailing rules and the planned square-off.",
    "author": {
     "@type": "Person",
-    "@name": "Kaizen"
+    "name": "Kaizen"
    },
    "datePublished": "2026-11-16",
    "publisher": {
     "@type": "Organization",
-    "@name": "Monks Of Market"
+    "name": "Monks Of Market"
    }
   },
   {

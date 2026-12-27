@@ -3,7 +3,7 @@
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Covered Call Strategy: How Selling a Call Against Shares You Own Really Works — and Where It Fails",
+      "headline": "Covered Call Strategy: How It Works and Where It Fails",
       "description": "Covered call strategy: one worked example (buy ₹2,000, sell ₹2,100 call for ₹40) with payoff, breakeven, max profit, max loss, and the honest income test.",
       "author": {
         "@type": "Person",

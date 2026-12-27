@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["how much to risk per trade prop firm challenge", "prop firm risk per trade", "risk per trade to pass prop firm challenge", "prop firm daily loss limit", "prop firm maximum drawdown", "trailing vs static drawdown", "prop firm consistency rule", "prop firm challenge profit target", "prop firm position sizing formula", "prop firm challenge risk management"]
 ---
 
-*By Kaizen · 27 October 2026 · Monks Of Market*
 
 A prop firm challenge isn't won by the trader who makes the most money the fastest. It's survived by the trader whose risk never touches a floor that ends the attempt. That one shift — stop chasing the profit target, start respecting the loss limits — decides how much you should risk per trade.
 

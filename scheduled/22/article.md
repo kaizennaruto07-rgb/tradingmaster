@@ -14,7 +14,7 @@ Two traders can both say they "made ₹10,000 last month" and be describing comp
 
 One standard professional method is to score every trade against the risk planned for it. That unit is called **R**. This article teaches the whole measurement system: how to define 1R, how to score every trade in R, how to turn a journal of R-scored trades into expectancy, a consistency measure called SQN, and a break-even win rate — and, just as importantly, the five ways R measurement can mislead you if you use it carelessly.
 
-This article assumes you already know what expectancy means in broad terms. It does not re-teach the concept from scratch; instead it gives you the ruler at the heart of the professional R-multiple framework. The companion article "What Is Trading Expectancy?" covers the concept itself, and the planned article "How to Calculate Real Expectancy" covers expectancy calculation in general — both are mentioned here in plain text only.
+This article assumes you already know what expectancy means in broad terms. It does not re-teach the concept from scratch; instead it gives you the ruler at the heart of the professional R-multiple framework. The companion article [What Is Trading Expectancy?](/articles/what-is-trading-expectancy/) covers the concept itself, and [How to Calculate Real Expectancy](/articles/how-to-calculate-real-expectancy/) covers expectancy calculation in general.
 
 One warning up front, because it runs through everything below: **R is a ruler, not a verdict.** A good R number on a small, cherry-picked sample proves nothing. The honesty of the measurement matters more than the size of the number.
 
@@ -163,7 +163,7 @@ The lesson is not that low win rates are better. It is that win rate without the
 
 ## Break-even win rate from R
 
-If every loss is −1R and every win is +R, how often must you win just to break even? Set expectancy to zero and solve:
+If every loss is −1R and every win is +R, how often must you win just to [break even](/articles/break-even-win-rate/)? Set expectancy to zero and solve:
 
 > **Break-even win rate = 1 ÷ (1 + R)**
 
@@ -222,7 +222,7 @@ Three diagnostics, each a one-line check on your journal:
 
 ### Where Kelly and position sizing fit — pointer only
 
-Kelly sizing and risk-per-trade position sizing both consume the same two inputs your R distribution supplies: win rate and average win and loss in R. That is why this measurement system matters beyond journaling — it feeds the sizing decisions. This article does not re-derive either method; the position-sizing and Kelly material on this site covers them, and the point here is only that a clean R distribution is what those methods need as input. Garbage in — planned R recorded instead of realised R, costs ignored — means garbage out, however good the sizing formula is.
+Kelly sizing and risk-per-trade position sizing both consume the same two inputs your R distribution supplies: win rate and average win and loss in R. That is why this measurement system matters beyond journaling — it feeds the sizing decisions. This article does not re-derive either method; the [position-sizing](/articles/position-sizing/) and Kelly material on this site covers them, and the point here is only that a clean R distribution is what those methods need as input. Garbage in — planned R recorded instead of realised R, costs ignored — means garbage out, however good the sizing formula is.
 
 ## Where R measurement breaks
 
@@ -245,7 +245,7 @@ A pre-cost expectancy is overstated. Every worked example in this article uses P
 
 ### Tiny samples lie: the sample-size caveat
 
-Van Tharp's own 2005 writing on expectancy gives a widely cited minimum: thirty trades is usually considered the minimum size to begin to reflect the population — enough to *begin* estimating a system's overall performance. Treat that as guidance, not a law. Ten trades, like the worked set in this article, are enough to learn the method, not enough to judge a system.
+Van Tharp's own 2005 writing on expectancy gives a widely cited minimum: [thirty trades](/articles/how-many-trades-to-validate-a-strategy/) is usually considered the minimum size to begin to reflect the population — enough to *begin* estimating a system's overall performance. Treat that as guidance, not a law. Ten trades, like the worked set in this article, are enough to learn the method, not enough to judge a system.
 
 And larger samples give a clearer picture — but the picture also depends on the market conditions during the sample. Thirty trades taken entirely in a strong trending market tell you little about how the same system behaves in a sideways market. Backtesting material on this site covers sample and market-type questions in more depth; the point here is that R numbers without a sample size attached are not evidence.
 
@@ -255,11 +255,11 @@ A trade targeting +3R that is closed early at +1.4R contributes **+1.4R**, not +
 
 ### R does not measure risk of ruin or drawdown on its own
 
-A positive expectancy in R does not tell you whether you will survive long enough to collect it. Risk of ruin and drawdown also depend on risk per trade as a fraction of your capital, the sequence of returns (losses clustered together hurt more than the same losses spread out), and correlation between positions — none of which a bare R distribution contains. R is the *input* to ruin and drawdown calculations, not a substitute for them. The risk-of-ruin material on this site covers those calculations separately; do not read a healthy expectancy as a guarantee of survival.
+A positive expectancy in R does not tell you whether you will survive long enough to collect it. Risk of ruin and drawdown also depend on risk per trade as a fraction of your capital, the sequence of returns (losses clustered together hurt more than the same losses spread out), and correlation between positions — none of which a bare R distribution contains. R is the *input* to ruin and drawdown calculations, not a substitute for them. The [risk-of-ruin](/articles/risk-of-ruin-trading/) material on this site covers those calculations separately; do not read a healthy expectancy as a guarantee of survival.
 
 ## Your 10-trade self-audit: run it on your journal tonight
 
-This is the article's payoff. Take your last 10 trades — or your next 10, if your journal is not yet in shape — and run these steps:
+This is the article's payoff. Take your last 10 trades — or your next 10, if [your journal](/articles/trading-journal-what-to-track-beyond-pnl/) is not yet in shape — and run these steps:
 
 1. **Fix 1R for each trade from its initial stop.** The absolute distance between entry and initial stop, times position size (for a short: initial stop minus entry, times position size). If a trade had no initial stop, it cannot be scored — note that honestly rather than inventing a stop after the fact.
 2. **Score each trade in R.** P&L net of costs, divided by that trade's initial risk. Record the realised multiple, never the planned target.

@@ -8,10 +8,6 @@ tag: "Trading psychology"
 keywords: ["how to stop revenge trading", "revenge trading", "stop revenge trading after loss", "revenge trading psychology", "revenge trading meaning", "tilt trading", "overtrading after loss", "trading psychology"]
 ---
 
-*By Kaizen · 15 October 2026 · Monks Of Market*
-
-> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. The loss protocol described here is a behavioral safeguard, not a profit strategy — it is designed to stop you from making a loss worse, not to win anything back.
-
 ## Tonight's Mirror: Giveback Was the Win Side — Revenge Trading Is the Loss Side
 
 How do you stop revenge trading after a loss? With a contract you write before the session, not with willpower during it: a mandatory cooldown after any loss, a session stop after two consecutive losses or at your daily loss budget, halved position size when you return, and a re-entry checklist where every plan criterion must be met.
@@ -235,6 +231,13 @@ This morning's giveback and tonight's revenge trading are the same failure weari
 Both get fixed the same way: by decisions made **before** the session, not during it. A finish line for the win side; a circuit breaker for the loss side. One principle — decide before, not during — and two circuits.
 
 The neighbor is [overtrading](/articles/overtrading/) — the mechanism revenge trading shares with boredom and overconfidence. Tonight, sign the contract.
+
+> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. The loss protocol described here is a behavioral safeguard, not a profit strategy — it is designed to stop you from making a loss worse, not to win anything back.
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently Asked Questions
 

@@ -8,7 +8,6 @@ tag: "Strategy validation · Trading systems"
 keywords: ["how to build a trading system", "building your first trading system", "how to create a trading strategy", "what is a trading system", "components of a trading system", "how to build a trading strategy from scratch"]
 ---
 
-*By Kaizen · Monks Of Market · Part 1 Capstone*
 
 Most traders never build a system. They build a collection — a few entry ideas, a borrowed indicator, a habit of risking whatever feels right that morning. When the collection fails, they conclude trading doesn't work, or that they need a better strategy. The conclusion is wrong. What they need isn't a better idea. They need a machine.
 
@@ -33,7 +32,7 @@ Experienced traders have a sharp line for this: a strategy without a clean exit 
 
 Beginners build their pyramids upright: entries at the top, widest part of their attention, everything else a footnote. Survivors flip it. The weight of your attention should sit on the things that decide whether you survive, and entries are the least important of those.
 
-The honest reframe, taught consistently by experienced traders: a beginner's success is built almost entirely on **portion control** (risk management) and **knowing when the dish is done** (exit rules). The entry trigger is seasoning — it matters, but no amount of it saves a dish with ruined portions.
+The honest reframe, taught consistently by experienced traders: [a beginner's success](/articles/what-is-trading-and-how-does-it-work/) is built almost entirely on **portion control** (risk management) and **knowing when the dish is done** (exit rules). The entry trigger is seasoning — it matters, but no amount of it saves a dish with ruined portions.
 
 <svg viewBox="0 0 680 400" role="img" aria-label="Inverted pyramid showing what matters most in a trading system: risk and exit rules at the top, entry triggers at the bottom." class="viz">
 <text x="340" y="30" text-anchor="middle" fill="#f2f7f4" font-size="16" font-weight="700">The upside-down pyramid of attention</text>
@@ -315,6 +314,12 @@ And the closing line of the whole operating manual: a system without a written k
 This was the last brick of the foundation. Part 1 gave you every component; this article assembled them into the measurement machine. What it does *not* decide is when to scale, or how the machine behaves under stress — because a system that passes the ladder in calm conditions still needs to survive losing streaks, regime changes, and its own parameter drift.
 
 That is the next cluster: stress-testing the machine you just built. The first upgrade the new system earns is learning [how to size positions after a losing streak](/articles/how-to-size-positions-after-a-losing-streak/) — followed by [the Kelly criterion](/articles/kelly-criterion-calculator-for-traders/), drawdown recovery math, and walk-forward testing. The machine is built. Now we find out how much punishment it can take.
+
+## Sources
+
+- [SEBI — *Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26)*, August 2026](https://www.sebi.gov.in/reports-and-statistics/research/aug-2026/study-profitability-of-individual-traders-in-the-equity-derivatives-segment-fy25-fy26-_103835.html) — SEBI's study of individual trader profitability and losses in equity derivatives, the source for the trader-loss figures cited in this article.
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently asked questions
 

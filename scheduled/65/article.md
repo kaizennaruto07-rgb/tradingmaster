@@ -1,5 +1,5 @@
 ---
-title: "Options vs Stocks for Beginners: Which Should You Start With?"
+title: "Options vs Stocks for Beginners: Which to Start With?"
 description: "Options vs stocks for beginners: which to start with, what each really costs in rupees, and the risks, with a worked example, SEBI loss data and decision path."
 meta_description: "Options vs stocks for beginners: which to start with, what each really costs in rupees, and the risks, with a worked example, SEBI loss data and decision path."
 date: 2026-11-26
@@ -12,7 +12,7 @@ keywords: ["options vs stocks for beginners", "options vs stocks", "stocks vs op
 
 If you are new to the Indian market and you keep hearing two words — stocks and options — you are probably asking which one to start with. The honest answer is not a coin toss between two equal choices. Stocks and options are not two flavours of the same thing. One is ownership of a business. The other is a time-limited contract about a price. That single difference decides the cost, the worst case, and how much you need to know before you start.
 
-This article gives you the short answer first, then proves it with one worked example in rupees, then gives you a short decision path to follow. It does not teach options in full — the hub guide, Option Trading for Beginners, and the individual guides it links to do that — and it does not crown either instrument as safe. Read it as a risk-first starting guide for Indian retail traders who have not yet traded derivatives live.
+This article gives you the short answer first, then proves it with one worked example in rupees, then gives you a short decision path to follow. It does not teach options in full — the hub guide, [Option Trading for Beginners](/articles/option-trading-beginners/), and the individual guides it links to do that — and it does not crown either instrument as safe. Read it as a risk-first starting guide for Indian retail traders who have not yet traded derivatives live.
 
 A short disclosure first, because it shapes everything that follows: derivatives can lose money quickly, and a bought option can lose its entire premium. Nothing here is a recommendation to trade, and nothing here promises a profit. The 1–2% sizing figure and the practice periods in this article are widely used conventions, not rules, regulations, or guarantees of safety. Paper-trading success does not guarantee live results.
 
@@ -202,11 +202,11 @@ Notice what is missing from that table: there is no goal for which the right fir
 
 Answer these honestly, in order. The first "no" tells you where to stop.
 
-1. **Can you afford to lose the entire amount you would put into one trade, without it affecting your life?** If no: neither yet. Save first, learn with paper trading.
+1. **Can you afford to lose the entire amount you would put into one trade, without it affecting your life?** If no: neither yet. Save first, learn with [paper trading](/articles/paper-trading-vs-real-trading/).
 2. **Have you bought and held shares, and watched them fall, without panic-selling?** If no: stocks first. The emotional lesson is cheaper in shares, because the instrument does not expire while you learn it.
-3. **Can you explain, in your own words, what a premium, a strike and an expiry are — and what time decay does on a flat day?** If no: keep learning. The guides on what an option is, call vs put options, what an option premium is, and how to read an option chain cover exactly this, in that order.
+3. **Can you explain, in your own words, what a premium, a strike and an expiry are — and what time decay does on a flat day?** If no: keep learning. The guides on what an option is, [call vs put options](/articles/option-trading-beginners/call-vs-put-options/), [what an option premium is](/articles/option-trading-beginners/what-is-option-premium/), and [how to read an option chain](/articles/option-trading-beginners/how-to-read-option-chain/) cover exactly this, in that order.
 4. **Have you paper-traded options for at least a month, including an expiry week, with a written log?** If no: paper trade first. A month of paper trading that includes a flat week and an expiry week teaches more than a year of reading.
-5. **Is the amount you would risk on one bought option within 1–2% of your trading capital?** That 1–2% figure is a widely used convention, not a rule — but if one option trade risks 20% of your capital, the sizing is wrong before the trade is placed. The position sizing guide for small accounts shows the arithmetic.
+5. **Is the amount you would risk on one bought option within 1–2% of your trading capital?** That 1–2% figure is a widely used convention, not a rule — but if one option trade risks 20% of your capital, the sizing is wrong before the trade is placed. The [position sizing guide for small accounts](/articles/position-sizing-for-small-accounts/) shows the arithmetic.
 
 **If you pass all five:** a single bought option, on a large well-known underlying, with an expiry one to three months out, sized so that losing the whole premium does not matter, is a reasonable first live step. Never a sold option, never a multi-leg strategy, never a weekly expiry first. The exact shape of that first trade is covered in the guide on how to place your first option trade.
 

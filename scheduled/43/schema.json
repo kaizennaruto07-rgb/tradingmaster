@@ -7,12 +7,12 @@
    "description": "Stop loss for options trading: underlying vs premium stops, theta and the time stop, buyer vs seller stops \u2014 one worked example, one 5-step procedure.",
    "author": {
     "@type": "Person",
-    "@name": "Kaizen"
+    "name": "Kaizen"
    },
    "datePublished": "2026-11-15",
    "publisher": {
     "@type": "Organization",
-    "@name": "Monks Of Market"
+    "name": "Monks Of Market"
    }
   },
   {

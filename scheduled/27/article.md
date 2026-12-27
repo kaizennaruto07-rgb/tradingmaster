@@ -163,7 +163,7 @@ Step 4 is decisive: compare against your own backtest. Compare your live streak 
 
 ### Steps 5–6: The 20-Trade Floor and the Three Branches
 
-Step 5 is the sample-size floor. Do not deliver a verdict on fewer than about 20 trades since the last review. Below that floor, the only verdict is "not enough data — keep size small, keep logging". A 3-loss streak inside 5 trades tells you almost nothing, and judging a strategy on it is how sound strategies get abandoned early. For the full treatment of sample size, see the article on [how many trades you need to validate a strategy](/articles/how-many-trades-to-validate/).
+Step 5 is the sample-size floor. Do not deliver a verdict on fewer than about 20 trades since the last review. Below that floor, the only verdict is "not enough data — keep size small, keep logging". A 3-loss streak inside 5 trades tells you almost nothing, and judging a strategy on it is how sound strategies get abandoned early. For the full treatment of sample size, see the article on [how many trades you need to validate a strategy](/articles/how-many-trades-to-validate-a-strategy/).
 
 Step 6 branches, with one clear rule per branch:
 
@@ -237,7 +237,7 @@ A losing streak does not subtract a fixed amount per loss; it compounds. The com
 
 On a Rs 1,00,000 account, compounded with charges excluded, 10 losses in a row at 1% risk per trade leave Rs 90,438, a 9.56% drawdown. The same 10 losses at 2% risk leave Rs 81,707, an 18.29% drawdown — roughly double the percentage for double the risk, and a much harder hole to trade out of. Five losses at 2% cost about 9.6% compounded from peak, which is close to a typical 10% total-drawdown limit used as an example by some prop firms. That figure is typical only, never a universal rule, and no specific firm's rule is stated here — but it shows why a streak that looks short can still be dangerous at larger size.
 
-Risking about 1–2% of the account per trade is the widely cited convention at which these figures are shown. It is a convention, not a verified rule and not a guarantee of survival. For the sizing maths themselves, see [how to size positions after a losing streak](/articles/how-to-size-positions-after-a-losing-streak/) and the [position size tool article](/articles/position-size/); they are not re-taught here. For the survival framing behind these numbers — how drawdown relates to the risk of ruin — see [risk of ruin in trading](/articles/risk-of-ruin-trading/). Drawdown appears in this article only as this survival check, not as a full comparison against other measures.
+Risking about 1–2% of the account per trade is the widely cited convention at which these figures are shown. It is a convention, not a verified rule and not a guarantee of survival. For the sizing maths themselves, see [how to size positions after a losing streak](/articles/how-to-size-positions-after-a-losing-streak/) and the [position size tool](/tools/position-size/); they are not re-taught here. For the survival framing behind these numbers — how drawdown relates to the risk of ruin — see [risk of ruin in trading](/articles/risk-of-ruin-trading/). Drawdown appears in this article only as this survival check, not as a full comparison against other measures.
 
 To survive a losing streak, then, the first lever is not a better prediction. It is a risk per trade small enough that a normal streak costs a survivable amount, combined with a verdict procedure that stops you before a red-flag streak costs much more.
 
@@ -285,11 +285,11 @@ No. This is the gambler's fallacy. Under the independence baseline, each trade's
 
 ### How much should I risk per trade so a losing streak does not ruin me?
 
-The widely cited convention is about 1–2% of the account per trade, shown here with the compounded survival math rather than as a guarantee. On a Rs 1,00,000 account, charges excluded, 10 losses in a row cost 9.56%, leaving Rs 90,438, at 1% risk per trade, and 18.29%, leaving Rs 81,707, at 2% risk per trade. No risk level guarantees survival, and the real cost is higher once charges are included. For the sizing maths, see [how to size positions after a losing streak](/articles/how-to-size-positions-after-a-losing-streak/) and the [position size tool article](/articles/position-size/); they are not re-taught here.
+The widely cited convention is about 1–2% of the account per trade, shown here with the compounded survival math rather than as a guarantee. On a Rs 1,00,000 account, charges excluded, 10 losses in a row cost 9.56%, leaving Rs 90,438, at 1% risk per trade, and 18.29%, leaving Rs 81,707, at 2% risk per trade. No risk level guarantees survival, and the real cost is higher once charges are included. For the sizing maths, see [how to size positions after a losing streak](/articles/how-to-size-positions-after-a-losing-streak/) and the [position size tool](/tools/position-size/); they are not re-taught here.
 
 ### How many trades do I need before judging a strategy?
 
-At least about 20 trades since the last review before any verdict at all — and below that floor, the only verdict is "not enough data — keep size small, keep logging". A 3-loss streak inside 5 trades tells you almost nothing. For the full treatment of how many trades validate a strategy, see [how many trades you need to validate a strategy](/articles/how-many-trades-to-validate/); this article gives the short answer only.
+At least about 20 trades since the last review before any verdict at all — and below that floor, the only verdict is "not enough data — keep size small, keep logging". A 3-loss streak inside 5 trades tells you almost nothing. For the full treatment of how many trades validate a strategy, see [how many trades you need to validate a strategy](/articles/how-many-trades-to-validate-a-strategy/); this article gives the short answer only.
 
 ## Risk and Limitations: What This Verdict Cannot Tell You
 

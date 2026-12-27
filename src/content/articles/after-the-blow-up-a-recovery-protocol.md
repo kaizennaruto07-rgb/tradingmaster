@@ -2,13 +2,12 @@
 title: "After the Blow-Up: A Recovery Protocol"
 description: "Recovery after blowing up a trading account: pause 7 days, autopsy the log, rebuild five rules, then prove 20 rule-compliant trades at 0.5% before sizing up."
 meta_description: "Recovery after blowing up a trading account: pause 7 days, autopsy the log, rebuild five rules, then prove 20 rule-compliant trades at 0.5% before sizing up."
-date: 2026-10-31
+date: 2026-12-04
 author: Kaizen
 tag: "Trading mathematics · Risk management"
 keywords: ["after blowing up trading account recovery", "blown trading account", "recover from blown account", "trading account recovery plan", "restart trading after losing everything", "how to come back after blowing up", "trading recovery protocol", "rebuild trading account", "stop revenge trading after loss"]
 ---
 
-*By Kaizen · 31 October 2026 · Monks Of Market*
 
 This feels awful, and the urge that follows it is the dangerous part: reload, trade bigger, and win it back today. This article is about recovery after blowing up a trading account, set out in an order that makes that urge harder to act on.
 
@@ -83,7 +82,7 @@ Counting days while sim-trading new ideas to scratch the itch, then calling the 
 
 ### Phase 2 — The Autopsy: From the Log, Not From Memory
 
-What to do: classify ALL losing trades in the log — that is the definition used throughout this article, with no subset or exception — using the log, not your memory of the session. For each trade, record the trade itself, the percentage of the account risked, whether a stop existed and whether it was moved, whether size grew after a loss, and how many trades were taken in that session. Then classify it using one of five labels borrowed from The 5 Ways Traders Blow Up, Ranked by Math, mentioned here in plain text only: no stop, oversizing, averaging down/martingale, revenge re-entry, or overtrading. This article does not re-rank those five ways — it borrows only their labels as a classification tool. If a trade fits none of the five labels, record it as "unclassified — describe what happened in one line and treat it as a journaling gap, not as a sixth cause". A rule-breaking winning trade is not a losing-trade classification: rule-breaking winning trades count as rule breaks for gate purposes even though they made money.
+What to do: classify ALL losing trades in the log — that is the definition used throughout this article, with no subset or exception — using the log, not your memory of the session. For each trade, record the trade itself, the percentage of the account risked, whether a stop existed and whether it was moved, whether size grew after a loss, and how many trades were taken in that session. Then classify it using one of five labels borrowed from [The 5 Ways Traders Blow Up, Ranked by Math](/articles/the-5-ways-traders-blow-up-ranked-by-math/): no stop, oversizing, averaging down/martingale, revenge re-entry, or overtrading. This article does not re-rank those five ways — it borrows only their labels as a classification tool. If a trade fits none of the five labels, record it as "unclassified — describe what happened in one line and treat it as a journaling gap, not as a sixth cause". A rule-breaking winning trade is not a losing-trade classification: rule-breaking winning trades count as rule breaks for gate purposes even though they made money.
 
 Your output is one named primary cause and one named secondary cause, each tied to specific trade IDs or dates in the log. The fuller diagnosis of why blow-ups repeat is covered in Why Do I Keep Blowing Up My Trading Account?, mentioned here in plain text only. No cause may be asserted without a log entry behind it. "Bad discipline" is not a cause; it is a label for not having looked. A cause sounds like this: "Revenge re-entry — after the morning loss, I re-entered larger in the same session," with the trades that prove it listed beside it.
 

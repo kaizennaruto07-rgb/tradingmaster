@@ -8,10 +8,6 @@ tag: "Trading psychology"
 keywords: ["how to stop overtrading", "what is overtrading in trading", "how many trades per day is too many", "overtrading psychology", "overtrading vs revenge trading", "stop overtrading", "overtrading after winning streak"]
 ---
 
-*By Kaizen · 16 October 2026 · Monks Of Market*
-
-> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. The protocol described here is a behavioral safeguard, not a profit strategy — it is designed to cap the damage from unauthorized trades, not to make you profitable.
-
 ## The short answer: you know it in the numbers, and you stop it with a system
 
 Overtrading is taking trades your plan doesn't authorize. Not "too many trades" as some magic number — the diagnostic is simple: if your trading plan didn't authorize the trade, it was an overtrading trade.
@@ -301,6 +297,13 @@ Two boundaries, stated plainly — because a protocol sold as a cure becomes the
 ## Where the week takes you next
 
 Overtrading is what C-game looks like on the trade log — the [A-game/C-game framework](/articles/c-game-to-a-game-signature-framework/) is the identity upgrade that runs the protocol above without negotiating with it. [Tilt in Trading](/articles/tilt-in-trading/) covers the broader emotional-decision spiral this behavior sits inside, and [the FOMO article](/articles/fomo-trading/) covers the mirror image — the pain of the missed move ("didn't take it") versus this article's "took too many."
+
+> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. The protocol described here is a behavioral safeguard, not a profit strategy — it is designed to cap the damage from unauthorized trades, not to make you profitable.
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently Asked Questions
 

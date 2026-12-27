@@ -7,12 +7,12 @@
    "description": "Stop loss placement, sizing from the stop, and trailing rules in one complete system \u2014 with a worked example, so every trade enters with its exit decided.",
    "author": {
     "@type": "Person",
-    "@name": "Kaizen"
+    "name": "Kaizen"
    },
    "datePublished": "2026-11-15",
    "publisher": {
     "@type": "Organization",
-    "@name": "Monks Of Market"
+    "name": "Monks Of Market"
    }
   },
   {

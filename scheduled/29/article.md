@@ -1,5 +1,5 @@
 ---
-title: "The Longest Losing Streak in Trading You'll Ever Face (And How to Prepare)"
+title: "The Longest Losing Streak You'll Ever Face in Trading"
 description: "The longest losing streak trading careers face grows with trade count. Use the exact-DP table to find your tail streak and prepare well before it arrives."
 meta_description: "The longest losing streak trading careers face grows with trade count. Use the exact-DP table to find your tail streak and prepare well before it arrives."
 date: 2026-11-08
@@ -28,7 +28,7 @@ For readers thinking about losing streak survival over a full career, the lesson
 
 ## Your Worst Losing Streak Grows With Your Career
 
-A strategy that has survived 100 trades has not yet met its career worst case. That is not a criticism of the strategy. It is a statement about sample size. One hundred trades contain far fewer windows in which a long run can form than 1,000 or 5,000 trades do, so the longest run in the first 100 trades is, on average, shorter than the longest run across a career.
+A strategy that has survived 100 trades has not yet met its career worst case. That is not a criticism of the strategy. It is a statement about [sample size](/articles/how-many-trades-to-validate-a-strategy/). One hundred trades contain far fewer windows in which a long run can form than 1,000 or 5,000 trades do, so the longest run in the first 100 trades is, on average, shorter than the longest run across a career.
 
 At the same time, the growth is slow. Longest streaks grow only logarithmically with trade count: a large increase in trades adds only a few losses to the expected longest. That slow growth is comforting in one way and dangerous in another. It is comforting because doubling your trades does not double your worst streak. It is dangerous because it tempts traders to conclude that a streak they have never seen must be impossible — when in fact it is merely waiting for a larger sample.
 
@@ -101,7 +101,7 @@ Use the table's results. Do not borrow someone else's worst case, and do not bor
 
 Take your win rate from your own backtest or live trade log — not from a borrowed figure, and not from the worked example later in this article. If your log is short, be honest about that: a win rate estimated from a handful of trades is itself uncertain, and that uncertainty is a reason to plan conservatively, not a reason to skip the exercise.
 
-Win rate is an input here, nothing more. This article does not re-teach expectancy, R-multiples, or Kelly basics; those belong elsewhere. What matters here is a single honest number: of the trades your strategy actually took, what fraction won?
+Win rate is an input here, nothing more. This article does not re-teach [expectancy](/articles/what-is-trading-expectancy/), [R-multiples](/articles/r-multiples-how-professionals-measure-expectancy/), or Kelly basics; those belong elsewhere. What matters here is a single honest number: of the trades your strategy actually took, what fraction won?
 
 ### Step 2: Your Expected Career Trade Count
 
@@ -171,7 +171,7 @@ A capital buffer, in this sense, is not a separate pile of cash. It is the sizin
 
 Pre-commit to a pause-and-review trigger, adopted identically from the staged sibling article how-many-losing-trades-in-a-row-is-normal — mentioned here in plain text only, since that article is staged and not live, and never linked. This article does not invent a competing trigger, and the verdict procedure itself is not re-taught here. Until that full procedure is available, use the staged row-25 session stop — stop after 2 consecutive losses or daily loss limit, whichever first — as the concrete interim trigger you can use today.
 
-Where a session stop is mentioned, this article likewise adopts the staged row-25 rule identically — pointed to in plain text only through the staged tilt-control and revenge circuit-breaker articles, never restated as a competing ladder and never linked.
+Where a session stop is mentioned, this article likewise adopts the staged row-25 rule identically — pointed to through the [tilt-control](/articles/tilt-control-a-pre-trade-checklist/) and [revenge circuit-breaker](/articles/the-revenge-trading-circuit-breaker/) articles, never restated as a competing ladder.
 
 The purpose of adopting a trigger in advance is simple: it removes the decision from the worst possible moment. When the trigger fires, you pause and review because you decided to, not because you feel like it. The trigger is not a judgement that the strategy is broken; it is a circuit-breaker that creates the space for a calm judgement later.
 
@@ -185,7 +185,7 @@ Decide in advance, in writing, what a worst streak inside the tail range means a
 
 That last line matters. The most dangerous response to a worst streak is to increase risk to recover faster, because it converts a survivable drawdown into a potentially unsurvivable one. The pre-commitment exists precisely to block that impulse: the decision was made before the impulse arrived.
 
-This is the interpretation pre-commitment only. The evidence procedure for judging a strategy is not taught here; it belongs to the staged sibling article how-many-losing-trades-in-a-row-is-normal, pointed to in plain text only.
+This is the interpretation pre-commitment only. The evidence procedure for judging a strategy is not taught here; it belongs to the sibling article [how-many-losing-trades-in-a-row-is-normal](/articles/how-many-losing-trades-in-a-row-is-normal/).
 
 ## What a Worst Streak Does NOT Prove
 
@@ -193,7 +193,7 @@ A record losing streak inside the tail range is not evidence that your strategy 
 
 What a worst streak does prove is narrower: that you are trading in a sample large enough for long runs to appear, and that your preparation is now being tested rather than merely planned. Whether a strategy has actually broken is a separate evidence question, and the verdict procedure for it belongs to the staged article how-many-losing-trades-in-a-row-is-normal, pointed to in plain text only and not re-taught here.
 
-Hold that distinction during the streak itself. The streak is data about variance and sample size. The verdict about the strategy comes later, from evidence, not from the feeling the streak produces. For readers wanting the account-level story of what such streaks do to capital over time, the article how-losing-streaks-affect-trading-accounts is mentioned here in plain text only; it is not linked, because its live status was not verified on the day of writing.
+Hold that distinction during the streak itself. The streak is data about variance and sample size. The verdict about the strategy comes later, from evidence, not from the feeling the streak produces. For readers wanting the account-level story of what such streaks do to capital over time, see the article [how-losing-streaks-affect-trading-accounts](/articles/how-losing-streaks-affect-trading-accounts/).
 
 ## Risks, Assumptions and Limitations
 

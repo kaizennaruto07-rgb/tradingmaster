@@ -7,12 +7,12 @@
    "description": "Market Wizards summary: what Schwager's interviewed traders share across markets and styles, and one next-trading-day habit for Indian retail traders.",
    "author": {
     "@type": "Person",
-    "@name": "Kaizen"
+    "name": "Kaizen"
    },
    "datePublished": "2026-11-20",
    "publisher": {
     "@type": "Organization",
-    "@name": "Monks Of Market"
+    "name": "Monks Of Market"
    }
   },
   {

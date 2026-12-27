@@ -7,12 +7,12 @@
       "description": "Which trading rules of thumb survive an evidence test? Nine rules ranked — 1%, 2%, 3-5-7, 90-90-90, the 7% rule and more — with streak math and a clear verdict.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen"
       },
       "datePublished": "2026-11-03",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

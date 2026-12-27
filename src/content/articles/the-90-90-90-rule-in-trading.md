@@ -2,13 +2,12 @@
 title: "The 90-90-90 Rule in Trading: Is It True, What the Real Data Says, and How to Stay Out of It"
 description: "The 90-90-90 rule is a rhyme, not a measurement — but SEBI, EU and Brazil data show most traders lose. Here is why, and how to survive your first 90 days."
 meta_description: "The 90-90-90 rule is a rhyme, not a measurement — but SEBI, EU and Brazil data show most traders lose. Here is why, and how to survive your first 90 days."
-date: 2026-11-02
+date: 2026-12-17
 author: Kaizen
 tag: "Trading psychology · Trading mathematics"
 keywords: ["90-90-90 rule in trading", "90 percent rule trading", "why do traders lose money", "SEBI traders lose money", "how many traders lose money", "first 90 days trading", "trading survival checklist", "losing streak math", "risk per trade"]
 ---
 
-*By Kaizen · 2 November 2026 · Monks Of Market*
 
 You have probably heard the sentence behind the 90-90-90 rule in trading before you ever placed a trade: 90% of traders lose 90% of their money within the first 90 days.
 
@@ -243,6 +242,10 @@ It is true as a warning because the measured numbers are nearly as harsh: 93% of
 Your job is not to beat the 90%. It is to refuse the behaviours that create it: trading without a plan, sizing trades so large that a normal losing streak ends the account, exiting on emotion, expecting fast consistency, and overtrading into cost bleed.
 
 If there is one decision that matters most, it is the size of your next trade. That decision is made before the trade, in calm, and it is the one decision the rhyme cannot make for you. Leveraged and derivatives trading can lose capital quickly, including through leverage, expiry and time decay, and accumulated costs — and no checklist, rule, or strategy in this article guarantees profit.
+
+## Sources
+
+- [SEBI — *Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26)*, August 2026](https://www.sebi.gov.in/reports-and-statistics/research/aug-2026/study-profitability-of-individual-traders-in-the-equity-derivatives-segment-fy25-fy26-_103835.html) — SEBI's study of individual trader profitability and losses in equity derivatives, the source for the trader-loss figures cited in this article.
 
 ## Frequently Asked Questions
 

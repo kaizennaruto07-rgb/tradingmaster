@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["drawdown in trading", "how to recover from drawdown in trading", "drawdown recovery formula", "trading drawdown meaning", "how much gain to recover from loss", "what is a good drawdown in trading", "drawdown recovery time", "recover trading losses math"]
 ---
 
-*By Kaizen · 21 October 2026 · Monks Of Market*
 
 A trading drawdown is the peak-to-trough decline in your account equity from its most recent peak, expressed as a percentage. And here is the sentence that ends most traders' recovery before it begins: **a drawdown doesn't ask you to win — it asks you to win MORE than you lost, on less money.**
 
@@ -337,6 +336,11 @@ A dedicated drawdown recovery calculator **tool** (enter your peak, your trough,
 **So: how do you make sure the next drawdown is smaller?** That's the question for [*The 3-Day Rule*](/articles/the-3-day-rule/) — and the sizing answer lives in [position sizing](/articles/position-sizing/), because the depth of every drawdown is decided before it begins, in the size of the trades that dug it.
 
 ---
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently Asked Questions
 

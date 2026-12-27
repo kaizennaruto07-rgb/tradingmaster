@@ -8,9 +8,6 @@ tag: "Strategy validation · Backtesting"
 keywords: ["why backtested strategies fail in live trading", "backtest vs live trading", "backtest vs live performance gap", "why does my backtest not work live", "why did my backtest fail in live trading", "backtest slippage costs impact", "how much slippage to add to a backtest", "why do backtests lie"]
 ---
 
-*Educational content only — not financial advice. Trading involves risk of loss.*
-
-
 You ran the backtest. It showed a smooth equity curve, a healthy profit factor, drawdowns you could live with. Then you went live — and the same strategy started bleeding. So you asked the obvious question: *why did my backtest show great results but I'm losing money live?*
 
 Here is the short answer: **your backtest was probably honest, and it still told you a fiction.** A backtest is a laboratory. Live trading is the field. The backtest filled your orders at the exact signal price, instantly, at zero slippage, with costs roughly estimated, on clean adjusted data, in one market regime, while following the rules with robotic perfection. Live trading gives you none of that.
@@ -358,3 +355,10 @@ Tomorrow, #23 calculates exactly that: [real expectancy](/articles/how-to-calcul
 ---
 
 *Kaizen writes about the mathematics of survival for Indian retail traders. This article is educational content, not financial advice — every strategy discussed here can lose money, and no test can guarantee live results.*
+
+*Educational content only — not financial advice. Trading involves risk of loss.*
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).

@@ -3,7 +3,7 @@
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Long Straddle Strategy: What It Costs, Where It Breaks Even, and When It Fails",
+      "headline": "Long Straddle Strategy: Cost, Breakevens and When It Fails",
       "description": "A long straddle buys an ATM call and put at the same strike. Learn its cost, breakevens, payoff, and the four ways it fails — with one fully worked ₹ example.",
       "author": {
         "@type": "Person",

@@ -7,12 +7,12 @@
    "description": "Trading in the Zone summary: the five fundamental truths, the four fears, accepting risk before entry, and the 20-trade exercise \u2014 plus what the book cannot do.",
    "author": {
     "@type": "Person",
-    "@name": "Kaizen"
+    "name": "Kaizen"
    },
    "datePublished": "2026-11-17",
    "publisher": {
     "@type": "Organization",
-    "@name": "Monks Of Market"
+    "name": "Monks Of Market"
    }
   },
   {

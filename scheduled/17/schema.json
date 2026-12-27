@@ -7,12 +7,12 @@
       "description": "The 90-90-90 rule is a rhyme, not a measurement — but SEBI, EU and Brazil data show most traders lose. Here is why, and how to survive your first 90 days.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen"
       },
       "datePublished": "2026-11-02",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

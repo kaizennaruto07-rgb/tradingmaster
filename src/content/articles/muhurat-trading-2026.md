@@ -8,7 +8,6 @@ tag: "Muhurat trading · Indian markets"
 keywords: ["muhurat trading 2026", "muhurat trading date 2026", "muhurat trading time", "muhurat session timings nse bse", "closing auction session muhurat trading", "muhurat trading settlement", "is muhurat trading compulsory"]
 ---
 
-*By Kaizen · 23 October 2026 · Monks Of Market · Muhurat Trading Series (Part 1 of 4)*
 
 ## Muhurat Trading 2026 at a glance: date, time, and official schedule
 
@@ -230,6 +229,10 @@ If you do take part, treat it as a ceremonial first trade for the new Samvat yea
 - **No room to recover from mistakes.** A fat-fingered order at 3:25 PM leaves you five minutes. On a normal day you'd have hours.
 - **Normal rules apply.** Circuit filters, exchange surveillance, and your broker's risk management are all live. The market won't suspend its safeguards for the occasion.
 - **Intraday must square off.** Carry-over doesn't work when the session ends at 3:30 PM — plan your exit before you enter, and know your own ruin threshold before a 70-minute window ever tests it. Our piece on [risk of ruin in trading](/articles/risk-of-ruin-trading/) is worth reading before any compressed session.
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
 
 ## Muhurat Trading 2026 FAQs
 

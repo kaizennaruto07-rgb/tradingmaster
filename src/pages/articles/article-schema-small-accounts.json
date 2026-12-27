@@ -7,13 +7,14 @@
       "description": "On a ₹50,000 account, 1% risk is ₹500 — a ₹20 stop gives 25 shares. The ₹ formula, round-down rule and skip-trade rule for ₹25,000–₹1,00,000 accounts.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen",
+        "name": "Kaizen",
         "url": "https://monksofmarket.com/about/"
       },
       "datePublished": "2026-10-26",
+      "dateModified": "2026-12-27",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {

@@ -8,10 +8,6 @@ tag: "Trading psychology"
 keywords: ["why traders give back profits", "trading giveback", "house money effect trading", "recency effect trading psychology", "overtrading psychology", "profit giveback trading", "stop overtrading", "trading psychology winning streak"]
 ---
 
-*By Kaizen · 15 October 2026 · Monks Of Market*
-
-> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. Nothing here guarantees results — it teaches you to measure giveback honestly and to build a pre-session finish-line system so winning mornings don't become losing days.
-
 Most of your worst trading days began as good ones. That's not a coincidence, and it's not bad luck. It's the most under-discussed pattern in retail trading: **the biggest losing days usually begin as winning days — because success itself impairs judgment.**
 
 Think about your last giveback day. The morning went well. Two winners, maybe three. Then something shifted. The trades got bigger, looser, faster — and by 3:30 PM you were staring at a day's P&L that had handed back almost everything the morning had earned. Losses get blamed on the market. Wins get blamed on nothing. That's why this article exists.
@@ -250,6 +246,14 @@ A finish line is a risk rule, not a profit rule. It caps your upside days too �
 The ledger measures behaviour, not edge. A broken strategy still bleeds with perfect discipline — giveback days are also, in expectancy terms, the *costs* of the win, and a full net-expectancy calculation ([our how-to-calculate-real-expectancy piece](/articles/how-to-calculate-real-expectancy/)) is what tells you whether the system itself deserves your money. No journal metric fixes a strategy that was never validated.
 
 And the background honesty: SEBI's FY26 study (published August 2026) found 87.7% of individual equity-derivatives traders incurred net losses. Giveback isn't a personal failing — it's the default. Systems are how you opt out.
+
+> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. Nothing here guarantees results — it teaches you to measure giveback honestly and to build a pre-session finish-line system so winning mornings don't become losing days.
+
+## Sources
+
+- [SEBI — *Profitability of Individual Traders in the Equity Derivatives Segment (FY25–FY26)*, August 2026](https://www.sebi.gov.in/reports-and-statistics/research/aug-2026/study-profitability-of-individual-traders-in-the-equity-derivatives-segment-fy25-fy26-_103835.html) — SEBI's study of individual trader profitability and losses in equity derivatives, the source for the trader-loss figures cited in this article.
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently asked questions
 

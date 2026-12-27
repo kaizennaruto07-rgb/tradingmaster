@@ -8,8 +8,6 @@ tag: "Trading mathematics · Edge"
 keywords: ["what is trading expectancy", "trading expectancy calculator", "how to calculate expectancy in trading", "expectancy formula trading", "trading expectancy vs win rate", "break-even win rate"]
 ---
 
-*Educational content only — not financial advice. Trading involves risk of loss.*
-
 ## What Is Trading Expectancy? The Number That Tells You What Each Trade Is Worth
 
 Trading expectancy answers one question: **on average, how much does each of your trades make or lose you?**
@@ -290,6 +288,12 @@ Then **validate before you size up**: forward-test on paper or in small size, ru
 Finally, **[size your positions](/articles/position-sizing/) around it**. A modest expectancy with conservative sizing compounds. A strong expectancy with reckless sizing ruins. Expectancy decays silently — the most common way edges die. Recompute every 50-100 trades, or after any regime shift, and compare against your original number. If it's drifting down, the market changed or you did. And remember the drawdown recovery math, because you will need it: a −50% drawdown requires a **+100%** gain just to get back to even (see the [drawdown recovery math](/articles/risk-of-ruin-trading/)). That asymmetry is the strongest argument there is for protecting your downside while your edge does its work.
 
 ---
+
+*Educational content only — not financial advice. Trading involves risk of loss.*
+
+## Sources
+
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ### Frequently asked questions
 

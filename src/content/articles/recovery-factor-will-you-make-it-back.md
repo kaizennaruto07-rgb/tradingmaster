@@ -8,7 +8,6 @@ tag: "Trading mathematics · Risk management"
 keywords: ["recovery factor", "will you make it back", "drawdown recovery", "how long to recover from a drawdown", "drawdown recovery time", "how much gain to recover from a loss", "recovery from trading losses", "drawdown duration", "maximum drawdown recovery", "should I keep trading after a drawdown"]
 ---
 
-*By Kaizen · 29 October 2026 · Monks Of Market*
 
 Will you make it back? That question returns after every drawdown, and it is a fair question, but on its own it has no answer. Recovery is not a matter of hope or patience. It depends on four things you can actually check: how much gain your smaller, post-drawdown balance needs, how long that gain takes at a pace you can honestly assume, whether your strategy still has an edge after costs, and what size you trade from here.
 
@@ -216,4 +215,4 @@ Work through these five steps with your own numbers, in order:
 
 If all five steps check out, keep trading and follow the plan. If any one of them fails, the verdict is resize, pause-and-prove, or stop-and-reset — and making that call honestly is what gives the account its best chance of ever making it back.
 
-If you want to run your own numbers after reaching a verdict, the [Drawdown Recovery Calculator](/tools/drawdown-recovery-calculator/) is there for that — use it after the decision, not instead of it.
+If you want to run your own numbers after reaching a verdict, the [Drawdown Recovery Calculator](/articles/drawdown-recovery-calculator/) is there for that — use it after the decision, not instead of it.

@@ -7,12 +7,12 @@
    "description": "A plain-language summary of Natenberg's Option Volatility and Pricing: implied vs historical volatility, skew, the Greeks on one position, and how to use it.",
    "author": {
     "@type": "Person",
-    "@name": "Kaizen"
+    "name": "Kaizen"
    },
    "datePublished": "2026-11-21",
    "publisher": {
     "@type": "Organization",
-    "@name": "Monks Of Market"
+    "name": "Monks Of Market"
    }
   },
   {

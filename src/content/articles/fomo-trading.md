@@ -8,7 +8,6 @@ tag: "Trading psychology"
 keywords: ["how to stop fomo trading", "fomo trading", "fomo in trading", "fear of missing out trading", "fomo trading psychology", "how to avoid fomo in trading", "fomo trading meaning", "stop chasing trades"]
 ---
 
-*By Kaizen · 17 October 2026 · Monks Of Market*
 
 **FOMO doesn't make you trade. It makes you chase — and a chased trade is a trade your plan never approved.**
 
@@ -290,6 +289,11 @@ Trading F&O carries real, specific risks you must price before anything else: **
 One final line: FOMO repeated is a path to ruin. Every chased entry is a small withdrawal from the account's survival odds — the full mathematics of that path is [Risk of Ruin in Trading](/articles/risk-of-ruin-trading/). The prevention system above is, among other things, a ruin-prevention system.
 
 And when the plan fails *after* entry — the win you give back, the loss you chase — the rest of the map is here: [Why Traders Give Back Profits](/articles/why-traders-give-back-profits/) for the win-side contrast, [Revenge Trading](/articles/revenge-trading/) for the loss-side sequence. FOMO struck before the trade. Know the whole family, and no member surprises you twice.
+
+## Sources
+
+- [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## FAQs
 

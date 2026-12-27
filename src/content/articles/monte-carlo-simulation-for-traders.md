@@ -8,10 +8,6 @@ tag: "Trading mathematics · Strategy validation"
 keywords: ["monte carlo simulation trading", "monte carlo simulation for traders", "monte carlo vs backtesting", "how many monte carlo simulations", "monte carlo position sizing", "ruin probability trading", "backtest vs monte carlo"]
 ---
 
-*By Kaizen · 14 October 2026 · Monks Of Market*
-
-> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. Nothing here guarantees a strategy will work live — it teaches you how to read a Monte Carlo fan honestly so you size from survivability, not from a single lucky backtest.
-
 ## Your Backtest Is One Roll of the Dice. Monte Carlo Rolls It 1,000 Times.
 
 What does Monte Carlo simulation in trading actually tell you? What your strategy's future could *plausibly* look like — not one path, but 1,000 of them. A backtest shows you a single sequence: the exact order your winners and losers happened to fall in, with all the drawdowns and streaks that one particular order produced. Monte Carlo takes that same trade-by-trade list and re-deals it — shuffles the order, skips a few trades, nudges the execution — thousands of times, and builds a distribution of equity curves from every reshuffled version.
@@ -217,6 +213,12 @@ Monte Carlo is step two of four, in this order:
 Your lab for steps two and three is already on this site: the [Monte Carlo Trading Simulator](/tools/what-if-simulator/) runs your own trade list through exactly this fan — P10/P50/P90 bands, ruin probability, drawdown distribution. Run your own trade list through the same fan. One correction, stated plainly: the simulator prices *sequence risk on an existing sample* — it does not validate whether the edge is real. That's step one's job.
 
 What's next: once you've survived the fan and chosen your size, the next leak isn't ruin — it's giving back open profits. Tomorrow's follow-up is about that.
+
+> **Educational disclaimer:** This article is for education only and is not financial advice. Trading involves substantial risk of loss. Nothing here guarantees a strategy will work live — it teaches you how to read a Monte Carlo fan honestly so you size from survivability, not from a single lucky backtest.
+
+## Sources
+
+- [Union Budget 2026–27 speech, para 140 (1 February 2026)](https://www.indiabudget.gov.in/doc/budget_speech.pdf) — STT rates on futures (0.05%) and on options premium and exercise (0.15%).
 
 ## Frequently Asked Questions
 

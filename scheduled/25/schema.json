@@ -7,12 +7,12 @@
       "description": "How to stop revenge trading, step by step: fill in the circuit-breaker contract, repair a breach, and compare what honouring it costs versus chasing a loss.",
       "author": {
         "@type": "Person",
-        "@name": "Kaizen"
+        "name": "Kaizen"
       },
       "datePublished": "2026-11-06",
       "publisher": {
         "@type": "Organization",
-        "@name": "Monks Of Market"
+        "name": "Monks Of Market"
       }
     },
     {
