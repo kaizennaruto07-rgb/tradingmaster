@@ -1,5 +1,5 @@
 ---
-title: "The 90-90-90 Rule in Trading: Is It True, What the Real Data Says, and How to Stay Out of It"
+title: "The 90-90-90 Rule in Trading: Is It True?"
 description: "The 90-90-90 rule is a rhyme, not a measurement — but SEBI, EU and Brazil data show most traders lose. Here is why, and how to survive your first 90 days."
 meta_description: "The 90-90-90 rule is a rhyme, not a measurement — but SEBI, EU and Brazil data show most traders lose. Here is why, and how to survive your first 90 days."
 date: 2026-11-02

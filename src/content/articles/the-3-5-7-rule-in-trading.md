@@ -293,13 +293,25 @@ Use this before every trade, not after. It is completed per trade, at the moment
 
 One line, for completeness, on neighbouring disciplines: the 5% cap and a monthly stop are cousins of circuit-breakers against revenge trading and tilt, not replacements for them — but this checklist is about the trade in front of you, and ends there.
 
+## Walk Through a Bad Day: How the Caps Work Together
+
+Numbers on a page are easy to agree with. A red day is where they get tested, so walk through one in advance. This walkthrough adds one guardrail the percentages alone do not include: a session stop after three consecutive losses.
+
+Consider a trader with ₹1,00,000 who follows 3-5-7 plus the session stop. Trade one is a planned setup that stops out: the loss is 3% of ₹1,00,000, or ₹3,000, leaving ₹97,000. Trade two is another planned setup, sized at 3% of the new balance — 3% of ₹97,000 is ₹2,910 — and it also stops out, leaving ₹94,090. Trade three follows the same rule: 3% of ₹94,090 is ₹2,822.70. It stops out too, leaving ₹91,267.30.
+
+Three consecutive losses, and the session stop now triggers. The day ends down ₹8,732.70 — about 8.7% of the starting account. That hurts, and it is supposed to hurt enough to teach, not enough to kill.
+
+Now compare the same day without the caps. The trader, frustrated after trade two, doubles size on trade three to win it back. The stop-out now costs about ₹5,645 instead of ₹2,822.70. Then comes the revenge trade — a setup that was never in the plan — and it costs another ₹5,000. The uncapped day ends down roughly ₹16,500, nearly double the capped day, and the trader is now trading on tilt with a damaged account. The difference was never the strategy: both days had the same first two losses.
+
+This is why the session stop matters as much as the percentages. The 3% cap limits each loss, the 5% cap limits concurrent risk, and the 3-loss stop limits the day. Together they convert a bad day from an account event into a journal entry. The gap between the two days — about ₹7,823 — is the price of one undisciplined afternoon, and over a year of trading that gap compounds into the difference between an account that survives and one that does not. For the mathematics of how losing streaks compound into ruin risk, see [risk of ruin](/articles/risk-of-ruin-trading/), and for the emotional circuit behind the revenge trade, see [revenge trading](/articles/revenge-trading/).
+
+Review the day the next morning, not the same evening. Ask three questions: did each trade follow the plan, did the stops come from the setups or from fear, and did any trade breach the 5% cap? If the answers are honest, a capped losing day becomes the cheapest education trading offers.
+
 ## The Verdict: A Survival Budget, Not a Strategy
 
 The 3-5-7 rule, in the working definition this article adopts, is worth using for what it is and dangerous to mistake for what it is not. It is not a strategy, not an entry signal, and not a guarantee. It is a survival budget decided in advance: 3% on one trade, 5% across everything open, winners sized at about 2.3 times risk — with the 5% cap doing the quiet work that the flashier numbers get credit for.
 
 Its value is the cap decided before the trade, when judgement is calm, rather than during the trade, when it is not. Obeyed consistently, it keeps a bad run to roughly a quarter of the account instead of two-thirds of it. Ignored — or obeyed only on the 3 while the 5 is skipped — it is a slogan with numbers attached.
-
-For a gentler introduction to the same digits, there is a related [beginner explainer on this site](/articles/what-is-the-3-5-7-rule-in-trading/) covering what the rule is at an introductory level. This article is the analytical companion: the ambiguity, the math, and the failure modes behind it.
 
 **Educational disclaimer:** This article is educational content only, not investment advice. No risk rule guarantees profits or prevents losses. The 3-5-7 rule is an informal, unregulated guideline, not a regulated standard. Trade only with capital you can afford to lose, and consider professional advice for decisions affecting your finances.
 
@@ -357,3 +369,11 @@ Relative to the 1% guideline, yes, it is aggressive — 10 straight losses cost 
 ### Does the 3-5-7 rule work for intraday, futures, and options?
 
 It can be applied to each, but with different failure modes — not equally, and with no performance claim for any instrument. Intraday trading needs a real, live stop, because leverage without one voids the cap entirely. Futures carry gap and leverage risk that can push realised losses past planned risk. Options carry premium decay, which erodes a position even when the price view is right, plus the cost stack: STT of 0.15% on the sell side and the NSE equity-options charge of 0.03553% per side, all-in — with STT of 0.15% on intrinsic value for exercised in-the-money options.
+
+### Should I stop trading after three losses?
+
+Yes — as a session guardrail, stop trading after three consecutive losses. Three straight losses mean either the market is against your system today or you are trading emotionally, and both are reasons to walk away rather than force a fourth trade. Note the distinction: three planned stop-outs within a valid strategy are normal statistics, while three emotional mistakes are a warning sign — but the action is the same either way, because the risk being managed is tilt, not bad luck. Review the trades the next day with a clear head.
+
+### How many trades should I take per day?
+
+The 3-5-7 rule itself sets no trade count — it caps risk, not frequency. As a practical guardrail, beginners should plan a maximum of three quality setups per day and take only those, because overtrading is one of the fastest ways to convert a good strategy into losses. Stop the session after three consecutive losses or when you hit your daily loss limit, whichever comes first. Fewer, planned trades beat many impulsive ones.

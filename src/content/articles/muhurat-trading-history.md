@@ -105,9 +105,9 @@ This was never decoration on top of business. For merchant communities, the ledg
 
 ### Why Diwali Is the Occasion: The Samvat New Year
 
-For India's trading communities, Diwali is not just the festival of lights — it is the fiscal new year. Merchant accounts were traditionally anchored to Kartik Pratipada, the day after Diwali, and the Vikram Samvat calendar that merchants follow was established in 57 BCE. Gujarati New Year — Bestu Varas — falls the day after Diwali. (For reference: Samvat 2083 begins in November 2026.)
+For India's trading communities, Diwali is not just the festival of lights — it is the fiscal new year. Merchant accounts were traditionally anchored to Kartik Pratipada, the day after Diwali, and the Vikram Samvat calendar that merchants follow was established in 57 BCE. Gujarati New Year — Bestu Varas — falls the day after Diwali. (For reference: Samvat 2083 began in November 2026.)
 
-So a trading session at Diwali is, in merchant logic, exactly right — the market's way of writing the first entry in the new year's chopda. The session's timing on Laxmi Pujan — this year, Sunday 8 November 2026 — places it at the most auspicious day of the trading year, the day Lakshmi, goddess of wealth and prosperity, is worshipped.
+So a trading session at Diwali is, in merchant logic, exactly right — the market's way of writing the first entry in the new year's chopda. The session's timing on Laxmi Pujan — in 2026, Sunday 8 November — placed it at the most auspicious day of the trading year, the day Lakshmi, goddess of wealth and prosperity, is worshipped.
 
 ### Informal Diwali Trades Between Brokers
 
@@ -194,7 +194,7 @@ One caveat, stated clearly: the dates above are when those segments launched on 
 
 The most recent transformation is also the most visible: online brokerages and trading apps turned a broker-community ritual into mass retail participation. Where Diwali trades were once exchanged inside the broker communities of trading centres like Bombay, they're now placed from phones across the country — often a single symbolic order, a token buy held as the year's first trade.
 
-The 2026 session is the latest proof of the tradition's flexibility: held on Sunday 8 November 2026 (Laxmi Pujan), it is only the second consecutive afternoon session, per the exchange circulars. In 2025, a 1:45–2:45 PM slot had been the first departure from a decades-long evening pattern; 2026 continues the new shape. If you want the full session mechanics, block-deal and pre-open timings, and how the day actually works, our flagship guide to this year's session covers them in detail — [Muhurat Trading 2026: Date, Timings, and How the Session Works](/articles/muhurat-trading-2026/).
+The 2026 session is the latest proof of the tradition's flexibility: held on Sunday 8 November 2026 (Laxmi Pujan), it was only the second consecutive afternoon session, per the exchange circulars. In 2025, a 1:45–2:45 PM slot had been the first departure from a decades-long evening pattern; 2026 continued the new shape. If you want the full session mechanics, block-deal and pre-open timings, and how the day actually works, our flagship guide to the 2026 session covers them in detail — [Muhurat Trading 2026: Date, Timings, and How the Session Works](/articles/muhurat-trading-2026/).
 
 ## Folklore vs. Fact: The Tales Traders Tell
 
@@ -263,7 +263,7 @@ Chopda Pujan is the Diwali ritual in which Gujarati, Marwari, and North Indian t
 
 ### Why is Muhurat Trading held on Diwali?
 
-Because for India's trading communities, Diwali marks the **fiscal new year**. Merchant accounts were anchored to Kartik Pratipada (the day after Diwali) under the Vikram Samvat calendar — established in 57 BCE — and Gujarati New Year (Bestu Varas) falls the day after Diwali. A trading session at Diwali is the market's way of writing the first entry in the new year's ledger. (Samvat 2083 begins in November 2026.)
+Because for India's trading communities, Diwali marks the **fiscal new year**. Merchant accounts were anchored to Kartik Pratipada (the day after Diwali) under the Vikram Samvat calendar — established in 57 BCE — and Gujarati New Year (Bestu Varas) falls the day after Diwali. A trading session at Diwali is the market's way of writing the first entry in the new year's ledger. (Samvat 2083 began in November 2026.)
 
 ### What does "Muhurat" mean?
 

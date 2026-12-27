@@ -1,7 +1,7 @@
 ---
 title: "After Muhurat Trading: Settlement, Charges & Holiday Gap"
-description: "Muhurat Trading 2026 trades settle T+1 on Mon 9 Nov, normal-day charges, Tue 10 Nov a holiday. Full charge stack, worked example, and the BTST question."
-meta_description: "Muhurat Trading 2026 trades settle T+1 on Mon 9 Nov, normal-day charges, Tue 10 Nov a holiday. Full charge stack, worked example, and the BTST question."
+description: "Muhurat trades settle T+1 on the next trading day at normal-day charges — the 2026 record (settled Mon 9 Nov), full charge stack, worked example, and the BTST question."
+meta_description: "Muhurat trades settle T+1 on the next trading day at normal-day charges — the 2026 record (settled Mon 9 Nov), full charge stack, worked example, and the BTST question."
 date: 2026-10-24
 author: Kaizen
 tag: "Muhurat trading · Indian markets"
@@ -9,7 +9,9 @@ keywords: ["muhurat trading settlement", "when will shares bought during muhurat
 ---
 
 
-The Muhurat session is one hour. Your ledger doesn't end when it does. Every order that fills between the opening bell on Sunday, November 8 and the trade-modification cutoff at 4:15 PM IST carries full settlement obligations, exactly like a regular trading day: shares move, money moves, and every charge in the normal-day stack applies. The *intent* of Muhurat trading is ceremonial and auspicious. The consequences are financial.
+*Updated 27 December 2026: the 2026 session has passed. The 2026 dates below stand as the worked example; the final section states the pattern that repeats every year.*
+
+The Muhurat session is one hour. Your ledger doesn't end when it does. Every order that filled between the opening bell on Sunday, November 8 and the trade-modification cutoff at 4:15 PM IST carried full settlement obligations, exactly like a regular trading day: shares move, money moves, and every charge in the normal-day stack applies. The *intent* of Muhurat trading is ceremonial and auspicious. The consequences are financial.
 
 This article answers the questions that start the moment the hour ends: when will your shares and money actually move, what will it cost, can you sell on Monday — and what does the Diwali holiday gap mean for any position you carry?
 
@@ -19,7 +21,7 @@ This article answers the questions that start the moment the hour ends: when wil
 - Charges are **identical to a normal trading day**: no Muhurat-specific discounts, no extra fees. Brokerage, STT, exchange transaction charges, SEBI charges, GST, and stamp duty all apply unchanged (per NSE's October 19, 2026 announcements).
 - **Monday, November 9 is a normal trading day** — not a holiday. The trading holiday is **Tuesday, November 10** (Diwali–Balipratipada).
 - Intraday positions are squared off before the session ends. You cannot carry them overnight.
-- Shares bought on Sunday can generally be sold on Monday — but only where your broker permits it, and BTST rules apply.
+- Shares bought in the session can generally be sold the next trading day (in 2026, Monday) — but only where your broker permits it, and BTST rules apply.
 
 ## Nov 8 → Nov 9 → Nov 10: The Day-by-Day Timeline
 
@@ -186,11 +188,11 @@ The takeaway for symbolic trading: even a small "token" trade carries a fixed co
 
 Intraday (MIS) positions taken during the Muhurat session are squared off before the session ends — brokers typically auto-square-off about 10 minutes before the 3:30 PM close. You cannot carry an intraday position overnight, and you cannot "hold it for tomorrow."
 
-Note the 2026 twist: older articles warn you can't exit the next day because the market stays closed — but for 2026, **tomorrow (November 9) is a normal trading day anyway**. The rule stands regardless: intraday products are pure intraday. If your broker's RMS fails to find a counterparty in the thin 1-hour session, some brokers convert unsquared positions to delivery with full margin implications — one more reason not to size an intraday trade as if it can wait. Muhurat intraday carries normal-day charges: STT 0.025% on the sell side only (unchanged by Budget 2026; verified 2026-10-24).
+Note the 2026 twist: older articles warn you can't exit the next day because the market stays closed — but for 2026, **the next day (November 9) was a normal trading day anyway**. The rule stands regardless: intraday products are pure intraday. If your broker's RMS fails to find a counterparty in the thin 1-hour session, some brokers convert unsquared positions to delivery with full margin implications — one more reason not to size an intraday trade as if it can wait. Muhurat intraday carries normal-day charges: STT 0.025% on the sell side only (unchanged by Budget 2026; verified 2026-10-24).
 
 ## Can You Sell Your Muhurat-Session Shares on Monday, Nov 9?
 
-Yes — with a caveat. Shares bought as delivery (CNC) on Sunday, November 8 can generally be sold on Monday, November 9 before demat credit. That's a BTST-style sale: buy today, sell tomorrow, without taking delivery. But this is **broker-dependent**: BTST policies vary across brokers, and at least one major broker has discontinued BTST entirely. It never applies to T2T stocks or MTF (margin-funded) holdings, and the standard BTST risk applies: if the seller fails to deliver your Monday sale on time, you face an auction penalty.
+Yes — with a caveat. Shares bought as delivery (CNC) on Sunday, November 8 could generally be sold on Monday, November 9 before demat credit. That is a BTST-style sale: buy in the session, sell the next trading day, without taking delivery. But this is **broker-dependent**: BTST policies vary across brokers, and at least one major broker has discontinued BTST entirely. It never applies to T2T stocks or MTF (margin-funded) holdings, and the standard BTST risk applies: if the seller fails to deliver your Monday sale on time, you face an auction penalty.
 
 The honest answer: possible where your broker permits — **check your broker before assuming**. This point couldn't be verified against a 2026 Muhurat-specific broker policy statement, so broker confirmation is the ground truth. If your broker allows it, your Monday sale follows the normal T+1 path and settles Wednesday, November 11, after the Tuesday holiday. And the natural follow-up — can you redeploy those Monday sale proceeds into fresh trades the same day? Sale proceeds from a Monday Nov 9 sale may not be redeployable for fresh trades until the sale settles on Wednesday, Nov 11 — this is broker-dependent, so **check your broker** before planning a Monday redeploy.
 
@@ -200,7 +202,7 @@ If you carry F&O positions through the Muhurat weekend, here's what's verified �
 
 **Verified:** positions carry forward from Sunday, November 8 through Monday, November 9 and into the Tuesday, November 10 holiday. No mark-to-market settlement happens on the holiday itself — your open positions simply sit, and the market reopens Wednesday, November 11.
 
-**Verified and important:** the Nifty weekly expiry that would have fallen on the Tuesday holiday is **shifted to Monday, November 9** (the previous trading day). Anyone holding Nifty weekly contracts into the Muhurat weekend is holding into an expiry day on November 9 — expiry-day volatility applies, and ITM options exercised on expiry attract STT of 0.15% on intrinsic value under Budget 2026. (BSE's Sensex weekly expiry, which falls on Thursday, is unaffected.) That's a leverage and expiry-risk disclosure, not a trading suggestion: expiry-day moves can be sharp, and the shifted expiry compresses your reaction window. A short Nifty weekly carried from Sunday meets expiry at Monday's open as well — the compressed reaction window and expiry-day volatility apply equally to writers.
+**Verified and important:** the Nifty weekly expiry that would have fallen on the Tuesday holiday was **shifted to Monday, November 9** (the previous trading day). Anyone holding Nifty weekly contracts into the Muhurat weekend was holding into an expiry day on November 9 — expiry-day volatility applied, and ITM options exercised on expiry attract STT of 0.15% on intrinsic value under Budget 2026. (BSE's Sensex weekly expiry, which falls on Thursday, is unaffected.) That's a leverage and expiry-risk disclosure, not a trading suggestion: expiry-day moves can be sharp, and the shifted expiry compresses your reaction window. A short Nifty weekly carried from Sunday meets expiry at Monday's open as well — the compressed reaction window and expiry-day volatility apply equally to writers.
 
 **Not verifiable — stated honestly:** no primary source confirms any Muhurat-specific or November-2026-specific margin or holiday-gap treatment from the exchanges. Beyond "positions carry, no MTM on the holiday," the exact margin mechanics are broker/RMS-dependent. The conservative reading: carry a full margin buffer (SPAN + exposure) through the gap, expect gap risk on the November 11 reopen, and confirm the exact treatment with your broker before the session. We will not invent margin numbers here.
 
@@ -220,6 +222,18 @@ If the short ceremonial window is pulling you toward impulsive orders, read our 
 So: is Muhurat trading only symbolic? The *intent* is — a ceremonial, auspicious start to Samvat 2083. But the trades are fully real: standard settlement obligations, standard charges, standard risk. Shares hit demat, money leaves the bank, settlement runs the standard T+1 cycle, and every charge applies — identical to any normal trading day.
 
 If you're still weighing that first symbolic trade, our [Muhurat trading beginner's guide](/articles/muhurat-trading-beginners/) frames the decision. Once you trade, come back here — this timeline and charge stack are what the morning after looks like.
+
+## How Settlement Works Every Muhurat, in One Pattern
+
+Strip away the 2026 calendar and the same pattern repeats every year:
+
+- **The session is a real trading day for settlement purposes.** Orders that fill carry full obligations; there is no ceremonial discount and no special Muhurat charge stack — brokerage, STT, exchange charges, SEBI fee, GST, and stamp duty apply exactly as on a normal day.
+- **Delivery trades settle T+1 on the next trading day** — which is not always the next calendar day. In 2026 the session was a Sunday and settlement landed Monday 9 November, with the Balipratipada holiday on Tuesday 10 November; in another year the holiday gap can sit on the other side of the session. Confirm the year's settlement calendar before assuming when shares or funds arrive.
+- **Intraday positions square off inside the session.** They cannot be carried overnight, whatever the surrounding holidays look like.
+- **Selling before demat credit is a BTST question, not a Muhurat question** — it depends on your broker's policy and carries the standard auction-penalty risk if delivery fails.
+- **Weekly expiries move around the Diwali holidays.** If a weekly expiry would fall on a holiday, it shifts to the previous trading day, compressing the reaction window for anyone carrying contracts over the festival. Check the expiry calendar for the year, not last year's article.
+
+The exact dates change; the mechanics do not. For the session itself — how the schedule is announced and what the stages look like — see [the Muhurat session guide](/articles/muhurat-trading-2026/).
 
 ## Sources
 
@@ -254,7 +268,7 @@ They are squared off before the session ends — typically around 10 minutes bef
 
 ### 7. Is F&O trading allowed during Muhurat trading?
 
-Yes. Both NSE and BSE announced 2026 Muhurat sessions for derivatives segments — NSE covers equity derivatives, currency derivatives, commodity derivatives, and SLB; BSE covers equity, commodity derivatives, EGR, and RFQ (per the October 19, 2026 announcements). Note the Nifty weekly expiry is shifted to Monday, November 9 because Tuesday, November 10 is a holiday.
+Yes. Both NSE and BSE announced 2026 Muhurat sessions for derivatives segments — NSE covers equity derivatives, currency derivatives, commodity derivatives, and SLB; BSE covers equity, commodity derivatives, EGR, and RFQ (per the October 19, 2026 announcements). Note the Nifty weekly expiry was shifted to Monday, November 9 because Tuesday, November 10 was a holiday.
 
 ### 8. Is Muhurat trading only symbolic?
 

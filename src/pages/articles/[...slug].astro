@@ -45,7 +45,6 @@ import fullKellySchema from './article-schema-full-kelly.json';
 import canYouMakeMoneySchema from './article-schema-can-you-make-money-from-trading.json';
 import whatIsTradingSchema from './article-schema-what-is-trading-and-how-does-it-work.json';
 import earn1000Schema from './article-schema-how-to-earn-1000-rupees-per-day-from-trading.json';
-import threeFiveSevenSchema from './article-schema-what-is-the-3-5-7-rule-in-trading.json';
 import whyLoseSchema from './article-schema-why-do-most-traders-lose-money-in-india.json';
 import smallAccountsSchema from './article-schema-small-accounts.json';
 import propRiskSchema from './article-schema-prop-risk.json';
@@ -119,7 +118,6 @@ const schemaBySlug = {
   'can-you-make-money-from-trading': canYouMakeMoneySchema,
   'what-is-trading-and-how-does-it-work': whatIsTradingSchema,
   'how-to-earn-1000-rupees-per-day-from-trading': earn1000Schema,
-  'what-is-the-3-5-7-rule-in-trading': threeFiveSevenSchema,
   'why-do-most-traders-lose-money-in-india': whyLoseSchema,
   'position-sizing-for-small-accounts': smallAccountsSchema,
   'how-much-to-risk-per-trade-to-pass-a-prop-firm-challenge': propRiskSchema,
@@ -231,8 +229,6 @@ const toolCta = slug === 'options-trading-charges-india'
   ? { href: '/tools/position-size/', label: 'Calculate your first position size' }
   : slug === 'how-to-earn-1000-rupees-per-day-from-trading'
   ? { href: '/tools/what-if-simulator/', label: 'Simulate your daily-goal plan' }
-  : slug === 'what-is-the-3-5-7-rule-in-trading'
-  ? { href: '/tools/position-size/', label: 'Size your 3-5-7 risk' }
   : slug === 'why-do-most-traders-lose-money-in-india'
   ? { href: '/tools/risk-of-ruin/', label: 'Check your ruin risk' }
   : slug === 'position-sizing-for-small-accounts'

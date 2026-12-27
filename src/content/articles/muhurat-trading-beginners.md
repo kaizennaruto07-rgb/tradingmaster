@@ -1,7 +1,7 @@
 ---
 title: "Muhurat Trading for Beginners: Should You Actually Buy?"
-description: "Should you buy during Muhurat trading? A first-timer's honest answer for 8 Nov 2026: the buy/watch/wait decision protocol, what to buy, and how much to risk."
-meta_description: "Should you buy during Muhurat trading? A first-timer's honest answer for 8 Nov 2026: the buy/watch/wait decision protocol, what to buy, and how much to risk."
+description: "Should you buy during Muhurat trading? A first-timer's honest answer for your first Diwali session: the buy/watch/wait decision protocol, what to buy, and how much to risk."
+meta_description: "Should you buy during Muhurat trading? A first-timer's honest answer for your first Diwali session: the buy/watch/wait decision protocol, what to buy, and how much to risk."
 date: 2026-10-24
 author: Kaizen
 tag: "Muhurat trading · Indian markets"
@@ -25,9 +25,9 @@ So the real question isn't "should I buy stocks on Muhurat trading?" It's **"sho
 
 ## What Muhurat Trading Is, in 60 Seconds
 
-Muhurat trading is a special short trading session held on Diwali (Lakshmi Pujan), marking the start of the new Samvat year — about 70 minutes of trading. For 2026: **Sunday, November 8, 2026** — Diwali — welcoming **Samvat 2083**.
+Muhurat trading is a special short trading session held on Diwali (Lakshmi Pujan), marking the start of the new Samvat year — about 70 minutes of trading. The 2026 session fell on **Sunday, November 8, 2026**, welcoming **Samvat 2083**; the session returns every Diwali, with exact timings announced by NSE and BSE a few weeks ahead — check the current year's circulars, never a recycled schedule.
 
-The main trading window runs **2:20–3:30 PM IST** (per the official NSE circular NSE/CMTR/76941, Ref 149/2026, and BSE notice 20261019-9, both dated 19 October 2026). Note: this is an afternoon session, not the evening session of years past — if you read a page that still says "approximately 1 hour (evening)" or "timings to be notified," it is stale. The full official schedule — block deals, pre-open, and post-close phases — is covered in [the full official schedule](/articles/muhurat-trading-2026/).
+In 2026 the main trading window ran **2:20–3:30 PM IST** (per the official NSE circular NSE/CMTR/76941, Ref 149/2026, and BSE notice 20261019-9, both dated 19 October 2026). Note: that was an afternoon session, not the evening session of years past, and the slot can move again — if you read a page that still says "approximately 1 hour (evening)" or "timings to be notified," it is stale. The full official schedule — block deals, pre-open, and post-close phases — is covered in [the full official schedule](/articles/muhurat-trading-2026/).
 
 The tradition goes back decades — the first official session ran in 1957. For [the full 1957-to-today story](/articles/muhurat-trading-history/), see our history article. For this article, only one thing matters: it's a ritual of beginnings, and you're a beginner. That fits.
 
@@ -268,7 +268,7 @@ Next year, you'll trade with a watched session behind you. That's not a year was
 
 ## The Practical Steps If You Decide to Buy
 
-If the protocol says "buy," here's the practical flow on Sunday, November 8, 2026:
+If the protocol says "buy," here's the practical flow on the day (the 2026 session, Sunday, November 8, is the worked example):
 
 1. **Before the session:** log in to your broker's app, confirm funds are in the trading account, and pull up your one pre-researched stock or ETF. Decide your limit price in advance — not in the moment.
 2. **During the session (2:20–3:30 PM IST):** place a single limit order at your decided price. One order, one purchase. Do not chase if it doesn't fill — an unfilled limit order in a thin session is a normal outcome, not a failure.
@@ -326,7 +326,7 @@ No — especially not in the first year. Options and futures are leveraged, and 
 
 ### Do I need a Demat account for Muhurat trading?
 
-Yes. You need an active Demat account plus a trading account with a SEBI-registered broker, completed KYC (PAN, Aadhaar, linked bank account), and funds in the trading account. If you don't have these ready, open them after Diwali without rushing — and watch this year's session instead.
+Yes. You need an active Demat account plus a trading account with a SEBI-registered broker, completed KYC (PAN, Aadhaar, linked bank account), and funds in the trading account. If you don't have these ready, open them after Diwali without rushing — and watch the session instead.
 
 ### Is Muhurat trading held every year?
 

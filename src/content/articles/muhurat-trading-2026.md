@@ -1,7 +1,7 @@
 ---
 title: "Muhurat Trading 2026: Date, Timings & Session Guide"
-description: "Muhurat Trading 2026: Sunday 8 Nov, 2:20-3:30 PM IST. The official NSE/BSE schedule, the new CAS closing auction, and what you can trade in 70 minutes."
-meta_description: "Muhurat Trading 2026: Sunday 8 Nov, 2:20-3:30 PM IST. The official NSE/BSE schedule, the new CAS closing auction, and what you can trade in 70 minutes."
+description: "Muhurat Trading 2026 was held Sunday 8 Nov, 2:20-3:30 PM IST. The official NSE/BSE schedule, the CAS closing auction, and how every future session is announced."
+meta_description: "Muhurat Trading 2026 was held Sunday 8 Nov, 2:20-3:30 PM IST. The official NSE/BSE schedule, the CAS closing auction, and how every future session is announced."
 date: 2026-10-23
 author: Kaizen
 tag: "Muhurat trading · Indian markets"
@@ -9,16 +9,18 @@ keywords: ["muhurat trading 2026", "muhurat trading date 2026", "muhurat trading
 ---
 
 
+*Updated 27 December 2026: the 2026 Muhurat session has passed. This guide now stands as the verified record of that session — and, in the final section, how to find the official timings for the next one.*
+
 ## Muhurat Trading 2026 at a glance: date, time, and official schedule
 
 - **Date:** Sunday, 8 November 2026 — Diwali Laxmi Pujan, marking the start of Vikram Samvat 2083.
-- **Main session:** 2:20 PM – 3:30 PM IST (a 70-minute afternoon session this year, not the traditional evening slot).
+- **Main session:** 2:20 PM – 3:30 PM IST (a 70-minute afternoon session in 2026, not the traditional evening slot).
 - **Official source:** NSE circular NSE/CMTR/76941 (Ref 149/2026) and BSE notice 20261019-9, both dated 19 October 2026. Every timing below comes from these circulars.
 - **Who can trade:** anyone with an active demat and trading account; no separate account is needed. Participation is optional.
 - **Segments open:** equity, equity futures & options, currency derivatives, commodity derivatives, and securities lending & borrowing (SLB).
 - **Settlement:** standard T+1, exactly like a regular trading day.
 
-That's the core answer. The rest walks through the schedule stage by stage, explains this year's big change — the Closing Auction Session — and covers what you can and can't do in 70 minutes.
+That's the core answer. The rest walks through the schedule stage by stage, explains 2026's big change — the Closing Auction Session — and covers what you could and couldn't do in 70 minutes.
 
 ## Warning: many pages still show the wrong timings
 
@@ -26,7 +28,7 @@ Before anything else, one important correction. Muhurat trading traditionally ha
 
 The lesson: whenever you see Muhurat timings, check them against the two official circulars above — not last year's article, not a page that never updated its "expected schedule." Expecting an evening slot is the easiest way to turn up at the wrong hour, or miss the window entirely.
 
-One more practical nudge: re-check the circulars or your broker's announcement on the morning of 8 November.
+The durable lesson for every future session: re-check the circulars or your broker's announcement on the morning of the session itself.
 
 ## What is Muhurat trading?
 
@@ -91,13 +93,13 @@ Here's how the day unfolds. From 1:50 PM the exchanges accept block deals. The p
 <rect x="168" y="360" width="492" height="46" rx="8" fill="#3a2326" stroke="#e4574f" stroke-width="1.5"/>
 <text x="184" y="380" fill="#f2f7f4" font-size="13" font-weight="700">Trade modification cut-off</text>
 <text x="184" y="398" fill="#92a59c" font-size="11">last chance for brokers to correct trades — then the books close</text>
-<text x="340" y="440" text-anchor="middle" fill="#92a59c" font-size="11">This year's session is in the afternoon (2:20–3:30 PM), not the traditional evening slot.</text>
-<text x="340" y="462" text-anchor="middle" fill="#e4574f" font-size="12" font-weight="700">Check the circulars or your broker's announcement on the morning of 8 November.</text>
+<text x="340" y="440" text-anchor="middle" fill="#92a59c" font-size="11">The 2026 session was in the afternoon (2:20–3:30 PM), not the traditional evening slot.</text>
+<text x="340" y="462" text-anchor="middle" fill="#e4574f" font-size="12" font-weight="700">Check the official circulars on the morning of the session.</text>
 </svg>
 
 ## Closing auction explained: why some stocks stop trading at 3:15, not 3:30
 
-This is the newest part of this year's session — and the most misunderstood. The Closing Auction Session (CAS) went live on 3 August 2026 (under a SEBI circular of 16 January 2026), which makes the 8 November 2026 Muhurat session **the first Muhurat session since CAS was introduced**. Here's what it means for your orders.
+This was the newest part of the 2026 session — and the most misunderstood. The Closing Auction Session (CAS) went live on 3 August 2026 (under a SEBI circular of 16 January 2026), which made the 8 November 2026 Muhurat session **the first Muhurat session since CAS was introduced**. Here's what it meant for your orders.
 
 CAS applies to F&O-linked stocks in the equity cash segment. For those stocks:
 
@@ -230,6 +232,17 @@ If you do take part, treat it as a ceremonial first trade for the new Samvat yea
 - **Normal rules apply.** Circuit filters, exchange surveillance, and your broker's risk management are all live. The market won't suspend its safeguards for the occasion.
 - **Intraday must square off.** Carry-over doesn't work when the session ends at 3:30 PM — plan your exit before you enter, and know your own ruin threshold before a 70-minute window ever tests it. Our piece on [risk of ruin in trading](/articles/risk-of-ruin-trading/) is worth reading before any compressed session.
 
+## The Next Muhurat Session: How the Timings Are Announced
+
+Muhurat trading returns every Diwali, on Laxmi Pujan day, to mark the start of the new Samvat year. What does **not** carry over from year to year is the exact schedule. The exchanges announce it by circular a few weeks before Diwali — in 2026, NSE circular NSE/CMTR/76941 and BSE notice 20261019-9 were both dated 19 October for the 8 November session — and the slot itself has moved before: an evening session for decades, then afternoon sessions in 2025 (1:45–2:45 PM) and 2026 (2:20–3:30 PM).
+
+So the durable rules for every future session are these:
+
+- **Never trust a recycled timing.** Pages that copy last year's schedule — or an "expected schedule" published before the circulars — are how traders turn up at the wrong hour. Check the current year's NSE and BSE circulars, or your broker's announcement, on the morning of the session.
+- **The structure repeats even when the clock changes:** block deals, pre-open, the main session, a closing auction for F&O-linked stocks, post-close, and a trade-modification cut-off. The 2026 stage-by-stage schedule above is a fair template for what to look for in the next circular.
+- **Settlement is ordinary:** trades settle on the standard T+1 cycle on the next trading day, at normal-day charges. The calendar around Diwali (which days are holidays) changes each year, so confirm it before planning around the session.
+- **Participation stays optional.** The session is a ritual first trade, not an opportunity with an edge. Our [beginner's guide](/articles/muhurat-trading-beginners/) covers the buy/watch/wait decision, and the [settlement article](/articles/muhurat-trading-settlement-charges/) covers what happens to your shares and money afterwards.
+
 ## Sources
 
 - [NSE circular NSE/FA/73061 — *Revision in Transaction Charges*, 27 February 2026 (effective 1 March 2026)](https://archives.nseindia.com/content/circulars/FA73061.pdf) — exchange transaction charges and IPFT contribution by segment.
@@ -238,11 +251,11 @@ If you do take part, treat it as a ceremonial first trade for the new Samvat yea
 
 ### What is Muhurat trading?
 
-Muhurat trading is a special 70-minute trading session held on Diwali's Laxmi Pujan day — this year, Sunday 8 November 2026 — so investors can mark the start of the new Samvat year (Vikram Samvat 2083) with an auspicious first trade. Trading on both NSE and BSE follows the official session schedule, and every trade placed is a real trade with real settlement.
+Muhurat trading is a special 70-minute trading session held on Diwali's Laxmi Pujan day — in 2026, Sunday 8 November — so investors can mark the start of the new Samvat year (Vikram Samvat 2083) with an auspicious first trade. Trading on both NSE and BSE follows the official session schedule, and every trade placed is a real trade with real settlement.
 
 ### When is Muhurat trading 2026, and what are the timings?
 
-Muhurat Trading 2026 is on **Sunday, 8 November 2026**. The official schedule (IST), per NSE circular NSE/CMTR/76941 and BSE notice 20261019-9, both dated 19 October 2026:
+Muhurat Trading 2026 was held on **Sunday, 8 November 2026**. The official schedule (IST), per NSE circular NSE/CMTR/76941 and BSE notice 20261019-9, both dated 19 October 2026:
 
 - Block deals: 1:50 PM – 2:05 PM
 - Pre-open: 2:05 PM – 2:20 PM (order entry in phases, matching 2:15 – 2:17 PM)
@@ -251,7 +264,7 @@ Muhurat Trading 2026 is on **Sunday, 8 November 2026**. The official schedule (I
 - Post-close: 3:50 PM – 4:00 PM
 - Trade modification cut-off: 4:15 PM
 
-This year's session is in the afternoon (2:20–3:30 PM), not the traditional evening slot.
+The 2026 session was in the afternoon (2:20–3:30 PM), not the traditional evening slot.
 
 ### Is Muhurat trading compulsory?
 
@@ -267,7 +280,7 @@ Yes. Equity futures & options are open during the Muhurat session, per the excha
 
 ### Does the settlement process differ from a regular trading day?
 
-No. Muhurat trades settle on the standard T+1 cycle: shares bought on the session day are credited to your demat account by T+1 evening, and sellers receive funds on T+1. The calendar around this year's session: Sunday 8 November (Muhurat session), Monday 9 November (normal trading day), Tuesday 10 November (market closed for Diwali-Balipratipada), trading resumes Wednesday 11 November. A [companion article in this series](/articles/muhurat-trading-settlement-charges/) covers the settlement mechanics, charges, and the holiday gap in full.
+No. Muhurat trades settle on the standard T+1 cycle: shares bought on the session day are credited to your demat account by T+1 evening, and sellers receive funds on T+1. The calendar around the 2026 session: Sunday 8 November (Muhurat session), Monday 9 November (normal trading day), Tuesday 10 November (market closed for Diwali-Balipratipada), trading resumed Wednesday 11 November. A [companion article in this series](/articles/muhurat-trading-settlement-charges/) covers the settlement mechanics, charges, and the holiday gap in full.
 
 ### How much money do I need to participate?
 
@@ -283,7 +296,7 @@ No. The session carries no guarantee of returns, and press coverage has framed i
 
 ### What happens if I miss the Muhurat session?
 
-Nothing bad. You miss the symbolic window, and that's all — there is no penalty and no missed opportunity in any structural sense. The next regular trading day is Monday, 9 November 2026, and everything works exactly as usual.
+Nothing bad. You miss the symbolic window, and that's all — there is no penalty and no missed opportunity in any structural sense. In 2026 the next regular trading day was Monday, 9 November, and everything worked exactly as usual.
 
 ## Next in this series
 

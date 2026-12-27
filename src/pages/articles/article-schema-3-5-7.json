@@ -116,6 +116,22 @@
             "@type": "Answer",
             "text": "It can be applied to each, but with different failure modes — not equally, and with no performance claim for any instrument. Intraday trading needs a real, live stop, because leverage without one voids the cap entirely. Futures carry gap and leverage risk that can push realised losses past planned risk. Options carry premium decay, which erodes a position even when the price view is right, plus the cost stack: STT of 0.15% on the sell side and the NSE equity-options charge of 0.03553% per side, all-in — with STT of 0.15% on intrinsic value for exercised in-the-money options."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I stop trading after three losses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — as a session guardrail, stop trading after three consecutive losses. Three straight losses mean either the market is against your system today or you are trading emotionally, and both are reasons to walk away rather than force a fourth trade. Note the distinction: three planned stop-outs within a valid strategy are normal statistics, while three emotional mistakes are a warning sign — but the action is the same either way, because the risk being managed is tilt, not bad luck. Review the trades the next day with a clear head."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many trades should I take per day?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The 3-5-7 rule itself sets no trade count — it caps risk, not frequency. As a practical guardrail, beginners should plan a maximum of three quality setups per day and take only those, because overtrading is one of the fastest ways to convert a good strategy into losses. Stop the session after three consecutive losses or when you hit your daily loss limit, whichever comes first. Fewer, planned trades beat many impulsive ones."
+          }
         }
       ]
     }

@@ -4,7 +4,7 @@
   {
    "@type": "Article",
    "headline": "After Muhurat Trading: Settlement, Charges & Holiday Gap",
-   "description": "Muhurat Trading 2026 trades settle T+1 on Mon 9 Nov, normal-day charges, Tue 10 Nov a holiday. Full charge stack, worked example, and the BTST question.",
+   "description": "Muhurat trades settle T+1 on the next trading day at normal-day charges — the 2026 record (settled Mon 9 Nov), full charge stack, worked example, and the BTST question.",
    "datePublished": "2026-10-24",
    "dateModified": "2026-12-27",
    "author": {
@@ -74,7 +74,7 @@
      "name": "Is F&O trading allowed during Muhurat trading?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Both NSE and BSE announced 2026 Muhurat sessions for derivatives segments — NSE covers equity derivatives, currency derivatives, commodity derivatives, and SLB; BSE covers equity, commodity derivatives, EGR, and RFQ (per the October 19, 2026 announcements). Note the Nifty weekly expiry is shifted to Monday, November 9 because Tuesday, November 10 is a holiday."
+      "text": "Yes. Both NSE and BSE announced 2026 Muhurat sessions for derivatives segments — NSE covers equity derivatives, currency derivatives, commodity derivatives, and SLB; BSE covers equity, commodity derivatives, EGR, and RFQ (per the October 19, 2026 announcements). Note the Nifty weekly expiry was shifted to Monday, November 9 because Tuesday, November 10 was a holiday."
      }
     },
     {

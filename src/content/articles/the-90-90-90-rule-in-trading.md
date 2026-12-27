@@ -1,5 +1,5 @@
 ---
-title: "The 90-90-90 Rule in Trading: Is It True, What the Real Data Says, and How to Stay Out of It"
+title: "The 90-90-90 Rule in Trading: Is It True?"
 description: "The 90-90-90 rule is a rhyme, not a measurement — but SEBI, EU and Brazil data show most traders lose. Here is why, and how to survive your first 90 days."
 meta_description: "The 90-90-90 rule is a rhyme, not a measurement — but SEBI, EU and Brazil data show most traders lose. Here is why, and how to survive your first 90 days."
 date: 2026-12-17
@@ -142,7 +142,7 @@ This is the mechanism that ends accounts fastest. Risking far more than 1–2% o
 
 The 1–2% figure here is a widely used practitioner guideline for the survival checklist, not a regulator rule, a measured optimum, or a profit guarantee. Its value is shown in the streak arithmetic in the next section: the same 10-trade losing streak leaves a trader risking 10% per trade with about 35% of capital, and a trader risking 1% per trade with about 90.4%. Same streak, same strategy, different survival.
 
-If you want to think about survival odds more formally, the companion article on [risk of ruin](/articles/risk-of-ruin-trading/) explains how the chance of ruin rises with risk per trade — and readers who want to run their own numbers can find the risk-of-ruin and position-size tools on this site.
+If you want to think about survival odds more formally, the companion article on [risk of ruin](/articles/risk-of-ruin-trading/) explains how the chance of ruin rises with risk per trade — and readers who want to run their own numbers can use the [risk-of-ruin calculator](/tools/risk-of-ruin/) and [position-size calculator](/tools/position-size/) on this site.
 
 ### Emotional exits: one decision, before and after the rule
 
@@ -150,7 +150,7 @@ Consider one concrete decision. Before the rule: a trader has lost two trades in
 
 After the rule: the same trader has a pre-decided rule that overrides the urge — no trade may exceed 1% risk, and the daily loss limit ends trading for the day once hit. The live stop-loss order on the open position and the daily limit, set before the session, enforce that rule whether the trader still feels the urge or not. The exit decision was made calmly, in writing, before the emotion arrived; the live order simply carries it out.
 
-That single override matters because the pattern in the data points the same way: in SEBI's July 2024 intraday cash study for FY23, loss-makers traded more on average than profit-makers. Trading more, faster, after a loss is exactly how an emotional decision turns one bad day into a worse one. Related reading on this site covers revenge trading and tilt in more depth.
+That single override matters because the pattern in the data points the same way: in SEBI's July 2024 intraday cash study for FY23, loss-makers traded more on average than profit-makers. Trading more, faster, after a loss is exactly how an emotional decision turns one bad day into a worse one. Related reading on this site covers [revenge trading](/articles/revenge-trading/) and [tilt](/articles/tilt-in-trading/) in more depth.
 
 ### Unrealistic expectations: underestimating how long consistency takes
 
@@ -164,7 +164,7 @@ Costs are a mechanism, not a footnote. In SEBI's September 2024 study, individua
 
 Those two cost figures use different bases and must never be averaged or swapped: the F&O figure is costs as a share of aggregate losses, while the intraday-cash figure is additional costs relative to loss-makers' trading losses. The qualitative point, though, is the same in both markets: every trade pays costs whether it wins or loses.
 
-Consider a short cost-bleed illustration, using only SEBI's cost shares and no invented per-trade cost figure: a trader doing 5 trades a day for 90 days places 450 cost-bearing trades. Even if the strategy itself breaks even before costs, 450 rounds of costs still tax the account. Overtrading does not need a bad strategy to lose money; costs alone can do it. Related reading on this site covers overtrading in more depth.
+Consider a short cost-bleed illustration, using only SEBI's cost shares and no invented per-trade cost figure: a trader doing 5 trades a day for 90 days places 450 cost-bearing trades. Even if the strategy itself breaks even before costs, 450 rounds of costs still tax the account. Overtrading does not need a bad strategy to lose money; costs alone can do it. Related reading on this site covers [overtrading](/articles/overtrading/) in more depth.
 
 Taken together, the five causes describe one path: no plan, oversized risk, emotional exits, unrealistic expectations, and cost bleed. At the end of that path sits the outcome the rhyme warns about — an account reduced so far that recovery becomes arithmetically enormous. That endpoint is where the next section begins.
 
