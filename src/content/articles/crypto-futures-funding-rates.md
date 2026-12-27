@@ -112,7 +112,7 @@ Trading fees are paid once per trade (entry + exit). Funding is paid continuousl
 - Cumulative funding overtakes the **taker round-trip cost** after roughly **3.9 days**.
 - It overtakes the **maker round-trip cost** after roughly **1.6 days**.
 
-(These crossover points use the Monks Of Market crypto futures calculator's locked fee schedule — taker 0.05% per side plus 18% GST (0.059% per side, 0.118% round-trip), maker 0.02% per side plus 18% GST (0.0236% per side, 0.0472% round-trip) — verified 30 September 2026. On 10,000 USDT notional: taker round-trip ≈ 11.80 USDT vs 3.00 USDT/day funding → ~3.9 days; maker round-trip ≈ 4.72 USDT vs 3.00 USDT/day → ~1.6 days.)
+(These crossover points use the Monks Of Market crypto futures calculator's locked fee schedule — taker 0.05% per side plus 18% GST (0.059% per side, 0.118% round-trip), maker 0.02% per side plus 18% GST (0.0236% per side, 0.0472% round-trip) — verified 27 December 2026. On 10,000 USDT notional: taker round-trip ≈ 11.80 USDT vs 3.00 USDT/day funding → ~3.9 days; maker round-trip ≈ 4.72 USDT vs 3.00 USDT/day → ~1.6 days.)
 
 The takeaway is structural, not tied to any one fee schedule: **within a few days, holding costs eclipse trading costs.** Most traders obsess over basis points on entry and exit while ignoring a cost that can be several times larger on any position held longer than a day or two. If you scalp or day-trade, fees are your main cost. If you swing-trade perps for a week or more, funding is — and it is not close.
 

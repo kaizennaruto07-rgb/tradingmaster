@@ -21,7 +21,7 @@
   },
   {
     "q": "Are these fee rates guaranteed to match my account?",
-    "a": "The rates are the published Delta Exchange schedule as last verified on <strong>30 September 2026</strong>, shown read-only in the fee card above so the arithmetic is identical for every trader. Exchanges revise schedules and run tiered or promotional pricing from time to time, so confirm the current schedule with the exchange before relying on any single calculation. If Delta changes its rates, this page's locked schedule is updated and re-verified by the Monks Of Market team."
+    "a": "The rates are the published Delta Exchange schedule as last verified on <strong>27 December 2026</strong>, shown read-only in the fee card above so the arithmetic is identical for every trader. Exchanges revise schedules and run tiered or promotional pricing from time to time, so confirm the current schedule with the exchange before relying on any single calculation. If Delta changes its rates, this page's locked schedule is updated and re-verified by the Monks Of Market team."
   },
   {
     "q": "Is the funding rate an exchange fee?",

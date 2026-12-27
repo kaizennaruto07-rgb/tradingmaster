@@ -206,7 +206,7 @@ A thin edge can be entirely costs. The next two sections show it with verified n
 
 ### Worked Example: Indian Options Expectancy After STT, GST and Brokerage (INR)
 
-Use the locked, verified cost figures (last verified 30 September 2026): STT is **0.15% on sell premium and 0.15% on exercised ITM options** (effective 1 April 2026); NIFTY lot size is **65**. A verified round trade — 50 units bought at ₹100, targeting ₹120 with a ₹90 stop — carries **₹60.98 in total charges** (and nets ₹939.02 at target instead of the gross ₹1,000).
+Use the locked, verified cost figures (last verified 27 December 2026): STT is **0.15% on sell premium and 0.15% on exercised ITM options** (effective 1 April 2026); NIFTY lot size is **65**. A verified round trade — 50 units bought at ₹100, targeting ₹120 with a ₹90 stop — carries **₹60.98 in total charges** (and nets ₹939.02 at target instead of the gross ₹1,000).
 
 Spread ₹60.98 across the 50 units, and you get roughly ₹1.22 of cost per unit per round trade. One simplification, stated plainly: STT is 0.15% of the exit premium, so the loss-side exit at ₹90 pays about ₹2.25 less STT than the target-side exit at ₹120 — the flat ₹1.22/unit splits the difference across both sides. The 61% conclusion still stands; this is just honest precision. So a trade with a gross win of +₹20 per unit is really +₹18.78 net; a gross loss of −₹10 is really −₹11.22 net.
 
