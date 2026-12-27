@@ -1,7 +1,7 @@
 ---
 title: "Can You Make Money From Trading? The Honest Answer"
-description: "Yes, some traders do — but SEBI's data says over 91% of F&O traders lose money. The expectancy math, the 1% rule, and realistic monthly income, with numbers."
-meta_description: "Yes, some traders do — but SEBI's data says over 91% of F&O traders lose money. The expectancy math, the 1% rule, and realistic monthly income, with numbers."
+description: "Yes, some traders do — but SEBI's data says 90.9% of F&O traders lost money in FY2024-25. The expectancy math, the 1% rule, and realistic monthly income, with numbers."
+meta_description: "Yes, some traders do — but SEBI's data says 90.9% of F&O traders lost money in FY2024-25. The expectancy math, the 1% rule, and realistic monthly income, with numbers."
 date: 2026-10-27
 author: Kaizen
 tag: "Trading basics · Risk"
@@ -12,7 +12,7 @@ keywords: ["can you make money from trading", "can beginners make money from tra
 
 Yes, you can make money from trading. Some traders do it consistently, year after year, and treat it as a business.
 
-But here is the number that should sit next to that yes: in India, SEBI's study found that [over 91% of individual traders in equity futures and options lost money](/articles/why-do-most-traders-lose-money-in-india/) in FY2024-25, with aggregate net losses of about ₹1,05,603 crore. A separate SEBI study found 93% lost money across FY2022 to FY2024.
+But here is the number that should sit next to that yes: in India, SEBI's study found that [90.9% of individual traders in equity futures and options lost money](/articles/why-do-most-traders-lose-money-in-india/) in FY2024-25, with aggregate net losses of about ₹1,11,788 crore. A separate SEBI study found 93% lost money across FY2022 to FY2024.
 
 So the honest answer has three parts, and this article covers all three with numbers:
 
@@ -26,8 +26,8 @@ Before strategies, indicators, or "best setups," look at the base rate. The base
 
 ### The F&O numbers are brutal
 
-- In FY2024-25, over 91% of individual equity F&O traders in India lost money after costs.
-- Their combined net losses were about ₹1,05,603 crore, up roughly 41% from ₹74,812 crore the year before.
+- In FY2024-25, 90.9% of individual equity F&O traders in India lost money after costs.
+- Their combined net losses were about ₹1,11,788 crore, per SEBI's August 2026 restatement (the broker sample was widened from 13 to 15, so the figure is not directly comparable with the earlier ₹74,812 crore FY24 print).
 - Across FY2022 to FY2024, 93% of individual F&O traders lost money, with total losses above ₹1.8 lakh crore.
 
 These are not survey guesses. SEBI's studies cover broker-level records of millions of individual traders, which makes them the most reliable picture available of what actually happens to retail traders in India.
@@ -39,10 +39,10 @@ SEBI also found that 7 out of 10 individual intraday traders in the equity cash 
 The pattern is consistent across segments: the shorter the holding period and the higher the leverage, the worse the average outcome.
 
 <figure class="article-visual" data-reveal>
-<svg viewBox="0 0 680 300" role="img" aria-label="Share of individual traders who lost money in India, SEBI studies: over 91 percent in F&amp;O in FY2024-25, 93 percent across FY2022 to FY2024, and 7 in 10 intraday cash traders in FY2023." class="viz">
+<svg viewBox="0 0 680 300" role="img" aria-label="Share of individual traders who lost money in India, SEBI studies: 90.9 percent in F&amp;O in FY2024-25, 93 percent across FY2022 to FY2024, and 7 in 10 intraday cash traders in FY2023." class="viz">
 <text x="340" y="28" text-anchor="middle" fill="#e6efe9" font-size="16" font-weight="700">Individual traders who lost money — SEBI studies</text><text x="250" y="92" text-anchor="end" fill="#92a59c" font-size="13">F&amp;O · FY2024–25</text>
 <rect x="260" y="70" width="309" height="34" rx="6" fill="#ff4f65" fill-opacity="0.85"/>
-<text x="579" y="92" fill="#ff4f65" font-size="13" font-weight="700" font-family="monospace">>91%</text>
+<text x="579" y="92" fill="#ff4f65" font-size="13" font-weight="700" font-family="monospace">90.9%</text>
 <text x="250" y="162" text-anchor="end" fill="#92a59c" font-size="13">F&amp;O · FY2022–24</text>
 <rect x="260" y="140" width="316" height="34" rx="6" fill="#ff4f65" fill-opacity="0.85"/>
 <text x="586" y="162" fill="#ff4f65" font-size="13" font-weight="700" font-family="monospace">93%</text>
@@ -318,7 +318,7 @@ Daily profit targets are dangerous because they pressure traders into taking tra
 
 Most traders lose money for a short list of repeatable reasons: they risk too much per trade, trade without stop-losses, overtrade out of boredom or revenge, ignore costs, and judge strategies on tiny samples.
 
-SEBI's data adds a structural reason: in leveraged F&O, costs and leverage compound small mistakes into large losses, which is why over 91% of individual F&O traders lost money in FY2024-25. The market is not rigged against retail traders, but the combination of leverage, costs, and undisciplined sizing produces the same result as if it were.
+SEBI's data adds a structural reason: in leveraged F&O, costs and leverage compound small mistakes into large losses, which is why 90.9% of individual F&O traders lost money in FY2024-25. The market is not rigged against retail traders, but the combination of leverage, costs, and undisciplined sizing produces the same result as if it were.
 
 ### Is trading better than a regular job?
 

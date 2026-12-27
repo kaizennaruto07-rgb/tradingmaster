@@ -138,7 +138,7 @@ Risk disclosure, stated plainly: day trading can lose your entire trading capita
 
 India's own numbers tell a loss-rate story, not an attrition story, and the two must never be spliced together.
 
-The Securities and Exchange Board of India (SEBI) found that about 93% of individual traders in equity futures and options lost money over FY22–FY24, with aggregate losses above ₹1.8 lakh crore and an average loss of roughly ₹2 lakh each. Its FY25 follow-up found about 91% of individual traders in equity derivatives made a net loss, with aggregate net losses of about ₹1,05,603 crore.
+The Securities and Exchange Board of India (SEBI) found that about 93% of individual traders in equity futures and options lost money over FY22–FY24, with aggregate losses above ₹1.8 lakh crore and an average loss of roughly ₹2 lakh each. Its August 2026 FY25–FY26 study restated FY25 at 90.9% of individual traders in equity derivatives making a net loss, with aggregate net losses of about ₹1,11,788 crore (broker sample widened from 13 to 15); in FY26 the share eased to 87.7%.
 
 Those are loss rates — the share of traders who ended a period down — measured on a different population (Indian equity derivatives traders) over a different window. They are not attrition rates, they do not say how many traders quit after a month or a year, and they cannot be inserted into the Taiwan funnel as if they were the same measurement. Their honest use is as an anchor: in the world's most active retail derivatives market, the same harsh base rate shows up. The funnel above explains the timeline; SEBI's figures confirm the destination is no kinder in India.
 

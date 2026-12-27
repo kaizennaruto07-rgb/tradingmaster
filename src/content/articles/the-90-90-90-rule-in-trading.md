@@ -114,7 +114,7 @@ In the same FY22–FY24 study, aggregate losses of individual F&O traders exceed
 
 Separately, for FY24 alone, the September 2024 study found that 91.1% of individual F&O traders in India lost money in FY24, with an average net loss of about ₹1.2 lakh per person in FY24.
 
-The latest confirmed SEBI release is the FY25 study (July 2025). In FY25, nearly 91% of individual traders in the Indian equity derivatives segment incurred a net loss, similar to FY24. Net losses widened by 41% to ₹1,05,603 crore in FY25 from ₹74,812 crore in FY24, on the study's top-13-broker basis covering about 96 lakh traders.
+The latest SEBI release is the FY25–FY26 study (August 2026). In FY26, 87.7% of individual traders in the Indian equity derivatives segment incurred a net loss, with aggregate net losses of about ₹91,685 crore. For FY25, the same study restated the loss share to 90.9% with aggregate net losses of about ₹1,11,788 crore, widening the broker sample from 13 to 15 — superseding the July 2025 study's original print of about 91% and ₹1,05,603 crore on a top-13-broker basis covering about 96 lakh traders.
 
 The study also found that unique individual F&O traders fell from about 61.4 lakh in the first quarter of FY25 to about 42.7 lakh in the fourth quarter, after SEBI's late-2024 derivatives measures, and that losses eased in the fourth quarter at both aggregate and per-person level — but the full-year loss rate stayed near 91%. Fewer traders is not more traders winning.
 

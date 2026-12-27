@@ -295,7 +295,7 @@ Mandatory reading, not fine print. No system — however well built, however tho
 - **Regime risk.** Rules tuned to one market phase can fail for years in the next. This is why rungs 3 and 4 exist.
 - **Overfitting risk.** Curve-fit rules memorize the past and die on unseen data. Simplicity is a defense.
 
-To put the scale of the risk in perspective: SEBI studies have consistently found that the overwhelming majority of individual F&O traders lose money — business press reporting on SEBI's FY25 study put the figure at over 91% of individual F&O traders, with aggregate net losses around ₹1,05,603 crore. That statistic is the reason this article exists. A system is not a way to join the winners; it is the only honest way to find out, before the damage is done, whether you have any business trading at all.
+To put the scale of the risk in perspective: SEBI studies have consistently found that the overwhelming majority of individual F&O traders lose money — SEBI's August 2026 study put the FY25 figure at 90.9% of individual F&O traders, with aggregate net losses around ₹1,11,788 crore (restated on a widened 15-broker sample). That statistic is the reason this article exists. A system is not a way to join the winners; it is the only honest way to find out, before the damage is done, whether you have any business trading at all.
 
 ## Operating the machine: journal, review, and the kill condition
 

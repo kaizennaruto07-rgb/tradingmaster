@@ -160,7 +160,7 @@ Three risks deserve explicit statement:
 - **Leverage risk.** Leveraged F&O positions can lose more than the initial margin in adverse moves. A breaker that stops you after losses cannot retroactively un-leverage a position already held, which is why the breach procedure starts with closing positions.
 - **Options expiry and time-decay risk.** Options lose value to time decay and can expire worthless. A cooldown does not pause expiry, and a half-size return trade in a fast-decaying option still carries expiry risk.
 
-The scale of that ordinary risk is worth stating plainly: according to SEBI's July 2025 study, nearly 91% of individual traders incurred net losses in the equity derivatives segment in FY25, net of costs. That figure is about individual equity-derivatives traders in FY25 specifically — it is not a claim about all traders, all segments, or any other year. If your results resemble it, the breaker is damage control, not a cure; the deeper question is whether your strategy has an edge at all, which is a question for your position sizing and journal, not for a cooldown timer.
+The scale of that ordinary risk is worth stating plainly: according to SEBI's August 2026 study, 90.9% of individual traders incurred net losses in the equity derivatives segment in FY25, net of costs (87.7% in FY26). That figure is about individual equity-derivatives traders in FY25 specifically — it is not a claim about all traders, all segments, or any other year. If your results resemble it, the breaker is damage control, not a cure; the deeper question is whether your strategy has an edge at all, which is a question for your position sizing and journal, not for a cooldown timer.
 
 ## Frequently Asked Questions
 
