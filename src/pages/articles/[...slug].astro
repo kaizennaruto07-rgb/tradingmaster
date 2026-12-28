@@ -61,6 +61,7 @@ import walkforwardSchema from './article-schema-walkforward.json';
 import insampleSplitSchema from './article-schema-insample-split.json';
 import ninetySchema from './article-schema-90-90-90.json';
 import threeFiveSevenRuleSchema from './article-schema-3-5-7.json';
+import rulesOfThumbSchema from './article-schema-rules-of-thumb.json';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles');
@@ -136,6 +137,7 @@ const schemaBySlug = {
   'in-sample-vs-out-of-sample-the-honest-split': insampleSplitSchema,
   'the-90-90-90-rule-in-trading': ninetySchema,
   'the-3-5-7-rule-in-trading': threeFiveSevenRuleSchema,
+  'trading-rules-of-thumb-ranked-by-evidence': rulesOfThumbSchema,
 };
 const schemaData = schemaBySlug[slug];
 if (!schemaData) {
@@ -261,6 +263,8 @@ const toolCta = slug === 'options-trading-charges-india'
   ? { href: '/tools/risk-of-ruin/', label: 'Check your survival sizing against ruin' }
   : slug === 'the-3-5-7-rule-in-trading'
   ? { href: '/tools/position-size/', label: 'Calculate your 3-5-7 position size' }
+  : slug === 'trading-rules-of-thumb-ranked-by-evidence'
+  ? { href: '/tools/position-size/', label: 'Calculate your risk-budget size' }
   : { href: '/tools/crypto-futures/', label: 'Calculate your futures costs' };
 
 // Related articles: same tag first, then shared tag segments and keywords,
