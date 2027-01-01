@@ -145,7 +145,21 @@ const schemaData = schemaBySlug[slug];
 if (!schemaData) {
   throw new Error(`No article schema mapped for slug: ${slug}`);
 }
-const schemaHtml = '<script type="application/ld+json">' + JSON.stringify(schemaData) + '</script' + '>';
+const schemaWithBreadcrumb = {
+  ...schemaData,
+  '@graph': [
+    ...(schemaData['@graph'] || []),
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://monksofmarket.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Articles', item: 'https://monksofmarket.com/articles/' },
+        { '@type': 'ListItem', position: 3, name: article.data.title, item: `https://monksofmarket.com/articles/${slug}/` },
+      ],
+    },
+  ],
+};
+const schemaHtml = '<script type="application/ld+json">' + JSON.stringify(schemaWithBreadcrumb) + '</script' + '>';
 
 const description = article.data.meta_description || article.data.description || '';
 const dateStr = article.data.date.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });

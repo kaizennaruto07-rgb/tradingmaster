@@ -14,11 +14,11 @@ Here's the headline number: **buying and selling one NIFTY option lot (premium �
 
 Below: every charge line by line, the exact maths for buying and for selling, and why most traders undercount what they really pay.
 
-*Charge figures verified as of September 2026. Broker fee schedules change — always confirm with your broker's latest schedule before trading.*
+*Charge figures last verified 1 January 2027 against official exchange schedules. Broker fee schedules change — always confirm with your broker's latest schedule before trading.*
 
 ## Why options traders underestimate their costs
 
-Most traders look at one number: brokerage. A discount broker advertises "₹20 per order" (the Zerodha-style flat fee, verified September 2026 — the norm, though not universal; full-service brokers charge differently), and the trader files it away as "my cost is ₹20."
+Most traders look at one number: brokerage. A discount broker advertises "₹20 per order" (the Zerodha-style flat fee, last verified 1 January 2027 — the norm, though not universal; full-service brokers charge differently), and the trader files it away as "my cost is ₹20."
 
 That is the advertised-brokerage trap. On a typical options round trip, brokerage is the single biggest line item — but it's only about 60% of the total bill. The rest comes from four charges the broker doesn't set and can't waive: **Securities Transaction Tax (STT), exchange transaction charges, SEBI turnover fee, and stamp duty**, plus **GST** on some of them. None of these show up in the broker's marketing. All of them come out of your P&L.
 
@@ -32,7 +32,7 @@ Every options trade in India carries some combination of these six charges:
 |---|--------|------|----------|-----------|
 | 1 | Brokerage | Flat ~₹20 per executed order (discount-broker norm) | Both buyer and seller | Both legs |
 | 2 | STT (Securities Transaction Tax) | 0.15% of premium on sale; 0.15% of intrinsic value on exercise | Seller (sale) / purchaser (exercise) | Sale leg only |
-| 3 | Exchange transaction charges | NSE: ₹35.53 per lakh (0.03553%); BSE Sensex/Bankex: ₹3,250 per crore (Oct-2024 figure) | Both | Both legs |
+| 3 | Exchange transaction charges | NSE: ₹35.53 per lakh (0.03553%); BSE Sensex/Bankex: ₹3,550 per crore (0.0355%, from 1 Jan 2027) | Both | Both legs |
 | 4 | SEBI turnover fee | ₹10 per crore (0.0001%) | Both | Both legs |
 | 5 | Stamp duty | 0.003% of premium turnover | Both | **Buy side only** |
 | 6 | GST | 18% on (brokerage + exchange transaction charges + SEBI turnover fee) | Both | Both legs |
@@ -41,7 +41,7 @@ Two rules govern the whole bill: **all charges are computed on premium turnover,
 
 ### Brokerage — the advertised number
 
-Brokerage is what your broker charges per executed order. The discount-broker norm is a flat **₹20 per executed order** (Zerodha, verified September 2026), so a round trip — buy and sell, two orders — costs ₹40 in brokerage. Full-service brokers may charge a percentage instead, and even discount brokers' plans can vary by segment, so check your broker's schedule rather than assuming ₹20.
+Brokerage is what your broker charges per executed order. The discount-broker norm is a flat **₹20 per executed order** (Zerodha, last verified 1 January 2027), so a round trip — buy and sell, two orders — costs ₹40 in brokerage. Full-service brokers may charge a percentage instead, and even discount brokers' plans can vary by segment, so check your broker's schedule rather than assuming ₹20.
 
 ### STT — the one most traders get wrong
 
@@ -61,7 +61,7 @@ STT on options is a percentage of the premium you sell, not of the contract valu
 The exchanges charge a percentage of premium turnover on both the buy and sell sides:
 
 - **NSE:** ₹35.53 per lakh of premium turnover — that's 0.03553%.
-- **BSE (Sensex/Bankex options):** ₹3,250 per crore of premium turnover — the last verified figure is from October 2024. A cut to this rate has been reported for 2026 but is **unverified**, so use the Oct-2024 figure and **check the current BSE circular** before trading.
+- **BSE (Sensex/Bankex options):** ₹3,550 per crore of premium turnover — 0.0355% per side, effective **1 January 2027** (BSE Notice 20261217-22, 17 December 2026; revised from ₹3,250 per crore).
 
 ### SEBI turnover fee, stamp duty, and GST
 
@@ -179,7 +179,7 @@ This is where an [options breakeven calculator](/tools/options-cost/) earns its 
 Costs are knowable before you enter — treat the estimate as part of the trade plan, not an afterthought:
 
 1. **Estimate the round trip before entering.** You know the premium, the lot size, and the exchange. That's everything needed to compute all six charges. If your broker's calculator is clunky, build the formula yourself — the rates in the table above are all you need.
-2. **Know which exchange you're trading on.** NSE and BSE charge different transaction fees; the BSE Sensex/Bankex figure in this article is the Oct-2024 verified one, and a reported 2026 cut is unverified — check the current circular.
+2. **Know which exchange you're trading on.** NSE and BSE charge different transaction fees; the BSE Sensex/Bankex rate rose to ₹3,550 per crore (0.0355%) from 1 January 2027 (BSE Notice 20261217-22) — check the current circular before trading.
 3. **Watch what you do near expiry.** If an in-the-money option is exercised instead of squared off, STT applies at 0.15% of intrinsic value, paid by the purchaser. On a deep-ITM option, intrinsic-value STT can dwarf every other charge. Squaring off before expiry is usually cheaper — verify the maths for your position.
 4. **Count the conditional costs.** Auto square-off charges and call-and-trade fees (around ₹50 + GST per order) are not always-on costs, but if your broker squares you off or you phone in an order, they land on the bill. Add them to the estimate when they apply.
 5. **Re-check rates periodically.** SEBI and exchanges revise fee schedules; STT itself changed in April 2026. A calculation from last year's rates is a guess, not an estimate.

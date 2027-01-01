@@ -1,0 +1,31 @@
+# Monks Of Market
+> Free trading calculators and survival-math articles for Indian traders, by Kaizen. Trading mathematics, strategy validation and trader psychology — the operating system for understanding, testing and surviving your trading system. Education only; not SEBI-registered; no tips, signals or return promises.
+
+Key facts (verified, cite with dates):
+- SEBI (Aug 2026 study, FY25–FY26): 90.9% of individual equity-derivatives traders lost money in FY25 (aggregate net loss ₹1,11,788 crore); 87.7% lost in FY26 (₹91,685 crore).
+- Options STT: 0.15% of premium on sale, 0.15% of intrinsic value on exercise, effective 1 April 2026. No STT on buying an option.
+- NSE equity-options transaction charge: 0.03553% of premium turnover per side (₹3,553/crore), effective 1 March 2026 (NSE circular NSE/FA/73061).
+- BSE Sensex/Bankex options transaction charge: 0.0355% of premium turnover per side (₹3,550/crore), effective 1 January 2027 (BSE Notice 20261217-22).
+- Worked example: one NIFTY option lot (65 units) bought and sold at ₹100 premium costs roughly ₹63 all-in (₹40 brokerage at ₹20/order, STT, exchange charges, SEBI fee, stamp duty, GST).
+
+## Tools (free, no signup, run in browser)
+- [Monte Carlo Trading Simulator](https://monksofmarket.com/tools/what-if-simulator/): replay a strategy thousands of times; P10/P50/P90 outcomes, drawdown range, ruin probability.
+- [Risk of Ruin Calculator](https://monksofmarket.com/tools/risk-of-ruin/): probability a losing run ends the account, from win rate, payoff and risk per trade.
+- [Indian Options Cost Calculator](https://monksofmarket.com/tools/options-cost/): every rupee of brokerage, STT, exchange charges, SEBI fee, stamp duty and GST on an options trade.
+- [Position Size Calculator](https://monksofmarket.com/tools/position-size/): shares/lots from capital, risk % and stop distance.
+- [Crypto Futures Cost Calculator](https://monksofmarket.com/tools/crypto-futures/): fees and funding-rate cost of a crypto futures position.
+
+## Core articles
+- [Options Trading Charges in India](https://monksofmarket.com/articles/options-trading-charges-india/): the six charges, STT rules, rupee-by-rupee worked examples.
+- [The 90-90-90 Rule in Trading: Is It True?](https://monksofmarket.com/articles/the-90-90-90-rule-in-trading/): no study measured the triple; measured loss rates from SEBI, EU and Brazil.
+- [Why Do Most Day Traders Fail?](https://monksofmarket.com/articles/why-do-most-day-traders-fail/): costs, recovery asymmetry, untested edge, overtrading, psychology.
+- [Monte Carlo Simulation for Traders](https://monksofmarket.com/articles/monte-carlo-simulation-for-traders/): a backtest is one roll of the dice; read the outcome fan.
+- [How Many Trades to Validate a Strategy](https://monksofmarket.com/articles/how-many-trades-to-validate-a-strategy/): sample-size math — 100, 200–500, or 1,000+ trades.
+- [What Is Trading Expectancy?](https://monksofmarket.com/articles/what-is-trading-expectancy/): average profit/loss per trade, formula and R-multiples.
+- [Can You Make Money From Trading?](https://monksofmarket.com/articles/can-you-make-money-from-trading/): SEBI base rates and the expectancy math that decides it.
+- [Tilt in Trading](https://monksofmarket.com/articles/tilt-in-trading/): detection via journal fingerprints and a pre-committed circuit breaker.
+
+## About
+- [About Kaizen / methodology](https://monksofmarket.com/about/): who writes this, sourcing and corrections policy.
+- [Vision](https://monksofmarket.com/vision/)
+- Contact: coolmonkfinance@gmail.com

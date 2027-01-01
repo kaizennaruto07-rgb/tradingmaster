@@ -9,6 +9,8 @@ keywords: ["90-90-90 rule in trading", "90 percent rule trading", "why do trader
 ---
 
 
+**Short answer:** No — the 90-90-90 rule ("90% of traders lose 90% of their money in 90 days") is a rhyme, not a measurement; no published study ever produced that triple. The measured numbers are nearly as harsh: SEBI found 90.9% of Indian individual F&O traders lost money in FY25, EU regulators found 74–89% of retail CFD accounts lost money, and 97% of Brazilian day traders persisting beyond 300 sessions lost.
+
 You have probably heard the sentence behind the 90-90-90 rule in trading before you ever placed a trade: 90% of traders lose 90% of their money within the first 90 days.
 
 It is short, scary, and easy to remember. That is exactly why it survives. This article asks the question most pages skip past: is it true?

@@ -10,6 +10,8 @@ keywords: ["why do most day traders fail", "why day traders lose money", "day tr
 
 *By Kaizen · 31 December 2026 · Monks Of Market*
 
+**Short answer:** Most day traders fail because five costs stack against them at once: transaction charges on every trade, recovery asymmetry (a 50% loss needs a 100% gain), trading an untested edge, overtrading, and psychology under time pressure. SEBI found 90.9% of individual equity-derivatives traders lost money in FY25 and 87.7% in FY26 — the mechanism is arithmetic first, emotion second.
+
 ## The honest answer: there is no single "90%" — but the direction is consistent
 
 Ask why most day traders fail and you will usually get one number back, quoted as if it were a law of nature. It is not. Measured loss rates differ by market, instrument and period — and that variation is itself the honest story.

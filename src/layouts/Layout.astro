@@ -69,6 +69,41 @@ const canonical = new URL(Astro.url.pathname, 'https://monksofmarket.com').href;
   <meta name="twitter:image" content="https://monksofmarket.com/og-image.png" />
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://monksofmarket.com/#organization",
+        "name": "Monks Of Market",
+        "url": "https://monksofmarket.com/",
+        "logo": "https://monksofmarket.com/og-image.png",
+        "description": "The operating system for understanding, testing and surviving your trading system. Trading mathematics, strategy validation and trader psychology for Indian traders. Education only; not SEBI-registered.",
+        "email": "coolmonkfinance@gmail.com",
+        "areaServed": "IN",
+        "knowsAbout": ["Trading mathematics", "Risk of ruin", "Monte Carlo simulation", "Position sizing", "Indian F&O charges", "Trader psychology"],
+        "sameAs": ["https://medium.com/@kaizennaruto07"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://monksofmarket.com/#website",
+        "url": "https://monksofmarket.com/",
+        "name": "Monks Of Market",
+        "publisher": { "@id": "https://monksofmarket.com/#organization" },
+        "inLanguage": "en-IN"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://monksofmarket.com/about/#kaizen",
+        "name": "Kaizen",
+        "url": "https://monksofmarket.com/about/",
+        "description": "Writes Monks Of Market: trading mathematics, strategy validation and trader psychology for Indian traders. Education only; not SEBI-registered.",
+        "worksFor": { "@id": "https://monksofmarket.com/#organization" },
+        "knowsAbout": ["Trading mathematics", "Risk of ruin", "Monte Carlo simulation", "Position sizing", "Indian F&O charges", "Trader psychology"],
+        "sameAs": ["https://medium.com/@kaizennaruto07"]
+      }
+    ]
+  })} />
   {schema && <Fragment set:html={schema} />}
 </head>
 <body>
